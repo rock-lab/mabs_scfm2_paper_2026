@@ -1,0 +1,4929 @@
+orf	name	desc
+MAB0001	mod001	DNA replication, recombination & repair
+MAB0002	mod002	Mismatch repair
+MAB0003	mod003	Pentose phosphate pathway
+MAB0004	mod004	Homologous recombination
+MAB0005	mod001	DNA replication, recombination & repair
+MAB0006	mod001	DNA replication, recombination & repair
+MAB0007	mod005	Poorly characterized
+MAB0008	mod005	Poorly characterized
+MAB0009	mod005	Poorly characterized
+MAB0010c	mod005	Poorly characterized
+MAB0011c	mod005	Poorly characterized
+MAB0012c	mod005	Poorly characterized
+MAB0013c	mod006	Secondary metabolism & detoxification
+MAB0014	mod005	Poorly characterized
+MAB0015	mod005	Poorly characterized
+MAB0016	mod005	Poorly characterized
+MAB0017	mod005	Poorly characterized
+MAB0018c	mod007	Cell envelope: mycolic acid & lipids
+MAB0019	mod001	DNA replication, recombination & repair
+MAB0020	mod005	Poorly characterized
+MAB0022c	mod008	Transport
+MAB0023	mod009	Transcription & regulation
+MAB0024c	mod010	Cell division
+MAB0025	mod011	Protein homeostasis
+MAB0026	mod011	Protein homeostasis
+MAB0027c	mod005	Poorly characterized
+MAB0028c	mod005	Poorly characterized
+MAB0029c	mod010	Cell division
+MAB0030	mod005	Poorly characterized
+MAB0031	mod005	Poorly characterized
+MAB0032	mod012	Amino acid metabolism
+MAB0033c	mod013	Signal transduction
+MAB0034c	mod013	Signal transduction
+MAB0035c	mod014	Peptidoglycan biosynthesis
+MAB0036c	mod014	Peptidoglycan biosynthesis
+MAB0037c	mod013	Signal transduction
+MAB0038c	mod013	Signal transduction
+MAB0039c	mod013	Signal transduction
+MAB0042	mod005	Poorly characterized
+MAB0043	mod015	Stress & persistence
+MAB0044	mod005	Poorly characterized
+MAB0045	mod009	Transcription & regulation
+MAB0046	mod016	Secretion & virulence
+MAB0047	mod016	Secretion & virulence
+MAB0048	mod016	Secretion & virulence
+MAB0049	mod016	Secretion & virulence
+MAB0050c	mod005	Poorly characterized
+MAB0051	mod006	Secondary metabolism & detoxification
+MAB0052	mod006	Secondary metabolism & detoxification
+MAB0053c	mod017	Nucleotide metabolism
+MAB0054c	mod018	Nitrogen metabolism
+MAB0055c	mod009	Transcription & regulation
+MAB0056c	mod019	Translation
+MAB0057	mod005	Poorly characterized
+MAB0058c	mod005	Poorly characterized
+MAB0059c	mod005	Poorly characterized
+MAB0060	mod013	Signal transduction
+MAB0061	mod013	Signal transduction
+MAB0062	mod015	Stress & persistence
+MAB0063c	mod008	Transport
+MAB0064c	mod020	Lipid & fatty acid metabolism
+MAB0065c	mod020	Lipid & fatty acid metabolism
+MAB0066c	mod009	Transcription & regulation
+MAB0067	mod020	Lipid & fatty acid metabolism
+MAB0068	mod009	Transcription & regulation
+MAB0069	mod008	Transport
+MAB0070	mod005	Poorly characterized
+MAB0071c	mod021	Sulfur relay system
+MAB0072c	mod005	Poorly characterized
+MAB0073c	mod005	Poorly characterized
+MAB0074c	mod020	Lipid & fatty acid metabolism
+MAB0075	mod022	Steroid degradation
+MAB0076	mod022	Steroid degradation
+MAB0077	mod009	Transcription & regulation
+MAB0078	mod020	Lipid & fatty acid metabolism
+MAB0079c	mod005	Poorly characterized
+MAB0080c	mod022	Steroid degradation
+MAB0081	mod022	Steroid degradation
+MAB0082c	mod009	Transcription & regulation
+MAB0083	mod009	Transcription & regulation
+MAB0084	mod005	Poorly characterized
+MAB0085c	mod009	Transcription & regulation
+MAB0086	mod023	Inorganic ion & sulfur metabolism
+MAB0087c	mod023	Inorganic ion & sulfur metabolism
+MAB0088c	mod005	Poorly characterized
+MAB0089c	mod005	Poorly characterized
+MAB0090c	mod005	Poorly characterized
+MAB0091	mod024	Alanine, aspartate and glutamate metabolism
+MAB0092	mod018	Nitrogen metabolism
+MAB0093	mod005	Poorly characterized
+MAB0094c	mod011	Protein homeostasis
+MAB0095	mod009	Transcription & regulation
+MAB0096	mod007	Cell envelope: mycolic acid & lipids
+MAB0097	mod001	DNA replication, recombination & repair
+MAB0098	mod009	Transcription & regulation
+MAB0099	mod005	Poorly characterized
+MAB0100	mod005	Poorly characterized
+MAB0101	mod022	Steroid degradation
+MAB0102	mod005	Poorly characterized
+MAB0103	mod025	Aminobenzoate degradation
+MAB0104	mod020	Lipid & fatty acid metabolism
+MAB0105c	mod026	Other metabolism
+MAB0106c	mod005	Poorly characterized
+MAB0107c	mod026	Other metabolism
+MAB0108c	mod005	Poorly characterized
+MAB0109c	mod023	Inorganic ion & sulfur metabolism
+MAB0110c	mod005	Poorly characterized
+MAB0111c	mod005	Poorly characterized
+MAB0112	mod005	Poorly characterized
+MAB0113	mod005	Poorly characterized
+MAB0114	mod005	Poorly characterized
+MAB0115c	mod009	Transcription & regulation
+MAB0116	mod005	Poorly characterized
+MAB0117c	mod005	Poorly characterized
+MAB0118c	mod015	Stress & persistence
+MAB0119c	mod005	Poorly characterized
+MAB0120	mod015	Stress & persistence
+MAB0121	mod023	Inorganic ion & sulfur metabolism
+MAB0122	mod005	Poorly characterized
+MAB0123	mod027	Glycerophospholipid metabolism
+MAB0124	mod013	Signal transduction
+MAB0125c	mod005	Poorly characterized
+MAB0126c	mod023	Inorganic ion & sulfur metabolism
+MAB0127c	mod023	Inorganic ion & sulfur metabolism
+MAB0128c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0129c	mod005	Poorly characterized
+MAB0130	mod005	Poorly characterized
+MAB0131c	mod005	Poorly characterized
+MAB0132	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB0133	mod005	Poorly characterized
+MAB0134c	mod030	Pyruvate metabolism
+MAB0135	mod005	Poorly characterized
+MAB0136	mod005	Poorly characterized
+MAB0137	mod015	Stress & persistence
+MAB0138	mod009	Transcription & regulation
+MAB0139c	mod005	Poorly characterized
+MAB0140c	mod006	Secondary metabolism & detoxification
+MAB0141c	mod005	Poorly characterized
+MAB0142c	mod005	Poorly characterized
+MAB0143c	mod005	Poorly characterized
+MAB0144c	mod005	Poorly characterized
+MAB0145c	mod009	Transcription & regulation
+MAB0146	mod008	Transport
+MAB0147c	mod016	Secretion & virulence
+MAB0148c	mod016	Secretion & virulence
+MAB0149c	mod016	Secretion & virulence
+MAB0150c	mod005	Poorly characterized
+MAB0151c	mod010	Cell division
+MAB0152	mod005	Poorly characterized
+MAB0153	mod031	Aminoacyl-tRNA biosynthesis
+MAB0154	mod005	Poorly characterized
+MAB0155	mod006	Secondary metabolism & detoxification
+MAB0156c	mod005	Poorly characterized
+MAB0157	mod009	Transcription & regulation
+MAB0158c	mod005	Poorly characterized
+MAB0159	mod006	Secondary metabolism & detoxification
+MAB0160	mod006	Secondary metabolism & detoxification
+MAB0161	mod009	Transcription & regulation
+MAB0162c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0163c	mod032	Intrinsic & acquired resistance
+MAB0164	mod005	Poorly characterized
+MAB0165	mod020	Lipid & fatty acid metabolism
+MAB0166	mod020	Lipid & fatty acid metabolism
+MAB0167	mod005	Poorly characterized
+MAB0168c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0169c	mod016	Secretion & virulence
+MAB0170	mod033	Amino sugar and nucleotide sugar metabolism
+MAB0171	mod034	Galactofuranan biosynthesis
+MAB0172	mod028	Cell envelope: peptidoglycan & glycans
+MAB0173	mod028	Cell envelope: peptidoglycan & glycans
+MAB0174	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB0175	mod007	Cell envelope: mycolic acid & lipids
+MAB0176	mod007	Cell envelope: mycolic acid & lipids
+MAB0177	mod007	Cell envelope: mycolic acid & lipids
+MAB0178	mod007	Cell envelope: mycolic acid & lipids
+MAB0179	mod036	Mycolic acid biosynthesis
+MAB0180	mod036	Mycolic acid biosynthesis
+MAB0181	mod036	Mycolic acid biosynthesis
+MAB0182c	mod005	Poorly characterized
+MAB0183c	mod008	Transport
+MAB0184c	mod005	Poorly characterized
+MAB0185c	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB0186c	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB0187	mod005	Poorly characterized
+MAB0188c	mod005	Poorly characterized
+MAB0189c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0190c	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB0191c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0192c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0193c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0194	mod037	Central carbon metabolism
+MAB0195c	mod005	Poorly characterized
+MAB0196c	mod009	Transcription & regulation
+MAB0197	mod015	Stress & persistence
+MAB0198	mod005	Poorly characterized
+MAB0199	mod005	Poorly characterized
+MAB0200c	mod005	Poorly characterized
+MAB0201c	mod038	ABC transporters
+MAB0202c	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB0203c	mod038	ABC transporters
+MAB0204c	mod011	Protein homeostasis
+MAB0205c	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB0206	mod023	Inorganic ion & sulfur metabolism
+MAB0207c	mod006	Secondary metabolism & detoxification
+MAB0208	mod009	Transcription & regulation
+MAB0209	mod005	Poorly characterized
+MAB0210	mod005	Poorly characterized
+MAB0211	mod005	Poorly characterized
+MAB0212	mod005	Poorly characterized
+MAB0213c	mod005	Poorly characterized
+MAB0214c	mod015	Stress & persistence
+MAB0215	mod009	Transcription & regulation
+MAB0216	mod005	Poorly characterized
+MAB0217c	mod023	Inorganic ion & sulfur metabolism
+MAB0218c	mod023	Inorganic ion & sulfur metabolism
+MAB0219	mod005	Poorly characterized
+MAB0220c	mod039	Histidine biosynthesis
+MAB0221c	mod040	Mobilome
+MAB0222c	mod005	Poorly characterized
+MAB0223	mod040	Mobilome
+MAB0224	mod005	Poorly characterized
+MAB0225	mod005	Poorly characterized
+MAB0226	mod005	Poorly characterized
+MAB0227	mod005	Poorly characterized
+MAB0228	mod040	Mobilome
+MAB0229	mod005	Poorly characterized
+MAB0230	mod005	Poorly characterized
+MAB0231	mod005	Poorly characterized
+MAB0232	mod005	Poorly characterized
+MAB0233	mod040	Mobilome
+MAB0234	mod005	Poorly characterized
+MAB0235	mod005	Poorly characterized
+MAB0236	mod005	Poorly characterized
+MAB0237	mod040	Mobilome
+MAB0238	mod005	Poorly characterized
+MAB0239	mod005	Poorly characterized
+MAB0240	mod006	Secondary metabolism & detoxification
+MAB0241	mod005	Poorly characterized
+MAB0242	mod005	Poorly characterized
+MAB0243	mod005	Poorly characterized
+MAB0244	mod005	Poorly characterized
+MAB0245c	mod005	Poorly characterized
+MAB0246	mod011	Protein homeostasis
+MAB0247c	mod005	Poorly characterized
+MAB0248c	mod009	Transcription & regulation
+MAB0249	mod005	Poorly characterized
+MAB0250	mod026	Other metabolism
+MAB0251	mod005	Poorly characterized
+MAB0252	mod005	Poorly characterized
+MAB0253	mod005	Poorly characterized
+MAB0254c	mod005	Poorly characterized
+MAB0255	mod041	beta-Oxidation
+MAB0256c	mod008	Transport
+MAB0257c	mod005	Poorly characterized
+MAB0258c	mod012	Amino acid metabolism
+MAB0259c	mod005	Poorly characterized
+MAB0260	mod009	Transcription & regulation
+MAB0261	mod038	ABC transporters
+MAB0262	mod038	ABC transporters
+MAB0263	mod038	ABC transporters
+MAB0264	mod038	ABC transporters
+MAB0265	mod005	Poorly characterized
+MAB0266c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB0267	mod005	Poorly characterized
+MAB0268	mod019	Translation
+MAB0269c	mod016	Secretion & virulence
+MAB0270c	mod016	Secretion & virulence
+MAB0271	mod005	Poorly characterized
+MAB0272	mod005	Poorly characterized
+MAB0273c	mod005	Poorly characterized
+MAB0274c	mod005	Poorly characterized
+MAB0275	mod019	Translation
+MAB0276	mod006	Secondary metabolism & detoxification
+MAB0277c	mod038	ABC transporters
+MAB0278c	mod031	Aminoacyl-tRNA biosynthesis
+MAB0279c	mod001	DNA replication, recombination & repair
+MAB0280	mod001	DNA replication, recombination & repair
+MAB0281	mod007	Cell envelope: mycolic acid & lipids
+MAB0282	mod005	Poorly characterized
+MAB0283c	mod007	Cell envelope: mycolic acid & lipids
+MAB0284c	mod008	Transport
+MAB0285	mod005	Poorly characterized
+MAB0286	mod005	Poorly characterized
+MAB0287	mod006	Secondary metabolism & detoxification
+MAB0288	mod042	Benzoate degradation
+MAB0289	mod043	Biosynthesis of various antibiotics
+MAB0290	mod043	Biosynthesis of various antibiotics
+MAB0291	mod009	Transcription & regulation
+MAB0292c	mod040	Mobilome
+MAB0294	mod005	Poorly characterized
+MAB0295	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB0296	mod044	Biosynthesis of siderophore group NRPs
+MAB0297	mod045	Phenazine biosynthesis
+MAB0298	mod045	Phenazine biosynthesis
+MAB0299	mod005	Poorly characterized
+MAB0300c	mod009	Transcription & regulation
+MAB0301	mod006	Secondary metabolism & detoxification
+MAB0302	mod006	Secondary metabolism & detoxification
+MAB0303	mod006	Secondary metabolism & detoxification
+MAB0304	mod005	Poorly characterized
+MAB0305	mod009	Transcription & regulation
+MAB0306c	mod005	Poorly characterized
+MAB0307c	mod005	Poorly characterized
+MAB0308c	mod005	Poorly characterized
+MAB0309	mod002	Mismatch repair
+MAB0310c	mod007	Cell envelope: mycolic acid & lipids
+MAB0311c	mod005	Poorly characterized
+MAB0312c	mod046	Glycolysis, core module involving three-carbon compounds
+MAB0313c	mod005	Poorly characterized
+MAB0314c	mod009	Transcription & regulation
+MAB0315	mod020	Lipid & fatty acid metabolism
+MAB0316	mod020	Lipid & fatty acid metabolism
+MAB0317	mod005	Poorly characterized
+MAB0318c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0319	mod001	DNA replication, recombination & repair
+MAB0320	mod004	Homologous recombination
+MAB0321c	mod005	Poorly characterized
+MAB0322c	mod005	Poorly characterized
+MAB0323c	mod014	Peptidoglycan biosynthesis
+MAB0324c	mod014	Peptidoglycan biosynthesis
+MAB0325c	mod005	Poorly characterized
+MAB0326	mod009	Transcription & regulation
+MAB0327	mod032	Intrinsic & acquired resistance
+MAB0328	mod041	beta-Oxidation
+MAB0329	mod002	Mismatch repair
+MAB0330	mod028	Cell envelope: peptidoglycan & glycans
+MAB0331c	mod047	Ribosome
+MAB0332c	mod047	Ribosome
+MAB0333c	mod047	Ribosome
+MAB0334c	mod047	Ribosome
+MAB0335	mod023	Inorganic ion & sulfur metabolism
+MAB0336	mod047	Ribosome
+MAB0337c	mod048	Valine, leucine and isoleucine biosynthesis
+MAB0338c	mod005	Poorly characterized
+MAB0339	mod005	Poorly characterized
+MAB0340	mod005	Poorly characterized
+MAB0341	mod009	Transcription & regulation
+MAB0342c	mod005	Poorly characterized
+MAB0343	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB0344	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB0345	mod005	Poorly characterized
+MAB0346	mod005	Poorly characterized
+MAB0347	mod011	Protein homeostasis
+MAB0348	mod005	Poorly characterized
+MAB0349c	mod026	Other metabolism
+MAB0350	mod005	Poorly characterized
+MAB0351	mod015	Stress & persistence
+MAB0352	mod005	Poorly characterized
+MAB0353	mod005	Poorly characterized
+MAB0354c	mod006	Secondary metabolism & detoxification
+MAB0355	mod008	Transport
+MAB0356c	mod005	Poorly characterized
+MAB0357c	mod005	Poorly characterized
+MAB0358	mod005	Poorly characterized
+MAB0359	mod050	Fructose and mannose metabolism
+MAB0360	mod005	Poorly characterized
+MAB0361	mod005	Poorly characterized
+MAB0362c	mod037	Central carbon metabolism
+MAB0363c	mod037	Central carbon metabolism
+MAB0364c	mod005	Poorly characterized
+MAB0365c	mod008	Transport
+MAB0366	mod006	Secondary metabolism & detoxification
+MAB0367c	mod005	Poorly characterized
+MAB0368	mod020	Lipid & fatty acid metabolism
+MAB0369	mod006	Secondary metabolism & detoxification
+MAB0370	mod006	Secondary metabolism & detoxification
+MAB0371	mod006	Secondary metabolism & detoxification
+MAB0372	mod006	Secondary metabolism & detoxification
+MAB0373	mod006	Secondary metabolism & detoxification
+MAB0374c	mod005	Poorly characterized
+MAB0375	mod005	Poorly characterized
+MAB0376	mod028	Cell envelope: peptidoglycan & glycans
+MAB0377	mod009	Transcription & regulation
+MAB0378	mod041	beta-Oxidation
+MAB0379	mod020	Lipid & fatty acid metabolism
+MAB0380	mod020	Lipid & fatty acid metabolism
+MAB0381	mod008	Transport
+MAB0382	mod051	Glycerolipid metabolism
+MAB0383c	mod009	Transcription & regulation
+MAB0384	mod005	Poorly characterized
+MAB0385	mod008	Transport
+MAB0386c	mod005	Poorly characterized
+MAB0387	mod005	Poorly characterized
+MAB0388c	mod005	Poorly characterized
+MAB0389c	mod011	Protein homeostasis
+MAB0390c	mod005	Poorly characterized
+MAB0391c	mod005	Poorly characterized
+MAB0392c	mod005	Poorly characterized
+MAB0393	mod006	Secondary metabolism & detoxification
+MAB0394c	mod005	Poorly characterized
+MAB0395c	mod001	DNA replication, recombination & repair
+MAB0396c	mod005	Poorly characterized
+MAB0397c	mod005	Poorly characterized
+MAB0398c	mod004	Homologous recombination
+MAB0399c	mod004	Homologous recombination
+MAB0400c	mod004	Homologous recombination
+MAB0401	mod005	Poorly characterized
+MAB0402	mod020	Lipid & fatty acid metabolism
+MAB0403	mod005	Poorly characterized
+MAB0404c	mod005	Poorly characterized
+MAB0405c	mod005	Poorly characterized
+MAB0406c	mod052	Cysteine and methionine metabolism
+MAB0407c	mod005	Poorly characterized
+MAB0408c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0409	mod009	Transcription & regulation
+MAB0410c	mod008	Transport
+MAB0411c	mod008	Transport
+MAB0412	mod005	Poorly characterized
+MAB0413	mod012	Amino acid metabolism
+MAB0414	mod005	Poorly characterized
+MAB0415	mod008	Transport
+MAB0416c	mod009	Transcription & regulation
+MAB0417c	mod005	Poorly characterized
+MAB0418	mod053	Base excision repair
+MAB0419	mod011	Protein homeostasis
+MAB0420	mod005	Poorly characterized
+MAB0421	mod011	Protein homeostasis
+MAB0422c	mod005	Poorly characterized
+MAB0423c	mod005	Poorly characterized
+MAB0424	mod005	Poorly characterized
+MAB0425c	mod054	Methane metabolism
+MAB0426	mod038	ABC transporters
+MAB0427	mod038	ABC transporters
+MAB0428	mod038	ABC transporters
+MAB0429	mod038	ABC transporters
+MAB0430	mod005	Poorly characterized
+MAB0431c	mod012	Amino acid metabolism
+MAB0432	mod005	Poorly characterized
+MAB0433	mod016	Secretion & virulence
+MAB0434c	mod005	Poorly characterized
+MAB0435c	mod009	Transcription & regulation
+MAB0436	mod005	Poorly characterized
+MAB0437c	mod005	Poorly characterized
+MAB0438c	mod005	Poorly characterized
+MAB0439	mod005	Poorly characterized
+MAB0440	mod005	Poorly characterized
+MAB0441	mod005	Poorly characterized
+MAB0442	mod040	Mobilome
+MAB0443	mod040	Mobilome
+MAB0444	mod040	Mobilome
+MAB0445	mod005	Poorly characterized
+MAB0446c	mod005	Poorly characterized
+MAB0447c	mod005	Poorly characterized
+MAB0448c	mod005	Poorly characterized
+MAB0449	mod008	Transport
+MAB0450c	mod008	Transport
+MAB0451c	mod052	Cysteine and methionine metabolism
+MAB0452c	mod005	Poorly characterized
+MAB0453c	mod005	Poorly characterized
+MAB0454c	mod023	Inorganic ion & sulfur metabolism
+MAB0455	mod005	Poorly characterized
+MAB0456	mod005	Poorly characterized
+MAB0457	mod005	Poorly characterized
+MAB0458	mod005	Poorly characterized
+MAB0459c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0460	mod005	Poorly characterized
+MAB0461	mod005	Poorly characterized
+MAB0462c	mod005	Poorly characterized
+MAB0463c	mod023	Inorganic ion & sulfur metabolism
+MAB0464	mod005	Poorly characterized
+MAB0465	mod005	Poorly characterized
+MAB0466	mod005	Poorly characterized
+MAB0467	mod005	Poorly characterized
+MAB0468	mod026	Other metabolism
+MAB0469c	mod005	Poorly characterized
+MAB0470c	mod005	Poorly characterized
+MAB0471	mod016	Secretion & virulence
+MAB0472	mod016	Secretion & virulence
+MAB0473	mod005	Poorly characterized
+MAB0474	mod005	Poorly characterized
+MAB0475	mod016	Secretion & virulence
+MAB0476c	mod009	Transcription & regulation
+MAB0477	mod008	Transport
+MAB0478	mod007	Cell envelope: mycolic acid & lipids
+MAB0479	mod009	Transcription & regulation
+MAB0480	mod005	Poorly characterized
+MAB0481c	mod005	Poorly characterized
+MAB0482c	mod026	Other metabolism
+MAB0483c	mod009	Transcription & regulation
+MAB0484	mod020	Lipid & fatty acid metabolism
+MAB0485	mod020	Lipid & fatty acid metabolism
+MAB0486c	mod001	DNA replication, recombination & repair
+MAB0487	mod015	Stress & persistence
+MAB0488	mod005	Poorly characterized
+MAB0489	mod001	DNA replication, recombination & repair
+MAB0490c	mod013	Signal transduction
+MAB0491	mod002	Mismatch repair
+MAB0492	mod005	Poorly characterized
+MAB0493	mod005	Poorly characterized
+MAB0494	mod005	Poorly characterized
+MAB0495c	mod009	Transcription & regulation
+MAB0496c	mod007	Cell envelope: mycolic acid & lipids
+MAB0497	mod011	Protein homeostasis
+MAB0498c	mod005	Poorly characterized
+MAB0499	mod009	Transcription & regulation
+MAB0500c	mod005	Poorly characterized
+MAB0501c	mod011	Protein homeostasis
+MAB0502c	mod005	Poorly characterized
+MAB0503	mod033	Amino sugar and nucleotide sugar metabolism
+MAB0504c	mod005	Poorly characterized
+MAB0505c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0506	mod005	Poorly characterized
+MAB0507	mod051	Glycerolipid metabolism
+MAB0508c	mod005	Poorly characterized
+MAB0509c	mod011	Protein homeostasis
+MAB0510c	mod006	Secondary metabolism & detoxification
+MAB0511c	mod008	Transport
+MAB0512	mod023	Inorganic ion & sulfur metabolism
+MAB0513	mod005	Poorly characterized
+MAB0514	mod020	Lipid & fatty acid metabolism
+MAB0515	mod005	Poorly characterized
+MAB0516c	mod055	Purine metabolism
+MAB0517	mod008	Transport
+MAB0518c	mod026	Other metabolism
+MAB0519	mod014	Peptidoglycan biosynthesis
+MAB0520	mod005	Poorly characterized
+MAB0521	mod019	Translation
+MAB0522c	mod005	Poorly characterized
+MAB0523	mod055	Purine metabolism
+MAB0524c	mod005	Poorly characterized
+MAB0525c	mod005	Poorly characterized
+MAB0526c	mod005	Poorly characterized
+MAB0527c	mod056	Limonene degradation
+MAB0528c	mod006	Secondary metabolism & detoxification
+MAB0529c	mod005	Poorly characterized
+MAB0530	mod009	Transcription & regulation
+MAB0531c	mod005	Poorly characterized
+MAB0532	mod005	Poorly characterized
+MAB0533	mod011	Protein homeostasis
+MAB0534	mod057	Tetrahydrofolate biosynthesis
+MAB0535	mod057	Tetrahydrofolate biosynthesis
+MAB0536	mod057	Tetrahydrofolate biosynthesis
+MAB0537	mod057	Tetrahydrofolate biosynthesis
+MAB0538	mod005	Poorly characterized
+MAB0539	mod005	Poorly characterized
+MAB0540	mod005	Poorly characterized
+MAB0541	mod058	Pantothenate biosynthesis
+MAB0542	mod058	Pantothenate biosynthesis
+MAB0543	mod059	Coenzyme A biosynthesis
+MAB0544	mod031	Aminoacyl-tRNA biosynthesis
+MAB0545	mod009	Transcription & regulation
+MAB0546	mod011	Protein homeostasis
+MAB0547c	mod008	Transport
+MAB0548c	mod008	Transport
+MAB0549c	mod008	Transport
+MAB0550	mod008	Transport
+MAB0551	mod008	Transport
+MAB0552c	mod005	Poorly characterized
+MAB0553c	mod023	Inorganic ion & sulfur metabolism
+MAB0554	mod005	Poorly characterized
+MAB0555	mod016	Secretion & virulence
+MAB0557	mod009	Transcription & regulation
+MAB0558c	mod053	Base excision repair
+MAB0559	mod018	Nitrogen metabolism
+MAB0560	mod028	Cell envelope: peptidoglycan & glycans
+MAB0561	mod005	Poorly characterized
+MAB0562c	mod001	DNA replication, recombination & repair
+MAB0563	mod005	Poorly characterized
+MAB0564c	mod001	DNA replication, recombination & repair
+MAB0565c	mod005	Poorly characterized
+MAB0566c	mod005	Poorly characterized
+MAB0567c	mod023	Inorganic ion & sulfur metabolism
+MAB0568	mod009	Transcription & regulation
+MAB0569	mod060	C5 isoprenoid biosynthesis, non-mevalonate pathway
+MAB0570	mod060	C5 isoprenoid biosynthesis, non-mevalonate pathway
+MAB0571	mod031	Aminoacyl-tRNA biosynthesis
+MAB0572	mod019	Translation
+MAB0573	mod027	Glycerophospholipid metabolism
+MAB0574c	mod061	Glutathione metabolism
+MAB0575c	mod008	Transport
+MAB0576c	mod008	Transport
+MAB0577c	mod008	Transport
+MAB0578c	mod026	Other metabolism
+MAB0579c	mod009	Transcription & regulation
+MAB0580	mod022	Steroid degradation
+MAB0581c	mod005	Poorly characterized
+MAB0582c	mod005	Poorly characterized
+MAB0583c	mod022	Steroid degradation
+MAB0584	mod022	Steroid degradation
+MAB0585	mod022	Steroid degradation
+MAB0586	mod022	Steroid degradation
+MAB0587	mod026	Other metabolism
+MAB0588c	mod062	Arginine and proline metabolism
+MAB0589	mod008	Transport
+MAB0590c	mod005	Poorly characterized
+MAB0591	mod032	Intrinsic & acquired resistance
+MAB0592c	mod005	Poorly characterized
+MAB0593c	mod022	Steroid degradation
+MAB0594c	mod022	Steroid degradation
+MAB0595c	mod022	Steroid degradation
+MAB0596c	mod022	Steroid degradation
+MAB0597	mod022	Steroid degradation
+MAB0598	mod063	Fatty acid biosynthesis
+MAB0599	mod009	Transcription & regulation
+MAB0600	mod041	beta-Oxidation
+MAB0601	mod005	Poorly characterized
+MAB0602c	mod005	Poorly characterized
+MAB0603c	mod022	Steroid degradation
+MAB0604c	mod022	Steroid degradation
+MAB0605c	mod022	Steroid degradation
+MAB0606c	mod022	Steroid degradation
+MAB0607	mod005	Poorly characterized
+MAB0608	mod022	Steroid degradation
+MAB0609c	mod005	Poorly characterized
+MAB0610	mod005	Poorly characterized
+MAB0611	mod022	Steroid degradation
+MAB0612c	mod041	beta-Oxidation
+MAB0613	mod022	Steroid degradation
+MAB0614	mod022	Steroid degradation
+MAB0615	mod022	Steroid degradation
+MAB0616	mod022	Steroid degradation
+MAB0617	mod022	Steroid degradation
+MAB0618	mod022	Steroid degradation
+MAB0619	mod005	Poorly characterized
+MAB0620c	mod005	Poorly characterized
+MAB0621c	mod022	Steroid degradation
+MAB0622c	mod022	Steroid degradation
+MAB0623	mod022	Steroid degradation
+MAB0624	mod064	Dioxin degradation
+MAB0625	mod064	Dioxin degradation
+MAB0626	mod006	Secondary metabolism & detoxification
+MAB0627c	mod005	Poorly characterized
+MAB0628	mod005	Poorly characterized
+MAB0629	mod005	Poorly characterized
+MAB0630	mod016	Secretion & virulence
+MAB0631c	mod008	Transport
+MAB0632c	mod008	Transport
+MAB0633c	mod008	Transport
+MAB0634c	mod008	Transport
+MAB0635c	mod008	Transport
+MAB0636c	mod008	Transport
+MAB0637c	mod011	Protein homeostasis
+MAB0638c	mod027	Glycerophospholipid metabolism
+MAB0639c	mod027	Glycerophospholipid metabolism
+MAB0640c	mod065	Folate biosynthesis
+MAB0641	mod026	Other metabolism
+MAB0642	mod005	Poorly characterized
+MAB0643	mod005	Poorly characterized
+MAB0644c	mod005	Poorly characterized
+MAB0645c	mod001	DNA replication, recombination & repair
+MAB0646c	mod005	Poorly characterized
+MAB0647	mod009	Transcription & regulation
+MAB0648	mod005	Poorly characterized
+MAB0649c	mod005	Poorly characterized
+MAB0650	mod011	Protein homeostasis
+MAB0651c	mod005	Poorly characterized
+MAB0652	mod005	Poorly characterized
+MAB0653	mod011	Protein homeostasis
+MAB0654	mod005	Poorly characterized
+MAB0655	mod005	Poorly characterized
+MAB0656	mod005	Poorly characterized
+MAB0657	mod005	Poorly characterized
+MAB0658	mod005	Poorly characterized
+MAB0659	mod006	Secondary metabolism & detoxification
+MAB0660	mod006	Secondary metabolism & detoxification
+MAB0661	mod006	Secondary metabolism & detoxification
+MAB0662	mod006	Secondary metabolism & detoxification
+MAB0663	mod006	Secondary metabolism & detoxification
+MAB0664	mod016	Secretion & virulence
+MAB0665	mod016	Secretion & virulence
+MAB0666	mod016	Secretion & virulence
+MAB0667	mod023	Inorganic ion & sulfur metabolism
+MAB0668c	mod005	Poorly characterized
+MAB0669	mod016	Secretion & virulence
+MAB0670	mod005	Poorly characterized
+MAB0671	mod005	Poorly characterized
+MAB0672c	mod005	Poorly characterized
+MAB0673	mod013	Signal transduction
+MAB0674	mod013	Signal transduction
+MAB0676c	mod017	Nucleotide metabolism
+MAB0677c	mod008	Transport
+MAB0678	mod009	Transcription & regulation
+MAB0679c	mod005	Poorly characterized
+MAB0680c	mod012	Amino acid metabolism
+MAB0681	mod009	Transcription & regulation
+MAB0682	mod055	Purine metabolism
+MAB0683c	mod005	Poorly characterized
+MAB0684c	mod005	Poorly characterized
+MAB0685	mod012	Amino acid metabolism
+MAB0686	mod009	Transcription & regulation
+MAB0687	mod066	De novo purine biosynthesis
+MAB0688c	mod005	Poorly characterized
+MAB0689	mod066	De novo purine biosynthesis
+MAB0690	mod011	Protein homeostasis
+MAB0691	mod005	Poorly characterized
+MAB0692c	mod008	Transport
+MAB0693	mod015	Stress & persistence
+MAB0694	mod005	Poorly characterized
+MAB0695	mod020	Lipid & fatty acid metabolism
+MAB0696c	mod005	Poorly characterized
+MAB0697	mod066	De novo purine biosynthesis
+MAB0698	mod066	De novo purine biosynthesis
+MAB0699c	mod015	Stress & persistence
+MAB0700c	mod015	Stress & persistence
+MAB0701	mod011	Protein homeostasis
+MAB0703c	mod006	Secondary metabolism & detoxification
+MAB0704c	mod005	Poorly characterized
+MAB0705	mod005	Poorly characterized
+MAB0706c	mod005	Poorly characterized
+MAB0707	mod066	De novo purine biosynthesis
+MAB0708	mod005	Poorly characterized
+MAB0709	mod005	Poorly characterized
+MAB0710	mod005	Poorly characterized
+MAB0711	mod005	Poorly characterized
+MAB0712c	mod005	Poorly characterized
+MAB0713	mod055	Purine metabolism
+MAB0714c	mod005	Poorly characterized
+MAB0715c	mod009	Transcription & regulation
+MAB0716c	mod009	Transcription & regulation
+MAB0717	mod005	Poorly characterized
+MAB0718c	mod005	Poorly characterized
+MAB0719	mod008	Transport
+MAB0720	mod008	Transport
+MAB0721	mod008	Transport
+MAB0722	mod008	Transport
+MAB0723c	mod005	Poorly characterized
+MAB0724c	mod067	Styrene degradation
+MAB0725c	mod009	Transcription & regulation
+MAB0726	mod005	Poorly characterized
+MAB0727	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB0728	mod066	De novo purine biosynthesis
+MAB0729c	mod005	Poorly characterized
+MAB0730c	mod005	Poorly characterized
+MAB0731	mod065	Folate biosynthesis
+MAB0732c	mod005	Poorly characterized
+MAB0733	mod005	Poorly characterized
+MAB0734	mod008	Transport
+MAB0735	mod005	Poorly characterized
+MAB0736	mod005	Poorly characterized
+MAB0737c	mod005	Poorly characterized
+MAB0738	mod009	Transcription & regulation
+MAB0739c	mod005	Poorly characterized
+MAB0740c	mod021	Sulfur relay system
+MAB0741c	mod005	Poorly characterized
+MAB0742c	mod011	Protein homeostasis
+MAB0743c	mod005	Poorly characterized
+MAB0744	mod009	Transcription & regulation
+MAB0745	mod068	Cofactor & vitamin metabolism
+MAB0746	mod038	ABC transporters
+MAB0747	mod038	ABC transporters
+MAB0748	mod038	ABC transporters
+MAB0749	mod038	ABC transporters
+MAB0750	mod005	Poorly characterized
+MAB0751c	mod008	Transport
+MAB0752c	mod028	Cell envelope: peptidoglycan & glycans
+MAB0753c	mod019	Translation
+MAB0754c	mod069	Biosynthesis of unsaturated fatty acids
+MAB0755c	mod005	Poorly characterized
+MAB0756c	mod009	Transcription & regulation
+MAB0757	mod005	Poorly characterized
+MAB0758	mod005	Poorly characterized
+MAB0759c	mod020	Lipid & fatty acid metabolism
+MAB0760c	mod005	Poorly characterized
+MAB0761c	mod020	Lipid & fatty acid metabolism
+MAB0762	mod013	Signal transduction
+MAB0763c	mod005	Poorly characterized
+MAB0764c	mod005	Poorly characterized
+MAB0765	mod005	Poorly characterized
+MAB0766	mod008	Transport
+MAB0767c	mod009	Transcription & regulation
+MAB0768	mod005	Poorly characterized
+MAB0769c	mod009	Transcription & regulation
+MAB0770	mod019	Translation
+MAB0771c	mod008	Transport
+MAB0772c	mod005	Poorly characterized
+MAB0773	mod005	Poorly characterized
+MAB0774c	mod005	Poorly characterized
+MAB0775	mod005	Poorly characterized
+MAB0776	mod005	Poorly characterized
+MAB0777	mod005	Poorly characterized
+MAB0778	mod005	Poorly characterized
+MAB0779	mod005	Poorly characterized
+MAB0780	mod005	Poorly characterized
+MAB0781	mod005	Poorly characterized
+MAB0782	mod005	Poorly characterized
+MAB0783c	mod005	Poorly characterized
+MAB0785	mod005	Poorly characterized
+MAB0786	mod005	Poorly characterized
+MAB0787	mod005	Poorly characterized
+MAB0788	mod005	Poorly characterized
+MAB0789	mod005	Poorly characterized
+MAB0790	mod005	Poorly characterized
+MAB0791	mod005	Poorly characterized
+MAB0792	mod005	Poorly characterized
+MAB0793	mod005	Poorly characterized
+MAB0794	mod005	Poorly characterized
+MAB0795	mod005	Poorly characterized
+MAB0796c	mod005	Poorly characterized
+MAB0797c	mod005	Poorly characterized
+MAB0798c	mod005	Poorly characterized
+MAB0799c	mod005	Poorly characterized
+MAB0800	mod005	Poorly characterized
+MAB0801	mod005	Poorly characterized
+MAB0802	mod005	Poorly characterized
+MAB0803	mod005	Poorly characterized
+MAB0804	mod005	Poorly characterized
+MAB0805	mod005	Poorly characterized
+MAB0806	mod005	Poorly characterized
+MAB0807	mod005	Poorly characterized
+MAB0808c	mod005	Poorly characterized
+MAB0809c	mod016	Secretion & virulence
+MAB0810c	mod009	Transcription & regulation
+MAB0811	mod008	Transport
+MAB0812	mod009	Transcription & regulation
+MAB0813c	mod009	Transcription & regulation
+MAB0815	mod008	Transport
+MAB0816	mod012	Amino acid metabolism
+MAB0817	mod012	Amino acid metabolism
+MAB0818	mod012	Amino acid metabolism
+MAB0819	mod026	Other metabolism
+MAB0820c	mod012	Amino acid metabolism
+MAB0821	mod012	Amino acid metabolism
+MAB0822	mod020	Lipid & fatty acid metabolism
+MAB0823	mod020	Lipid & fatty acid metabolism
+MAB0824	mod020	Lipid & fatty acid metabolism
+MAB0825	mod009	Transcription & regulation
+MAB0826c	mod020	Lipid & fatty acid metabolism
+MAB0827	mod070	Fatty acid biosynthesis, elongation
+MAB0828	mod005	Poorly characterized
+MAB0829	mod005	Poorly characterized
+MAB0830	mod071	Nitrotoluene degradation
+MAB0831	mod005	Poorly characterized
+MAB0832	mod009	Transcription & regulation
+MAB0833	mod005	Poorly characterized
+MAB0834	mod020	Lipid & fatty acid metabolism
+MAB0835c	mod009	Transcription & regulation
+MAB0836c	mod020	Lipid & fatty acid metabolism
+MAB0837c	mod072	Fatty acid degradation
+MAB0838c	mod005	Poorly characterized
+MAB0839c	mod005	Poorly characterized
+MAB0840c	mod005	Poorly characterized
+MAB0841	mod005	Poorly characterized
+MAB0842	mod005	Poorly characterized
+MAB0843	mod005	Poorly characterized
+MAB0844	mod005	Poorly characterized
+MAB0845	mod022	Steroid degradation
+MAB0846	mod020	Lipid & fatty acid metabolism
+MAB0847c	mod073	Lysine biosynthesis
+MAB0848c	mod005	Poorly characterized
+MAB0849c	mod005	Poorly characterized
+MAB0850	mod072	Fatty acid degradation
+MAB0851	mod041	beta-Oxidation
+MAB0852	mod006	Secondary metabolism & detoxification
+MAB0853	mod020	Lipid & fatty acid metabolism
+MAB0854	mod005	Poorly characterized
+MAB0855	mod007	Cell envelope: mycolic acid & lipids
+MAB0856c	mod009	Transcription & regulation
+MAB0857	mod006	Secondary metabolism & detoxification
+MAB0858	mod005	Poorly characterized
+MAB0859	mod005	Poorly characterized
+MAB0860c	mod074	Nucleotide excision repair
+MAB0861	mod005	Poorly characterized
+MAB0862c	mod005	Poorly characterized
+MAB0863	mod005	Poorly characterized
+MAB0864	mod065	Folate biosynthesis
+MAB0865	mod068	Cofactor & vitamin metabolism
+MAB0866	mod065	Folate biosynthesis
+MAB0867c	mod005	Poorly characterized
+MAB0868c	mod005	Poorly characterized
+MAB0869c	mod015	Stress & persistence
+MAB0870c	mod068	Cofactor & vitamin metabolism
+MAB0871c	mod065	Folate biosynthesis
+MAB0872	mod015	Stress & persistence
+MAB0873	mod001	DNA replication, recombination & repair
+MAB0874c	mod005	Poorly characterized
+MAB0875c	mod008	Transport
+MAB0876	mod005	Poorly characterized
+MAB0877c	mod005	Poorly characterized
+MAB0878c	mod005	Poorly characterized
+MAB0879	mod009	Transcription & regulation
+MAB0880	mod008	Transport
+MAB0881	mod019	Translation
+MAB0882	mod005	Poorly characterized
+MAB0883c	mod005	Poorly characterized
+MAB0884c	mod016	Secretion & virulence
+MAB0885c	mod016	Secretion & virulence
+MAB0886c	mod005	Poorly characterized
+MAB0887c	mod005	Poorly characterized
+MAB0888c	mod012	Amino acid metabolism
+MAB0889c	mod005	Poorly characterized
+MAB0890c	mod012	Amino acid metabolism
+MAB0891c	mod009	Transcription & regulation
+MAB0892c	mod009	Transcription & regulation
+MAB0893	mod075	Tyrosine metabolism
+MAB0894c	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB0895c	mod012	Amino acid metabolism
+MAB0896c	mod012	Amino acid metabolism
+MAB0897c	mod012	Amino acid metabolism
+MAB0898	mod009	Transcription & regulation
+MAB0899c	mod005	Poorly characterized
+MAB0900c	mod006	Secondary metabolism & detoxification
+MAB0901c	mod009	Transcription & regulation
+MAB0902	mod006	Secondary metabolism & detoxification
+MAB0903	mod006	Secondary metabolism & detoxification
+MAB0904	mod042	Benzoate degradation
+MAB0905	mod006	Secondary metabolism & detoxification
+MAB0906	mod006	Secondary metabolism & detoxification
+MAB0907	mod006	Secondary metabolism & detoxification
+MAB0908	mod006	Secondary metabolism & detoxification
+MAB0909	mod006	Secondary metabolism & detoxification
+MAB0910	mod006	Secondary metabolism & detoxification
+MAB0911	mod006	Secondary metabolism & detoxification
+MAB0912	mod013	Signal transduction
+MAB0913c	mod042	Benzoate degradation
+MAB0914c	mod042	Benzoate degradation
+MAB0915c	mod005	Poorly characterized
+MAB0916c	mod005	Poorly characterized
+MAB0917c	mod006	Secondary metabolism & detoxification
+MAB0918c	mod005	Poorly characterized
+MAB0919	mod005	Poorly characterized
+MAB0920	mod009	Transcription & regulation
+MAB0923c	mod005	Poorly characterized
+MAB0924c	mod015	Stress & persistence
+MAB0925c	mod009	Transcription & regulation
+MAB0926	mod028	Cell envelope: peptidoglycan & glycans
+MAB0927	mod028	Cell envelope: peptidoglycan & glycans
+MAB0928c	mod052	Cysteine and methionine metabolism
+MAB0929	mod006	Secondary metabolism & detoxification
+MAB0930	mod006	Secondary metabolism & detoxification
+MAB0931c	mod005	Poorly characterized
+MAB0932c	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB0933	mod077	Vitamin B6 metabolism
+MAB0934	mod007	Cell envelope: mycolic acid & lipids
+MAB0935c	mod007	Cell envelope: mycolic acid & lipids
+MAB0936c	mod007	Cell envelope: mycolic acid & lipids
+MAB0937c	mod008	Transport
+MAB0938c	mod007	Cell envelope: mycolic acid & lipids
+MAB0939	mod006	Secondary metabolism & detoxification
+MAB0940	mod008	Transport
+MAB0941	mod005	Poorly characterized
+MAB0942	mod009	Transcription & regulation
+MAB0943	mod005	Poorly characterized
+MAB0944	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB0945	mod032	Intrinsic & acquired resistance
+MAB0946	mod009	Transcription & regulation
+MAB0947c	mod005	Poorly characterized
+MAB0948c	mod005	Poorly characterized
+MAB0949c	mod012	Amino acid metabolism
+MAB0950c	mod008	Transport
+MAB0951	mod005	Poorly characterized
+MAB0952	mod070	Fatty acid biosynthesis, elongation
+MAB0953	mod009	Transcription & regulation
+MAB0954	mod011	Protein homeostasis
+MAB0955c	mod013	Signal transduction
+MAB0956c	mod013	Signal transduction
+MAB0957	mod005	Poorly characterized
+MAB0958c	mod005	Poorly characterized
+MAB0959	mod020	Lipid & fatty acid metabolism
+MAB0960	mod005	Poorly characterized
+MAB0961c	mod006	Secondary metabolism & detoxification
+MAB0962	mod008	Transport
+MAB0963c	mod006	Secondary metabolism & detoxification
+MAB0964	mod015	Stress & persistence
+MAB0965	mod005	Poorly characterized
+MAB0966	mod005	Poorly characterized
+MAB0967	mod005	Poorly characterized
+MAB0968c	mod005	Poorly characterized
+MAB0969	mod009	Transcription & regulation
+MAB0970c	mod008	Transport
+MAB0971	mod005	Poorly characterized
+MAB0972	mod026	Other metabolism
+MAB0973	mod005	Poorly characterized
+MAB0974	mod005	Poorly characterized
+MAB0975c	mod015	Stress & persistence
+MAB0976	mod006	Secondary metabolism & detoxification
+MAB0977c	mod001	DNA replication, recombination & repair
+MAB0978	mod005	Poorly characterized
+MAB0979	mod009	Transcription & regulation
+MAB0980	mod005	Poorly characterized
+MAB0981c	mod020	Lipid & fatty acid metabolism
+MAB0982c	mod020	Lipid & fatty acid metabolism
+MAB0983c	mod026	Other metabolism
+MAB0984c	mod009	Transcription & regulation
+MAB0985	mod025	Aminobenzoate degradation
+MAB0986	mod009	Transcription & regulation
+MAB0987c	mod008	Transport
+MAB0988c	mod008	Transport
+MAB0989	mod009	Transcription & regulation
+MAB0990c	mod005	Poorly characterized
+MAB0992	mod023	Inorganic ion & sulfur metabolism
+MAB0993c	mod009	Transcription & regulation
+MAB0994	mod005	Poorly characterized
+MAB0995	mod005	Poorly characterized
+MAB0997c	mod005	Poorly characterized
+MAB0998	mod009	Transcription & regulation
+MAB0999	mod054	Methane metabolism
+MAB1000	mod005	Poorly characterized
+MAB1001	mod005	Poorly characterized
+MAB1002	mod041	beta-Oxidation
+MAB1003c	mod005	Poorly characterized
+MAB1004c	mod005	Poorly characterized
+MAB1005c	mod038	ABC transporters
+MAB1006c	mod038	ABC transporters
+MAB1007c	mod038	ABC transporters
+MAB1008c	mod038	ABC transporters
+MAB1009c	mod038	ABC transporters
+MAB1010c	mod038	ABC transporters
+MAB1011c	mod038	ABC transporters
+MAB1012c	mod038	ABC transporters
+MAB1013	mod005	Poorly characterized
+MAB1014c	mod028	Cell envelope: peptidoglycan & glycans
+MAB1015c	mod005	Poorly characterized
+MAB1016c	mod005	Poorly characterized
+MAB1017c	mod028	Cell envelope: peptidoglycan & glycans
+MAB1018c	mod028	Cell envelope: peptidoglycan & glycans
+MAB1019c	mod028	Cell envelope: peptidoglycan & glycans
+MAB1020	mod028	Cell envelope: peptidoglycan & glycans
+MAB1021	mod009	Transcription & regulation
+MAB1022	mod005	Poorly characterized
+MAB1023c	mod005	Poorly characterized
+MAB1024	mod009	Transcription & regulation
+MAB1025	mod005	Poorly characterized
+MAB1026c	mod005	Poorly characterized
+MAB1027	mod005	Poorly characterized
+MAB1028c	mod018	Nitrogen metabolism
+MAB1029c	mod009	Transcription & regulation
+MAB1030	mod005	Poorly characterized
+MAB1031c	mod008	Transport
+MAB1032c	mod078	Non-homologous end-joining
+MAB1033	mod078	Non-homologous end-joining
+MAB1034c	mod005	Poorly characterized
+MAB1035c	mod006	Secondary metabolism & detoxification
+MAB1036	mod009	Transcription & regulation
+MAB1037	mod079	Porphyrin metabolism
+MAB1038	mod053	Base excision repair
+MAB1039	mod005	Poorly characterized
+MAB1040	mod023	Inorganic ion & sulfur metabolism
+MAB1041	mod068	Cofactor & vitamin metabolism
+MAB1042c	mod080	Oxidative phosphorylation
+MAB1043c	mod012	Amino acid metabolism
+MAB1044c	mod005	Poorly characterized
+MAB1045	mod005	Poorly characterized
+MAB1046c	mod023	Inorganic ion & sulfur metabolism
+MAB1047c	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB1048c	mod026	Other metabolism
+MAB1049	mod009	Transcription & regulation
+MAB1050c	mod015	Stress & persistence
+MAB1051c	mod081	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+MAB1052c	mod005	Poorly characterized
+MAB1053c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB1054	mod074	Nucleotide excision repair
+MAB1055c	mod028	Cell envelope: peptidoglycan & glycans
+MAB1056	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB1057	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB1058	mod005	Poorly characterized
+MAB1059c	mod006	Secondary metabolism & detoxification
+MAB1060	mod082	Sulfur metabolism
+MAB1061	mod005	Poorly characterized
+MAB1062	mod005	Poorly characterized
+MAB1063	mod066	De novo purine biosynthesis
+MAB1064	mod066	De novo purine biosynthesis
+MAB1065	mod038	ABC transporters
+MAB1066	mod005	Poorly characterized
+MAB1067	mod005	Poorly characterized
+MAB1068c	mod005	Poorly characterized
+MAB1069c	mod020	Lipid & fatty acid metabolism
+MAB1070c	mod020	Lipid & fatty acid metabolism
+MAB1071c	mod020	Lipid & fatty acid metabolism
+MAB1072c	mod020	Lipid & fatty acid metabolism
+MAB1073c	mod041	beta-Oxidation
+MAB1074c	mod005	Poorly characterized
+MAB1075	mod047	Ribosome
+MAB1076	mod013	Signal transduction
+MAB1077	mod013	Signal transduction
+MAB1078	mod011	Protein homeostasis
+MAB1079	mod068	Cofactor & vitamin metabolism
+MAB1080	mod008	Transport
+MAB1081	mod008	Transport
+MAB1082c	mod008	Transport
+MAB1083c	mod005	Poorly characterized
+MAB1084c	mod005	Poorly characterized
+MAB1085c	mod083	Folate transport and metabolism
+MAB1086	mod084	Glycogen biosynthesis
+MAB1087	mod065	Folate biosynthesis
+MAB1088	mod005	Poorly characterized
+MAB1089	mod005	Poorly characterized
+MAB1091	mod005	Poorly characterized
+MAB1092	mod005	Poorly characterized
+MAB1093c	mod023	Inorganic ion & sulfur metabolism
+MAB1094	mod001	DNA replication, recombination & repair
+MAB1095	mod001	DNA replication, recombination & repair
+MAB1096	mod001	DNA replication, recombination & repair
+MAB1097	mod001	DNA replication, recombination & repair
+MAB1098	mod005	Poorly characterized
+MAB1099c	mod005	Poorly characterized
+MAB1100c	mod005	Poorly characterized
+MAB1101	mod001	DNA replication, recombination & repair
+MAB1102	mod005	Poorly characterized
+MAB1103	mod005	Poorly characterized
+MAB1104c	mod005	Poorly characterized
+MAB1105c	mod005	Poorly characterized
+MAB1106c	mod005	Poorly characterized
+MAB1107c	mod005	Poorly characterized
+MAB1108c	mod005	Poorly characterized
+MAB1109c	mod009	Transcription & regulation
+MAB1110	mod008	Transport
+MAB1112c	mod006	Secondary metabolism & detoxification
+MAB1113c	mod005	Poorly characterized
+MAB1114	mod005	Poorly characterized
+MAB1115	mod005	Poorly characterized
+MAB1116	mod005	Poorly characterized
+MAB1117c	mod005	Poorly characterized
+MAB1118c	mod005	Poorly characterized
+MAB1119	mod005	Poorly characterized
+MAB1120c	mod005	Poorly characterized
+MAB1121	mod085	Arginine biosynthesis
+MAB1122c	mod011	Protein homeostasis
+MAB1123	mod019	Translation
+MAB1124c	mod065	Folate biosynthesis
+MAB1125c	mod005	Poorly characterized
+MAB1126c	mod009	Transcription & regulation
+MAB1127c	mod080	Oxidative phosphorylation
+MAB1128c	mod031	Aminoacyl-tRNA biosynthesis
+MAB1129	mod001	DNA replication, recombination & repair
+MAB1130	mod015	Stress & persistence
+MAB1131	mod019	Translation
+MAB1132c	mod008	Transport
+MAB1133c	mod013	Signal transduction
+MAB1134c	mod008	Transport
+MAB1135c	mod008	Transport
+MAB1136	mod009	Transcription & regulation
+MAB1137c	mod007	Cell envelope: mycolic acid & lipids
+MAB1138c	mod009	Transcription & regulation
+MAB1139	mod060	C5 isoprenoid biosynthesis, non-mevalonate pathway
+MAB1140	mod020	Lipid & fatty acid metabolism
+MAB1141c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB1142c	mod019	Translation
+MAB1143c	mod047	Ribosome
+MAB1144c	mod005	Poorly characterized
+MAB1145c	mod005	Poorly characterized
+MAB1146	mod005	Poorly characterized
+MAB1147c	mod087	PRPP biosynthesis, ribose-5P => PRPP
+MAB1148c	mod088	UDP-GlcNAc biosynthesis
+MAB1149	mod009	Transcription & regulation
+MAB1150	mod005	Poorly characterized
+MAB1151	mod005	Poorly characterized
+MAB1152	mod005	Poorly characterized
+MAB1153	mod005	Poorly characterized
+MAB1154	mod005	Poorly characterized
+MAB1155	mod005	Poorly characterized
+MAB1156c	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB1157	mod074	Nucleotide excision repair
+MAB1158	mod089	Pyrimidine metabolism
+MAB1159	mod008	Transport
+MAB1160	mod023	Inorganic ion & sulfur metabolism
+MAB1161c	mod023	Inorganic ion & sulfur metabolism
+MAB1162c	mod008	Transport
+MAB1163c	mod008	Transport
+MAB1164	mod028	Cell envelope: peptidoglycan & glycans
+MAB1165	mod081	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+MAB1166	mod010	Cell division
+MAB1167	mod005	Poorly characterized
+MAB1168	mod023	Inorganic ion & sulfur metabolism
+MAB1169	mod005	Poorly characterized
+MAB1170	mod008	Transport
+MAB1171c	mod005	Poorly characterized
+MAB1172c	mod005	Poorly characterized
+MAB1173c	mod009	Transcription & regulation
+MAB1174c	mod020	Lipid & fatty acid metabolism
+MAB1175	mod005	Poorly characterized
+MAB1176c	mod005	Poorly characterized
+MAB1177	mod005	Poorly characterized
+MAB1178c	mod005	Poorly characterized
+MAB1179c	mod005	Poorly characterized
+MAB1180c	mod005	Poorly characterized
+MAB1181c	mod005	Poorly characterized
+MAB1182	mod012	Amino acid metabolism
+MAB1183	mod005	Poorly characterized
+MAB1184c	mod009	Transcription & regulation
+MAB1185c	mod012	Amino acid metabolism
+MAB1186c	mod090	Valine, leucine and isoleucine degradation
+MAB1187c	mod012	Amino acid metabolism
+MAB1188c	mod012	Amino acid metabolism
+MAB1189c	mod012	Amino acid metabolism
+MAB1190	mod005	Poorly characterized
+MAB1191c	mod066	De novo purine biosynthesis
+MAB1192c	mod072	Fatty acid degradation
+MAB1193c	mod020	Lipid & fatty acid metabolism
+MAB1194	mod020	Lipid & fatty acid metabolism
+MAB1195	mod091	Cysteine biosynthesis, homocysteine + serine => cysteine
+MAB1196	mod005	Poorly characterized
+MAB1197	mod092	Selenocompound metabolism
+MAB1198c	mod005	Poorly characterized
+MAB1199	mod048	Valine, leucine and isoleucine biosynthesis
+MAB1200	mod005	Poorly characterized
+MAB1201c	mod009	Transcription & regulation
+MAB1202c	mod005	Poorly characterized
+MAB1203	mod006	Secondary metabolism & detoxification
+MAB1204	mod005	Poorly characterized
+MAB1205	mod005	Poorly characterized
+MAB1206	mod022	Steroid degradation
+MAB1207	mod005	Poorly characterized
+MAB1208c	mod005	Poorly characterized
+MAB1209	mod093	Terpenoid backbone biosynthesis
+MAB1210c	mod005	Poorly characterized
+MAB1211c	mod022	Steroid degradation
+MAB1212c	mod005	Poorly characterized
+MAB1213c	mod005	Poorly characterized
+MAB1214c	mod094	Steroid biosynthesis
+MAB1215c	mod005	Poorly characterized
+MAB1216c	mod006	Secondary metabolism & detoxification
+MAB1217c	mod009	Transcription & regulation
+MAB1218	mod095	Ascorbate and aldarate metabolism
+MAB1219	mod005	Poorly characterized
+MAB1220	mod005	Poorly characterized
+MAB1221	mod042	Benzoate degradation
+MAB1222	mod005	Poorly characterized
+MAB1223	mod020	Lipid & fatty acid metabolism
+MAB1224	mod005	Poorly characterized
+MAB1225	mod038	ABC transporters
+MAB1226	mod038	ABC transporters
+MAB1227	mod038	ABC transporters
+MAB1228	mod038	ABC transporters
+MAB1229	mod005	Poorly characterized
+MAB1230c	mod005	Poorly characterized
+MAB1231	mod005	Poorly characterized
+MAB1232c	mod022	Steroid degradation
+MAB1233c	mod005	Poorly characterized
+MAB1234c	mod096	Pantothenate and CoA biosynthesis
+MAB1235	mod005	Poorly characterized
+MAB1236	mod097	Cyanoamino acid metabolism
+MAB1237	mod069	Biosynthesis of unsaturated fatty acids
+MAB1238	mod005	Poorly characterized
+MAB1239	mod005	Poorly characterized
+MAB1240	mod028	Cell envelope: peptidoglycan & glycans
+MAB1241c	mod015	Stress & persistence
+MAB1242c	mod005	Poorly characterized
+MAB1243c	mod005	Poorly characterized
+MAB1244c	mod005	Poorly characterized
+MAB1245c	mod005	Poorly characterized
+MAB1246c	mod005	Poorly characterized
+MAB1247c	mod015	Stress & persistence
+MAB1248	mod009	Transcription & regulation
+MAB1249	mod005	Poorly characterized
+MAB1250c	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB1251c	mod098	Gluconeogenesis, oxaloacetate => fructose-6P
+MAB1252	mod005	Poorly characterized
+MAB1253c	mod012	Amino acid metabolism
+MAB1254c	mod002	Mismatch repair
+MAB1255c	mod002	Mismatch repair
+MAB1256c	mod005	Poorly characterized
+MAB1257	mod060	C5 isoprenoid biosynthesis, non-mevalonate pathway
+MAB1258c	mod005	Poorly characterized
+MAB1259c	mod005	Poorly characterized
+MAB1260c	mod008	Transport
+MAB1261	mod005	Poorly characterized
+MAB1262	mod015	Stress & persistence
+MAB1263	mod005	Poorly characterized
+MAB1264	mod005	Poorly characterized
+MAB1265c	mod005	Poorly characterized
+MAB1266	mod019	Translation
+MAB1267	mod005	Poorly characterized
+MAB1268c	mod005	Poorly characterized
+MAB1269	mod005	Poorly characterized
+MAB1270	mod005	Poorly characterized
+MAB1271c	mod023	Inorganic ion & sulfur metabolism
+MAB1272	mod005	Poorly characterized
+MAB1273	mod052	Cysteine and methionine metabolism
+MAB1274	mod008	Transport
+MAB1275	mod008	Transport
+MAB1276c	mod005	Poorly characterized
+MAB1277	mod028	Cell envelope: peptidoglycan & glycans
+MAB1278	mod020	Lipid & fatty acid metabolism
+MAB1279	mod005	Poorly characterized
+MAB1280c	mod016	Secretion & virulence
+MAB1281c	mod005	Poorly characterized
+MAB1282	mod005	Poorly characterized
+MAB1283c	mod005	Poorly characterized
+MAB1284c	mod005	Poorly characterized
+MAB1285c	mod005	Poorly characterized
+MAB1286c	mod016	Secretion & virulence
+MAB1287	mod007	Cell envelope: mycolic acid & lipids
+MAB1288	mod009	Transcription & regulation
+MAB1289c	mod005	Poorly characterized
+MAB1290c	mod015	Stress & persistence
+MAB1291	mod005	Poorly characterized
+MAB1292c	mod005	Poorly characterized
+MAB1293c	mod005	Poorly characterized
+MAB1294c	mod005	Poorly characterized
+MAB1295c	mod005	Poorly characterized
+MAB1296	mod005	Poorly characterized
+MAB1297c	mod005	Poorly characterized
+MAB1298c	mod005	Poorly characterized
+MAB1299c	mod008	Transport
+MAB1300c	mod005	Poorly characterized
+MAB1301c	mod005	Poorly characterized
+MAB1302	mod001	DNA replication, recombination & repair
+MAB1303c	mod005	Poorly characterized
+MAB1304	mod007	Cell envelope: mycolic acid & lipids
+MAB1305	mod005	Poorly characterized
+MAB1306	mod099	One carbon pool by folate
+MAB1307c	mod065	Folate biosynthesis
+MAB1308	mod017	Nucleotide metabolism
+MAB1309c	mod005	Poorly characterized
+MAB1310	mod019	Translation
+MAB1311	mod005	Poorly characterized
+MAB1312	mod023	Inorganic ion & sulfur metabolism
+MAB1313	mod009	Transcription & regulation
+MAB1314	mod005	Poorly characterized
+MAB1315	mod007	Cell envelope: mycolic acid & lipids
+MAB1316	mod068	Cofactor & vitamin metabolism
+MAB1317	mod005	Poorly characterized
+MAB1318c	mod006	Secondary metabolism & detoxification
+MAB1319	mod068	Cofactor & vitamin metabolism
+MAB1320c	mod005	Poorly characterized
+MAB1321	mod008	Transport
+MAB1322	mod005	Poorly characterized
+MAB1323	mod005	Poorly characterized
+MAB1324	mod005	Poorly characterized
+MAB1325c	mod020	Lipid & fatty acid metabolism
+MAB1326c	mod009	Transcription & regulation
+MAB1327	mod100	Energy metabolism (respiration)
+MAB1328	mod012	Amino acid metabolism
+MAB1329	mod028	Cell envelope: peptidoglycan & glycans
+MAB1330	mod101	Proline degradation, proline => glutamate
+MAB1331	mod101	Proline degradation, proline => glutamate
+MAB1332	mod020	Lipid & fatty acid metabolism
+MAB1333	mod005	Poorly characterized
+MAB1334c	mod005	Poorly characterized
+MAB1335c	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB1336	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB1337c	mod009	Transcription & regulation
+MAB1338	mod008	Transport
+MAB1339	mod006	Secondary metabolism & detoxification
+MAB1340	mod005	Poorly characterized
+MAB1341	mod005	Poorly characterized
+MAB1342	mod020	Lipid & fatty acid metabolism
+MAB1343	mod005	Poorly characterized
+MAB1344c	mod005	Poorly characterized
+MAB1345	mod068	Cofactor & vitamin metabolism
+MAB1346	mod028	Cell envelope: peptidoglycan & glycans
+MAB1347c	mod005	Poorly characterized
+MAB1348	mod005	Poorly characterized
+MAB1349	mod053	Base excision repair
+MAB1350	mod005	Poorly characterized
+MAB1351c	mod102	Starch and sucrose metabolism
+MAB1352	mod037	Central carbon metabolism
+MAB1353c	mod009	Transcription & regulation
+MAB1356	mod005	Poorly characterized
+MAB1357c	mod005	Poorly characterized
+MAB1358c	mod032	Intrinsic & acquired resistance
+MAB1359c	mod032	Intrinsic & acquired resistance
+MAB1360c	mod009	Transcription & regulation
+MAB1361c	mod026	Other metabolism
+MAB1362	mod009	Transcription & regulation
+MAB1363	mod009	Transcription & regulation
+MAB1364	mod011	Protein homeostasis
+MAB1365	mod103	Bacterial secretion system
+MAB1366c	mod023	Inorganic ion & sulfur metabolism
+MAB1367c	mod005	Poorly characterized
+MAB1368	mod005	Poorly characterized
+MAB1369	mod037	Central carbon metabolism
+MAB1370c	mod005	Poorly characterized
+MAB1371	mod005	Poorly characterized
+MAB1372	mod038	ABC transporters
+MAB1373	mod038	ABC transporters
+MAB1374	mod038	ABC transporters
+MAB1375	mod038	ABC transporters
+MAB1376	mod005	Poorly characterized
+MAB1377c	mod005	Poorly characterized
+MAB1378c	mod008	Transport
+MAB1379c	mod009	Transcription & regulation
+MAB1380	mod005	Poorly characterized
+MAB1381	mod020	Lipid & fatty acid metabolism
+MAB1382	mod020	Lipid & fatty acid metabolism
+MAB1383	mod005	Poorly characterized
+MAB1384	mod030	Pyruvate metabolism
+MAB1385	mod008	Transport
+MAB1386	mod020	Lipid & fatty acid metabolism
+MAB1387	mod020	Lipid & fatty acid metabolism
+MAB1388c	mod020	Lipid & fatty acid metabolism
+MAB1389c	mod020	Lipid & fatty acid metabolism
+MAB1390c	mod068	Cofactor & vitamin metabolism
+MAB1391	mod009	Transcription & regulation
+MAB1392c	mod020	Lipid & fatty acid metabolism
+MAB1393c	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB1394c	mod005	Poorly characterized
+MAB1395	mod032	Intrinsic & acquired resistance
+MAB1396	mod032	Intrinsic & acquired resistance
+MAB1397c	mod005	Poorly characterized
+MAB1398c	mod104	Lysine degradation, aminoadipate route
+MAB1399	mod011	Protein homeostasis
+MAB1400	mod009	Transcription & regulation
+MAB1401c	mod005	Poorly characterized
+MAB1402c	mod005	Poorly characterized
+MAB1403	mod019	Translation
+MAB1404	mod005	Poorly characterized
+MAB1405	mod005	Poorly characterized
+MAB1406c	mod006	Secondary metabolism & detoxification
+MAB1407c	mod105	Glyoxylate and dicarboxylate metabolism
+MAB1408c	mod026	Other metabolism
+MAB1409c	mod032	Intrinsic & acquired resistance
+MAB1410c	mod017	Nucleotide metabolism
+MAB1411	mod008	Transport
+MAB1412	mod005	Poorly characterized
+MAB1413	mod005	Poorly characterized
+MAB1414c	mod008	Transport
+MAB1415c	mod038	ABC transporters
+MAB1416	mod005	Poorly characterized
+MAB1417	mod005	Poorly characterized
+MAB1418	mod005	Poorly characterized
+MAB1419c	mod013	Signal transduction
+MAB1420	mod001	DNA replication, recombination & repair
+MAB1421	mod005	Poorly characterized
+MAB1422c	mod020	Lipid & fatty acid metabolism
+MAB1423	mod005	Poorly characterized
+MAB1424c	mod009	Transcription & regulation
+MAB1425	mod005	Poorly characterized
+MAB1426	mod006	Secondary metabolism & detoxification
+MAB1427c	mod006	Secondary metabolism & detoxification
+MAB1428	mod005	Poorly characterized
+MAB1429	mod008	Transport
+MAB1430c	mod009	Transcription & regulation
+MAB1431	mod005	Poorly characterized
+MAB1432	mod005	Poorly characterized
+MAB1433	mod031	Aminoacyl-tRNA biosynthesis
+MAB1434	mod049	Lysine biosynthesis, succinyl-DAP pathway
+MAB1435	mod106	Threonine biosynthesis
+MAB1436	mod106	Threonine biosynthesis
+MAB1437	mod106	Threonine biosynthesis
+MAB1438	mod009	Transcription & regulation
+MAB1439c	mod005	Poorly characterized
+MAB1440c	mod005	Poorly characterized
+MAB1441	mod047	Ribosome
+MAB1442	mod019	Translation
+MAB1443	mod019	Translation
+MAB1444	mod019	Translation
+MAB1445	mod034	Galactofuranan biosynthesis
+MAB1446	mod100	Energy metabolism (respiration)
+MAB1447	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1448	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1449	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1450	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1451	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1452	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1453	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1454	mod107	F-type ATPase, prokaryotes and chloroplasts
+MAB1455	mod005	Poorly characterized
+MAB1456c	mod108	Cobalamin biosynthesis
+MAB1457	mod109	UDP-MurNAc biosynthesis
+MAB1458	mod005	Poorly characterized
+MAB1459c	mod013	Signal transduction
+MAB1460	mod001	DNA replication, recombination & repair
+MAB1461	mod005	Poorly characterized
+MAB1462c	mod090	Valine, leucine and isoleucine degradation
+MAB1463	mod072	Fatty acid degradation
+MAB1464	mod005	Poorly characterized
+MAB1465	mod015	Stress & persistence
+MAB1466c	mod011	Protein homeostasis
+MAB1467c	mod037	Central carbon metabolism
+MAB1468c	mod102	Starch and sucrose metabolism
+MAB1469	mod102	Starch and sucrose metabolism
+MAB1470c	mod005	Poorly characterized
+MAB1471c	mod001	DNA replication, recombination & repair
+MAB1472c	mod110	Nicotinate and nicotinamide metabolism
+MAB1473c	mod005	Poorly characterized
+MAB1474c	mod110	Nicotinate and nicotinamide metabolism
+MAB1475	mod011	Protein homeostasis
+MAB1476	mod015	Stress & persistence
+MAB1477	mod011	Protein homeostasis
+MAB1478	mod021	Sulfur relay system
+MAB1479	mod021	Sulfur relay system
+MAB1480	mod012	Amino acid metabolism
+MAB1481	mod011	Protein homeostasis
+MAB1482	mod028	Cell envelope: peptidoglycan & glycans
+MAB1483	mod005	Poorly characterized
+MAB1484	mod019	Translation
+MAB1485	mod055	Purine metabolism
+MAB1486c	mod005	Poorly characterized
+MAB1487c	mod005	Poorly characterized
+MAB1488c	mod005	Poorly characterized
+MAB1489	mod020	Lipid & fatty acid metabolism
+MAB1490	mod005	Poorly characterized
+MAB1491	mod005	Poorly characterized
+MAB1492	mod001	DNA replication, recombination & repair
+MAB1493c	mod020	Lipid & fatty acid metabolism
+MAB1494	mod009	Transcription & regulation
+MAB1495	mod100	Energy metabolism (respiration)
+MAB1496c	mod032	Intrinsic & acquired resistance
+MAB1497c	mod009	Transcription & regulation
+MAB1498c	mod009	Transcription & regulation
+MAB1499	mod111	Phosphonate and phosphinate metabolism
+MAB1500	mod005	Poorly characterized
+MAB1501	mod038	ABC transporters
+MAB1502	mod038	ABC transporters
+MAB1503	mod038	ABC transporters
+MAB1504	mod038	ABC transporters
+MAB1505	mod005	Poorly characterized
+MAB1506c	mod020	Lipid & fatty acid metabolism
+MAB1507	mod005	Poorly characterized
+MAB1508c	mod009	Transcription & regulation
+MAB1509	mod005	Poorly characterized
+MAB1510	mod005	Poorly characterized
+MAB1511	mod028	Cell envelope: peptidoglycan & glycans
+MAB1512	mod112	Fatty acid biosynthesis, initiation
+MAB1513	mod020	Lipid & fatty acid metabolism
+MAB1514	mod005	Poorly characterized
+MAB1515c	mod015	Stress & persistence
+MAB1516	mod005	Poorly characterized
+MAB1517c	mod005	Poorly characterized
+MAB1518	mod009	Transcription & regulation
+MAB1519	mod005	Poorly characterized
+MAB1520c	mod008	Transport
+MAB1521	mod013	Signal transduction
+MAB1522	mod013	Signal transduction
+MAB1523c	mod005	Poorly characterized
+MAB1524c	mod008	Transport
+MAB1525c	mod009	Transcription & regulation
+MAB1526	mod026	Other metabolism
+MAB1527	mod005	Poorly characterized
+MAB1528c	mod026	Other metabolism
+MAB1529c	mod020	Lipid & fatty acid metabolism
+MAB1530	mod028	Cell envelope: peptidoglycan & glycans
+MAB1531c	mod010	Cell division
+MAB1533c	mod017	Nucleotide metabolism
+MAB1534	mod005	Poorly characterized
+MAB1535c	mod005	Poorly characterized
+MAB1536	mod009	Transcription & regulation
+MAB1537c	mod026	Other metabolism
+MAB1538	mod008	Transport
+MAB1539c	mod005	Poorly characterized
+MAB1540	mod008	Transport
+MAB1541	mod005	Poorly characterized
+MAB1542c	mod008	Transport
+MAB1543	mod005	Poorly characterized
+MAB1544c	mod113	Assimilatory sulfate reduction
+MAB1545c	mod113	Assimilatory sulfate reduction
+MAB1546c	mod007	Cell envelope: mycolic acid & lipids
+MAB1547c	mod023	Inorganic ion & sulfur metabolism
+MAB1548c	mod005	Poorly characterized
+MAB1549c	mod009	Transcription & regulation
+MAB1550	mod005	Poorly characterized
+MAB1551c	mod005	Poorly characterized
+MAB1552	mod009	Transcription & regulation
+MAB1553c	mod005	Poorly characterized
+MAB1554	mod013	Signal transduction
+MAB1555	mod005	Poorly characterized
+MAB1556	mod005	Poorly characterized
+MAB1557	mod100	Energy metabolism (respiration)
+MAB1558c	mod023	Inorganic ion & sulfur metabolism
+MAB1559	mod002	Mismatch repair
+MAB1560	mod019	Translation
+MAB1561	mod114	Taurine and hypotaurine metabolism
+MAB1562	mod026	Other metabolism
+MAB1563	mod005	Poorly characterized
+MAB1564c	mod006	Secondary metabolism & detoxification
+MAB1565c	mod115	Galactose metabolism
+MAB1566c	mod015	Stress & persistence
+MAB1567	mod005	Poorly characterized
+MAB1568	mod005	Poorly characterized
+MAB1569	mod005	Poorly characterized
+MAB1570	mod005	Poorly characterized
+MAB1571c	mod011	Protein homeostasis
+MAB1572	mod015	Stress & persistence
+MAB1573c	mod011	Protein homeostasis
+MAB1574	mod116	Pentose phosphate pathway, non-oxidative phase
+MAB1575	mod053	Base excision repair
+MAB1576	mod009	Transcription & regulation
+MAB1577c	mod005	Poorly characterized
+MAB1578c	mod009	Transcription & regulation
+MAB1579	mod117	Mycolic acid biosynthesis (TMM => TDM/mAGP)
+MAB1580	mod011	Protein homeostasis
+MAB1581	mod011	Protein homeostasis
+MAB1582	mod011	Protein homeostasis
+MAB1583	mod011	Protein homeostasis
+MAB1584	mod005	Poorly characterized
+MAB1585	mod005	Poorly characterized
+MAB1586c	mod005	Poorly characterized
+MAB1587c	mod069	Biosynthesis of unsaturated fatty acids
+MAB1588c	mod069	Biosynthesis of unsaturated fatty acids
+MAB1589	mod009	Transcription & regulation
+MAB1590c	mod005	Poorly characterized
+MAB1591	mod005	Poorly characterized
+MAB1592c	mod068	Cofactor & vitamin metabolism
+MAB1593c	mod100	Energy metabolism (respiration)
+MAB1594	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB1595	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB1596	mod005	Poorly characterized
+MAB1597	mod015	Stress & persistence
+MAB1598	mod065	Folate biosynthesis
+MAB1599	mod005	Poorly characterized
+MAB1600c	mod005	Poorly characterized
+MAB1601c	mod005	Poorly characterized
+MAB1602	mod005	Poorly characterized
+MAB1603	mod031	Aminoacyl-tRNA biosynthesis
+MAB1604	mod057	Tetrahydrofolate biosynthesis
+MAB1605	mod005	Poorly characterized
+MAB1606	mod118	Adenine ribonucleotide biosynthesis
+MAB1607	mod019	Translation
+MAB1608c	mod005	Poorly characterized
+MAB1609c	mod005	Poorly characterized
+MAB1610	mod047	Ribosome
+MAB1611	mod047	Ribosome
+MAB1612	mod019	Translation
+MAB1613	mod119	Proline biosynthesis, glutamate => proline
+MAB1614	mod005	Poorly characterized
+MAB1615	mod005	Poorly characterized
+MAB1616	mod005	Poorly characterized
+MAB1617c	mod003	Pentose phosphate pathway
+MAB1618	mod119	Proline biosynthesis, glutamate => proline
+MAB1619	mod005	Poorly characterized
+MAB1620	mod005	Poorly characterized
+MAB1621	mod120	NAD biosynthesis
+MAB1622	mod019	Translation
+MAB1623	mod037	Central carbon metabolism
+MAB1624	mod020	Lipid & fatty acid metabolism
+MAB1625	mod005	Poorly characterized
+MAB1626	mod001	DNA replication, recombination & repair
+MAB1627	mod001	DNA replication, recombination & repair
+MAB1628c	mod005	Poorly characterized
+MAB1629c	mod005	Poorly characterized
+MAB1630c	mod005	Poorly characterized
+MAB1631c	mod005	Poorly characterized
+MAB1632c	mod005	Poorly characterized
+MAB1633	mod002	Mismatch repair
+MAB1634c	mod047	Ribosome
+MAB1635	mod005	Poorly characterized
+MAB1636	mod005	Poorly characterized
+MAB1637	mod005	Poorly characterized
+MAB1638	mod009	Transcription & regulation
+MAB1639c	mod015	Stress & persistence
+MAB1640	mod019	Translation
+MAB1641	mod006	Secondary metabolism & detoxification
+MAB1642	mod005	Poorly characterized
+MAB1643	mod102	Starch and sucrose metabolism
+MAB1644	mod005	Poorly characterized
+MAB1645	mod005	Poorly characterized
+MAB1646c	mod005	Poorly characterized
+MAB1647c	mod005	Poorly characterized
+MAB1648c	mod005	Poorly characterized
+MAB1649c	mod005	Poorly characterized
+MAB1650c	mod005	Poorly characterized
+MAB1651	mod005	Poorly characterized
+MAB1652	mod008	Transport
+MAB1653	mod008	Transport
+MAB1654	mod008	Transport
+MAB1655	mod008	Transport
+MAB1656	mod005	Poorly characterized
+MAB1657c	mod005	Poorly characterized
+MAB1658c	mod068	Cofactor & vitamin metabolism
+MAB1659c	mod113	Assimilatory sulfate reduction
+MAB1660c	mod113	Assimilatory sulfate reduction
+MAB1661c	mod113	Assimilatory sulfate reduction
+MAB1662c	mod113	Assimilatory sulfate reduction
+MAB1663	mod068	Cofactor & vitamin metabolism
+MAB1664c	mod005	Poorly characterized
+MAB1665	mod009	Transcription & regulation
+MAB1666	mod011	Protein homeostasis
+MAB1667	mod019	Translation
+MAB1668	mod005	Poorly characterized
+MAB1669	mod019	Translation
+MAB1670	mod008	Transport
+MAB1671	mod005	Poorly characterized
+MAB1672	mod019	Translation
+MAB1673	mod005	Poorly characterized
+MAB1674c	mod026	Other metabolism
+MAB1675	mod004	Homologous recombination
+MAB1676	mod028	Cell envelope: peptidoglycan & glycans
+MAB1677	mod005	Poorly characterized
+MAB1678c	mod009	Transcription & regulation
+MAB1679c	mod009	Transcription & regulation
+MAB1680	mod005	Poorly characterized
+MAB1681	mod121	Sphingolipid metabolism
+MAB1682	mod026	Other metabolism
+MAB1683	mod020	Lipid & fatty acid metabolism
+MAB1684	mod122	Glycine, serine and threonine metabolism
+MAB1685	mod122	Glycine, serine and threonine metabolism
+MAB1686	mod005	Poorly characterized
+MAB1687	mod005	Poorly characterized
+MAB1688	mod005	Poorly characterized
+MAB1689	mod008	Transport
+MAB1690	mod008	Transport
+MAB1691	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB1692	mod006	Secondary metabolism & detoxification
+MAB1693	mod038	ABC transporters
+MAB1694	mod038	ABC transporters
+MAB1695	mod038	ABC transporters
+MAB1696	mod038	ABC transporters
+MAB1697	mod008	Transport
+MAB1698	mod038	ABC transporters
+MAB1699	mod038	ABC transporters
+MAB1700	mod038	ABC transporters
+MAB1701	mod005	Poorly characterized
+MAB1702	mod031	Aminoacyl-tRNA biosynthesis
+MAB1703	mod114	Taurine and hypotaurine metabolism
+MAB1704c	mod052	Cysteine and methionine metabolism
+MAB1705c	mod009	Transcription & regulation
+MAB1706c	mod005	Poorly characterized
+MAB1707	mod055	Purine metabolism
+MAB1708	mod123	DNA replication
+MAB1709c	mod005	Poorly characterized
+MAB1710c	mod005	Poorly characterized
+MAB1711c	mod005	Poorly characterized
+MAB1712	mod008	Transport
+MAB1713	mod008	Transport
+MAB1714	mod038	ABC transporters
+MAB1715c	mod008	Transport
+MAB1716c	mod008	Transport
+MAB1717c	mod008	Transport
+MAB1718	mod011	Protein homeostasis
+MAB1719	mod011	Protein homeostasis
+MAB1720	mod013	Signal transduction
+MAB1721	mod013	Signal transduction
+MAB1722	mod005	Poorly characterized
+MAB1723	mod040	Mobilome
+MAB1724c	mod005	Poorly characterized
+MAB1725c	mod026	Other metabolism
+MAB1726	mod005	Poorly characterized
+MAB1727c	mod005	Poorly characterized
+MAB1728	mod005	Poorly characterized
+MAB1729	mod040	Mobilome
+MAB1730	mod005	Poorly characterized
+MAB1731	mod005	Poorly characterized
+MAB1732	mod009	Transcription & regulation
+MAB1733	mod005	Poorly characterized
+MAB1734	mod005	Poorly characterized
+MAB1735	mod005	Poorly characterized
+MAB1736	mod005	Poorly characterized
+MAB1737	mod005	Poorly characterized
+MAB1738	mod005	Poorly characterized
+MAB1739	mod005	Poorly characterized
+MAB1740	mod005	Poorly characterized
+MAB1741	mod005	Poorly characterized
+MAB1742	mod005	Poorly characterized
+MAB1743	mod040	Mobilome
+MAB1744	mod040	Mobilome
+MAB1745	mod005	Poorly characterized
+MAB1746	mod005	Poorly characterized
+MAB1747	mod040	Mobilome
+MAB1748	mod040	Mobilome
+MAB1749	mod005	Poorly characterized
+MAB1750	mod005	Poorly characterized
+MAB1751	mod005	Poorly characterized
+MAB1752	mod005	Poorly characterized
+MAB1753	mod005	Poorly characterized
+MAB1754	mod040	Mobilome
+MAB1755	mod005	Poorly characterized
+MAB1756	mod009	Transcription & regulation
+MAB1757	mod005	Poorly characterized
+MAB1758	mod005	Poorly characterized
+MAB1759	mod005	Poorly characterized
+MAB1760	mod005	Poorly characterized
+MAB1761	mod005	Poorly characterized
+MAB1762	mod015	Stress & persistence
+MAB1763	mod015	Stress & persistence
+MAB1764	mod005	Poorly characterized
+MAB1765	mod005	Poorly characterized
+MAB1766	mod005	Poorly characterized
+MAB1767	mod005	Poorly characterized
+MAB1768	mod005	Poorly characterized
+MAB1769	mod005	Poorly characterized
+MAB1770	mod005	Poorly characterized
+MAB1771	mod005	Poorly characterized
+MAB1773c	mod005	Poorly characterized
+MAB1774	mod006	Secondary metabolism & detoxification
+MAB1775	mod005	Poorly characterized
+MAB1776	mod005	Poorly characterized
+MAB1777	mod005	Poorly characterized
+MAB1778	mod005	Poorly characterized
+MAB1779	mod005	Poorly characterized
+MAB1780	mod005	Poorly characterized
+MAB1781	mod005	Poorly characterized
+MAB1782	mod040	Mobilome
+MAB1783	mod005	Poorly characterized
+MAB1784	mod040	Mobilome
+MAB1785	mod040	Mobilome
+MAB1786	mod040	Mobilome
+MAB1787	mod040	Mobilome
+MAB1788	mod040	Mobilome
+MAB1789	mod040	Mobilome
+MAB1790	mod040	Mobilome
+MAB1791	mod005	Poorly characterized
+MAB1792	mod040	Mobilome
+MAB1793	mod040	Mobilome
+MAB1794	mod040	Mobilome
+MAB1795	mod005	Poorly characterized
+MAB1796	mod040	Mobilome
+MAB1797	mod040	Mobilome
+MAB1798	mod040	Mobilome
+MAB1799	mod040	Mobilome
+MAB1800	mod040	Mobilome
+MAB1801	mod040	Mobilome
+MAB1802	mod040	Mobilome
+MAB1803	mod040	Mobilome
+MAB1804	mod040	Mobilome
+MAB1805	mod040	Mobilome
+MAB1806	mod040	Mobilome
+MAB1807	mod040	Mobilome
+MAB1808	mod040	Mobilome
+MAB1809	mod040	Mobilome
+MAB1810	mod040	Mobilome
+MAB1811	mod005	Poorly characterized
+MAB1812c	mod005	Poorly characterized
+MAB1813	mod040	Mobilome
+MAB1814	mod040	Mobilome
+MAB1815	mod005	Poorly characterized
+MAB1816c	mod040	Mobilome
+MAB1817c	mod009	Transcription & regulation
+MAB1818	mod005	Poorly characterized
+MAB1819c	mod005	Poorly characterized
+MAB1820c	mod040	Mobilome
+MAB1821	mod005	Poorly characterized
+MAB1822	mod005	Poorly characterized
+MAB1823c	mod005	Poorly characterized
+MAB1825c	mod005	Poorly characterized
+MAB1826	mod005	Poorly characterized
+MAB1827c	mod005	Poorly characterized
+MAB1828	mod016	Secretion & virulence
+MAB1829	mod005	Poorly characterized
+MAB1830	mod016	Secretion & virulence
+MAB1831	mod016	Secretion & virulence
+MAB1832	mod028	Cell envelope: peptidoglycan & glycans
+MAB1833	mod005	Poorly characterized
+MAB1834	mod005	Poorly characterized
+MAB1835c	mod005	Poorly characterized
+MAB1836	mod005	Poorly characterized
+MAB1837c	mod005	Poorly characterized
+MAB1838	mod017	Nucleotide metabolism
+MAB1839	mod013	Signal transduction
+MAB1840c	mod026	Other metabolism
+MAB1841c	mod100	Energy metabolism (respiration)
+MAB1842c	mod015	Stress & persistence
+MAB1843	mod028	Cell envelope: peptidoglycan & glycans
+MAB1844	mod005	Poorly characterized
+MAB1845c	mod005	Poorly characterized
+MAB1846	mod008	Transport
+MAB1847	mod011	Protein homeostasis
+MAB1848	mod011	Protein homeostasis
+MAB1849	mod011	Protein homeostasis
+MAB1850c	mod005	Poorly characterized
+MAB1851	mod020	Lipid & fatty acid metabolism
+MAB1852c	mod005	Poorly characterized
+MAB1853c	mod005	Poorly characterized
+MAB1854c	mod102	Starch and sucrose metabolism
+MAB1855c	mod005	Poorly characterized
+MAB1856	mod009	Transcription & regulation
+MAB1857c	mod009	Transcription & regulation
+MAB1858	mod032	Intrinsic & acquired resistance
+MAB1859	mod032	Intrinsic & acquired resistance
+MAB1860	mod032	Intrinsic & acquired resistance
+MAB1861c	mod009	Transcription & regulation
+MAB1862	mod020	Lipid & fatty acid metabolism
+MAB1863	mod041	beta-Oxidation
+MAB1864	mod041	beta-Oxidation
+MAB1865	mod020	Lipid & fatty acid metabolism
+MAB1866c	mod006	Secondary metabolism & detoxification
+MAB1867	mod013	Signal transduction
+MAB1868c	mod005	Poorly characterized
+MAB1869c	mod006	Secondary metabolism & detoxification
+MAB1870	mod032	Intrinsic & acquired resistance
+MAB1871	mod005	Poorly characterized
+MAB1872c	mod005	Poorly characterized
+MAB1873c	mod009	Transcription & regulation
+MAB1874	mod005	Poorly characterized
+MAB1875c	mod005	Poorly characterized
+MAB1876c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB1877c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB1878c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB1879c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB1880c	mod009	Transcription & regulation
+MAB1881c	mod009	Transcription & regulation
+MAB1882c	mod005	Poorly characterized
+MAB1883c	mod005	Poorly characterized
+MAB1884c	mod037	Central carbon metabolism
+MAB1885	mod005	Poorly characterized
+MAB1886	mod005	Poorly characterized
+MAB1887	mod015	Stress & persistence
+MAB1888	mod005	Poorly characterized
+MAB1889	mod005	Poorly characterized
+MAB1890c	mod005	Poorly characterized
+MAB1891	mod008	Transport
+MAB1892	mod005	Poorly characterized
+MAB1893	mod005	Poorly characterized
+MAB1894c	mod005	Poorly characterized
+MAB1895c	mod005	Poorly characterized
+MAB1896c	mod016	Secretion & virulence
+MAB1897c	mod008	Transport
+MAB1898	mod108	Cobalamin biosynthesis
+MAB1899c	mod100	Energy metabolism (respiration)
+MAB1900c	mod013	Signal transduction
+MAB1901c	mod026	Other metabolism
+MAB1902	mod039	Histidine biosynthesis
+MAB1903	mod005	Poorly characterized
+MAB1904	mod005	Poorly characterized
+MAB1905	mod001	DNA replication, recombination & repair
+MAB1906	mod079	Porphyrin metabolism
+MAB1907	mod005	Poorly characterized
+MAB1908c	mod005	Poorly characterized
+MAB1909c	mod011	Protein homeostasis
+MAB1910c	mod005	Poorly characterized
+MAB1911c	mod005	Poorly characterized
+MAB1912c	mod005	Poorly characterized
+MAB1913	mod019	Translation
+MAB1914c	mod005	Poorly characterized
+MAB1915	mod007	Cell envelope: mycolic acid & lipids
+MAB1916c	mod096	Pantothenate and CoA biosynthesis
+MAB1917	mod051	Glycerolipid metabolism
+MAB1918	mod011	Protein homeostasis
+MAB1919	mod026	Other metabolism
+MAB1920	mod124	Ornithine-ammonia cycle
+MAB1921	mod013	Signal transduction
+MAB1922	mod008	Transport
+MAB1923c	mod005	Poorly characterized
+MAB1924	mod009	Transcription & regulation
+MAB1925	mod005	Poorly characterized
+MAB1926	mod013	Signal transduction
+MAB1927	mod013	Signal transduction
+MAB1928c	mod005	Poorly characterized
+MAB1929	mod005	Poorly characterized
+MAB1930c	mod005	Poorly characterized
+MAB1931c	mod005	Poorly characterized
+MAB1932c	mod011	Protein homeostasis
+MAB1933c	mod124	Ornithine-ammonia cycle
+MAB1934	mod005	Poorly characterized
+MAB1935	mod008	Transport
+MAB1936	mod005	Poorly characterized
+MAB1937	mod006	Secondary metabolism & detoxification
+MAB1938c	mod009	Transcription & regulation
+MAB1939	mod006	Secondary metabolism & detoxification
+MAB1940c	mod005	Poorly characterized
+MAB1942c	mod125	Lipoic acid metabolism
+MAB1943c	mod125	Lipoic acid metabolism
+MAB1944c	mod005	Poorly characterized
+MAB1945c	mod037	Central carbon metabolism
+MAB1946	mod005	Poorly characterized
+MAB1947	mod005	Poorly characterized
+MAB1948c	mod011	Protein homeostasis
+MAB1949	mod126	Glycine cleavage system
+MAB1950	mod127	Valine/isoleucine biosynthesis
+MAB1951c	mod005	Poorly characterized
+MAB1952c	mod079	Porphyrin metabolism
+MAB1953c	mod079	Porphyrin metabolism
+MAB1954c	mod079	Porphyrin metabolism
+MAB1955c	mod005	Poorly characterized
+MAB1956	mod105	Glyoxylate and dicarboxylate metabolism
+MAB1957	mod023	Inorganic ion & sulfur metabolism
+MAB1958c	mod005	Poorly characterized
+MAB1959	mod055	Purine metabolism
+MAB1960c	mod024	Alanine, aspartate and glutamate metabolism
+MAB1961	mod080	Oxidative phosphorylation
+MAB1962	mod080	Oxidative phosphorylation
+MAB1963	mod008	Transport
+MAB1964	mod005	Poorly characterized
+MAB1965c	mod005	Poorly characterized
+MAB1966c	mod080	Oxidative phosphorylation
+MAB1967c	mod080	Oxidative phosphorylation
+MAB1968c	mod080	Oxidative phosphorylation
+MAB1969c	mod080	Oxidative phosphorylation
+MAB1970	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB1971c	mod002	Mismatch repair
+MAB1972c	mod005	Poorly characterized
+MAB1973	mod005	Poorly characterized
+MAB1974	mod028	Cell envelope: peptidoglycan & glycans
+MAB1975	mod005	Poorly characterized
+MAB1976	mod007	Cell envelope: mycolic acid & lipids
+MAB1977	mod005	Poorly characterized
+MAB1978c	mod063	Fatty acid biosynthesis
+MAB1979	mod005	Poorly characterized
+MAB1980c	mod006	Secondary metabolism & detoxification
+MAB1981	mod005	Poorly characterized
+MAB1982	mod008	Transport
+MAB1983	mod005	Poorly characterized
+MAB1984	mod027	Glycerophospholipid metabolism
+MAB1985	mod007	Cell envelope: mycolic acid & lipids
+MAB1986	mod019	Translation
+MAB1987	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB1988c	mod013	Signal transduction
+MAB1989c	mod005	Poorly characterized
+MAB1990	mod009	Transcription & regulation
+MAB1991c	mod007	Cell envelope: mycolic acid & lipids
+MAB1992c	mod093	Terpenoid backbone biosynthesis
+MAB1993	mod099	One carbon pool by folate
+MAB1994c	mod005	Poorly characterized
+MAB1995c	mod005	Poorly characterized
+MAB1996	mod005	Poorly characterized
+MAB1997	mod009	Transcription & regulation
+MAB1998	mod019	Translation
+MAB1999	mod010	Cell division
+MAB2000	mod014	Peptidoglycan biosynthesis
+MAB2001	mod014	Peptidoglycan biosynthesis
+MAB2002	mod014	Peptidoglycan biosynthesis
+MAB2003	mod014	Peptidoglycan biosynthesis
+MAB2004	mod014	Peptidoglycan biosynthesis
+MAB2005	mod014	Peptidoglycan biosynthesis
+MAB2006	mod014	Peptidoglycan biosynthesis
+MAB2007	mod014	Peptidoglycan biosynthesis
+MAB2008	mod010	Cell division
+MAB2009	mod010	Cell division
+MAB2010	mod005	Poorly characterized
+MAB2011	mod068	Cofactor & vitamin metabolism
+MAB2012	mod010	Cell division
+MAB2013c	mod005	Poorly characterized
+MAB2014c	mod009	Transcription & regulation
+MAB2015c	mod005	Poorly characterized
+MAB2016	mod005	Poorly characterized
+MAB2017	mod010	Cell division
+MAB2018	mod005	Poorly characterized
+MAB2019	mod014	Peptidoglycan biosynthesis
+MAB2020c	mod005	Poorly characterized
+MAB2021c	mod005	Poorly characterized
+MAB2022	mod009	Transcription & regulation
+MAB2023c	mod009	Transcription & regulation
+MAB2024	mod026	Other metabolism
+MAB2025	mod008	Transport
+MAB2026	mod012	Amino acid metabolism
+MAB2027	mod005	Poorly characterized
+MAB2028	mod007	Cell envelope: mycolic acid & lipids
+MAB2029	mod007	Cell envelope: mycolic acid & lipids
+MAB2030	mod007	Cell envelope: mycolic acid & lipids
+MAB2031	mod006	Secondary metabolism & detoxification
+MAB2032	mod070	Fatty acid biosynthesis, elongation
+MAB2033	mod020	Lipid & fatty acid metabolism
+MAB2034	mod007	Cell envelope: mycolic acid & lipids
+MAB2035	mod007	Cell envelope: mycolic acid & lipids
+MAB2036	mod008	Transport
+MAB2037	mod008	Transport
+MAB2038	mod008	Transport
+MAB2039	mod020	Lipid & fatty acid metabolism
+MAB2040c	mod005	Poorly characterized
+MAB2041c	mod026	Other metabolism
+MAB2042c	mod005	Poorly characterized
+MAB2043	mod009	Transcription & regulation
+MAB2044	mod005	Poorly characterized
+MAB2045	mod005	Poorly characterized
+MAB2046	mod009	Transcription & regulation
+MAB2047c	mod006	Secondary metabolism & detoxification
+MAB2048c	mod006	Secondary metabolism & detoxification
+MAB2049c	mod042	Benzoate degradation
+MAB2050	mod009	Transcription & regulation
+MAB2051	mod005	Poorly characterized
+MAB2052	mod020	Lipid & fatty acid metabolism
+MAB2053	mod006	Secondary metabolism & detoxification
+MAB2054	mod005	Poorly characterized
+MAB2055	mod020	Lipid & fatty acid metabolism
+MAB2056	mod005	Poorly characterized
+MAB2057	mod005	Poorly characterized
+MAB2058	mod020	Lipid & fatty acid metabolism
+MAB2059	mod005	Poorly characterized
+MAB2060	mod005	Poorly characterized
+MAB2061c	mod009	Transcription & regulation
+MAB2062c	mod005	Poorly characterized
+MAB2063c	mod020	Lipid & fatty acid metabolism
+MAB2065c	mod020	Lipid & fatty acid metabolism
+MAB2066c	mod012	Amino acid metabolism
+MAB2067c	mod012	Amino acid metabolism
+MAB2068c	mod005	Poorly characterized
+MAB2069	mod005	Poorly characterized
+MAB2070c	mod009	Transcription & regulation
+MAB2071	mod005	Poorly characterized
+MAB2072	mod005	Poorly characterized
+MAB2073	mod005	Poorly characterized
+MAB2074	mod005	Poorly characterized
+MAB2075	mod005	Poorly characterized
+MAB2076	mod005	Poorly characterized
+MAB2077	mod006	Secondary metabolism & detoxification
+MAB2078	mod006	Secondary metabolism & detoxification
+MAB2079	mod005	Poorly characterized
+MAB2080	mod020	Lipid & fatty acid metabolism
+MAB2081	mod041	beta-Oxidation
+MAB2082	mod005	Poorly characterized
+MAB2083	mod020	Lipid & fatty acid metabolism
+MAB2084	mod026	Other metabolism
+MAB2085	mod041	beta-Oxidation
+MAB2086c	mod040	Mobilome
+MAB2087	mod040	Mobilome
+MAB2088	mod040	Mobilome
+MAB2089	mod005	Poorly characterized
+MAB2090	mod005	Poorly characterized
+MAB2091	mod015	Stress & persistence
+MAB2092	mod015	Stress & persistence
+MAB2093	mod015	Stress & persistence
+MAB2094	mod005	Poorly characterized
+MAB2095	mod005	Poorly characterized
+MAB2096c	mod005	Poorly characterized
+MAB2097c	mod005	Poorly characterized
+MAB2098	mod005	Poorly characterized
+MAB2099	mod040	Mobilome
+MAB2100	mod040	Mobilome
+MAB2101	mod040	Mobilome
+MAB2102	mod012	Amino acid metabolism
+MAB2103	mod005	Poorly characterized
+MAB2104c	mod089	Pyrimidine metabolism
+MAB2105c	mod005	Poorly characterized
+MAB2106c	mod005	Poorly characterized
+MAB2107	mod005	Poorly characterized
+MAB2108	mod128	Teichoic acid biosynthesis
+MAB2109	mod037	Central carbon metabolism
+MAB2110	mod005	Poorly characterized
+MAB2111	mod005	Poorly characterized
+MAB2112	mod005	Poorly characterized
+MAB2113	mod005	Poorly characterized
+MAB2114c	mod006	Secondary metabolism & detoxification
+MAB2115	mod082	Sulfur metabolism
+MAB2116	mod015	Stress & persistence
+MAB2117	mod005	Poorly characterized
+MAB2118	mod005	Poorly characterized
+MAB2119c	mod044	Biosynthesis of siderophore group NRPs
+MAB2120c	mod044	Biosynthesis of siderophore group NRPs
+MAB2121c	mod006	Secondary metabolism & detoxification
+MAB2122	mod044	Biosynthesis of siderophore group NRPs
+MAB2123	mod044	Biosynthesis of siderophore group NRPs
+MAB2124	mod044	Biosynthesis of siderophore group NRPs
+MAB2125c	mod006	Secondary metabolism & detoxification
+MAB2126	mod030	Pyruvate metabolism
+MAB2127c	mod005	Poorly characterized
+MAB2128c	mod005	Poorly characterized
+MAB2129	mod092	Selenocompound metabolism
+MAB2130	mod005	Poorly characterized
+MAB2131	mod129	Histidine metabolism
+MAB2132	mod129	Histidine metabolism
+MAB2133	mod013	Signal transduction
+MAB2134	mod080	Oxidative phosphorylation
+MAB2135	mod080	Oxidative phosphorylation
+MAB2136	mod080	Oxidative phosphorylation
+MAB2137	mod080	Oxidative phosphorylation
+MAB2138	mod080	Oxidative phosphorylation
+MAB2139	mod080	Oxidative phosphorylation
+MAB2140	mod080	Oxidative phosphorylation
+MAB2141	mod080	Oxidative phosphorylation
+MAB2142	mod080	Oxidative phosphorylation
+MAB2143	mod080	Oxidative phosphorylation
+MAB2144	mod080	Oxidative phosphorylation
+MAB2145	mod080	Oxidative phosphorylation
+MAB2146	mod080	Oxidative phosphorylation
+MAB2147	mod080	Oxidative phosphorylation
+MAB2148	mod069	Biosynthesis of unsaturated fatty acids
+MAB2149	mod038	ABC transporters
+MAB2150c	mod005	Poorly characterized
+MAB2151c	mod006	Secondary metabolism & detoxification
+MAB2152	mod009	Transcription & regulation
+MAB2153	mod005	Poorly characterized
+MAB2154c	mod020	Lipid & fatty acid metabolism
+MAB2155c	mod001	DNA replication, recombination & repair
+MAB2156	mod011	Protein homeostasis
+MAB2157	mod069	Biosynthesis of unsaturated fatty acids
+MAB2158c	mod019	Translation
+MAB2159	mod019	Translation
+MAB2160c	mod005	Poorly characterized
+MAB2161c	mod005	Poorly characterized
+MAB2162	mod130	Proteasome
+MAB2163	mod009	Transcription & regulation
+MAB2164	mod009	Transcription & regulation
+MAB2165	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB2166	mod005	Poorly characterized
+MAB2167	mod063	Fatty acid biosynthesis
+MAB2168	mod039	Histidine biosynthesis
+MAB2169c	mod005	Poorly characterized
+MAB2170	mod011	Protein homeostasis
+MAB2171	mod011	Protein homeostasis
+MAB2172	mod130	Proteasome
+MAB2173	mod130	Proteasome
+MAB2174	mod016	Secretion & virulence
+MAB2175	mod016	Secretion & virulence
+MAB2176	mod008	Transport
+MAB2177	mod008	Transport
+MAB2178	mod008	Transport
+MAB2179	mod026	Other metabolism
+MAB2180c	mod005	Poorly characterized
+MAB2181c	mod026	Other metabolism
+MAB2182c	mod028	Cell envelope: peptidoglycan & glycans
+MAB2183	mod011	Protein homeostasis
+MAB2184	mod005	Poorly characterized
+MAB2185	mod009	Transcription & regulation
+MAB2186	mod009	Transcription & regulation
+MAB2187	mod103	Bacterial secretion system
+MAB2188	mod103	Bacterial secretion system
+MAB2189	mod001	DNA replication, recombination & repair
+MAB2190	mod005	Poorly characterized
+MAB2191c	mod001	DNA replication, recombination & repair
+MAB2192	mod011	Protein homeostasis
+MAB2193c	mod079	Porphyrin metabolism
+MAB2194	mod028	Cell envelope: peptidoglycan & glycans
+MAB2195	mod079	Porphyrin metabolism
+MAB2196	mod079	Porphyrin metabolism
+MAB2197	mod079	Porphyrin metabolism
+MAB2198c	mod079	Porphyrin metabolism
+MAB2199c	mod079	Porphyrin metabolism
+MAB2200c	mod079	Porphyrin metabolism
+MAB2201	mod079	Porphyrin metabolism
+MAB2202	mod005	Poorly characterized
+MAB2203	mod005	Poorly characterized
+MAB2204	mod005	Poorly characterized
+MAB2205	mod005	Poorly characterized
+MAB2206	mod007	Cell envelope: mycolic acid & lipids
+MAB2207	mod007	Cell envelope: mycolic acid & lipids
+MAB2208c	mod009	Transcription & regulation
+MAB2209c	mod005	Poorly characterized
+MAB2210c	mod008	Transport
+MAB2211c	mod008	Transport
+MAB2212	mod007	Cell envelope: mycolic acid & lipids
+MAB2213	mod005	Poorly characterized
+MAB2214c	mod005	Poorly characterized
+MAB2215	mod005	Poorly characterized
+MAB2216	mod008	Transport
+MAB2217	mod008	Transport
+MAB2218	mod008	Transport
+MAB2219	mod082	Sulfur metabolism
+MAB2220c	mod009	Transcription & regulation
+MAB2221	mod005	Poorly characterized
+MAB2222c	mod011	Protein homeostasis
+MAB2223	mod013	Signal transduction
+MAB2224c	mod016	Secretion & virulence
+MAB2225c	mod016	Secretion & virulence
+MAB2226c	mod016	Secretion & virulence
+MAB2227c	mod016	Secretion & virulence
+MAB2228c	mod016	Secretion & virulence
+MAB2229c	mod016	Secretion & virulence
+MAB2230c	mod016	Secretion & virulence
+MAB2231c	mod016	Secretion & virulence
+MAB2232c	mod016	Secretion & virulence
+MAB2233c	mod016	Secretion & virulence
+MAB2234c	mod016	Secretion & virulence
+MAB2235	mod023	Inorganic ion & sulfur metabolism
+MAB2236c	mod005	Poorly characterized
+MAB2237c	mod045	Phenazine biosynthesis
+MAB2238	mod009	Transcription & regulation
+MAB2239	mod009	Transcription & regulation
+MAB2240	mod005	Poorly characterized
+MAB2241	mod008	Transport
+MAB2242	mod008	Transport
+MAB2243	mod008	Transport
+MAB2244	mod005	Poorly characterized
+MAB2245	mod044	Biosynthesis of siderophore group NRPs
+MAB2246	mod005	Poorly characterized
+MAB2247c	mod044	Biosynthesis of siderophore group NRPs
+MAB2248	mod044	Biosynthesis of siderophore group NRPs
+MAB2249	mod044	Biosynthesis of siderophore group NRPs
+MAB2250	mod132	Monobactam biosynthesis
+MAB2251	mod009	Transcription & regulation
+MAB2252	mod005	Poorly characterized
+MAB2253	mod005	Poorly characterized
+MAB2254c	mod016	Secretion & virulence
+MAB2255	mod006	Secondary metabolism & detoxification
+MAB2256	mod006	Secondary metabolism & detoxification
+MAB2257	mod006	Secondary metabolism & detoxification
+MAB2258	mod006	Secondary metabolism & detoxification
+MAB2259	mod006	Secondary metabolism & detoxification
+MAB2260	mod006	Secondary metabolism & detoxification
+MAB2261c	mod038	ABC transporters
+MAB2262c	mod038	ABC transporters
+MAB2263c	mod008	Transport
+MAB2264c	mod122	Glycine, serine and threonine metabolism
+MAB2265c	mod122	Glycine, serine and threonine metabolism
+MAB2266c	mod122	Glycine, serine and threonine metabolism
+MAB2267c	mod122	Glycine, serine and threonine metabolism
+MAB2268c	mod008	Transport
+MAB2269c	mod009	Transcription & regulation
+MAB2270c	mod023	Inorganic ion & sulfur metabolism
+MAB2271c	mod023	Inorganic ion & sulfur metabolism
+MAB2272c	mod009	Transcription & regulation
+MAB2273	mod008	Transport
+MAB2274c	mod005	Poorly characterized
+MAB2275	mod008	Transport
+MAB2276c	mod009	Transcription & regulation
+MAB2277	mod012	Amino acid metabolism
+MAB2278	mod005	Poorly characterized
+MAB2279	mod062	Arginine and proline metabolism
+MAB2280	mod005	Poorly characterized
+MAB2281	mod005	Poorly characterized
+MAB2282	mod026	Other metabolism
+MAB2283	mod005	Poorly characterized
+MAB2284	mod133	Biosynthesis of type II polyketide products
+MAB2285	mod008	Transport
+MAB2286	mod032	Intrinsic & acquired resistance
+MAB2287	mod005	Poorly characterized
+MAB2288	mod005	Poorly characterized
+MAB2289	mod005	Poorly characterized
+MAB2290	mod009	Transcription & regulation
+MAB2291	mod005	Poorly characterized
+MAB2292c	mod005	Poorly characterized
+MAB2293	mod009	Transcription & regulation
+MAB2294c	mod005	Poorly characterized
+MAB2295c	mod011	Protein homeostasis
+MAB2296	mod047	Ribosome
+MAB2297	mod032	Intrinsic & acquired resistance
+MAB2298	mod096	Pantothenate and CoA biosynthesis
+MAB2299c	mod009	Transcription & regulation
+MAB2300	mod008	Transport
+MAB2301	mod008	Transport
+MAB2302	mod008	Transport
+MAB2303	mod008	Transport
+MAB2304c	mod005	Poorly characterized
+MAB2305c	mod005	Poorly characterized
+MAB2306c	mod026	Other metabolism
+MAB2307c	mod005	Poorly characterized
+MAB2308	mod074	Nucleotide excision repair
+MAB2309c	mod009	Transcription & regulation
+MAB2310	mod032	Intrinsic & acquired resistance
+MAB2311	mod011	Protein homeostasis
+MAB2312	mod015	Stress & persistence
+MAB2313	mod005	Poorly characterized
+MAB2314c	mod005	Poorly characterized
+MAB2315	mod074	Nucleotide excision repair
+MAB2316	mod134	Secondary bile acid biosynthesis
+MAB2317c	mod005	Poorly characterized
+MAB2318c	mod005	Poorly characterized
+MAB2319c	mod032	Intrinsic & acquired resistance
+MAB2320c	mod005	Poorly characterized
+MAB2321	mod019	Translation
+MAB2322	mod047	Ribosome
+MAB2323	mod047	Ribosome
+MAB2324	mod019	Translation
+MAB2325	mod005	Poorly characterized
+MAB2326c	mod016	Secretion & virulence
+MAB2327c	mod016	Secretion & virulence
+MAB2328c	mod005	Poorly characterized
+MAB2329c	mod008	Transport
+MAB2330	mod013	Signal transduction
+MAB2331	mod005	Poorly characterized
+MAB2332c	mod001	DNA replication, recombination & repair
+MAB2333c	mod053	Base excision repair
+MAB2334	mod031	Aminoacyl-tRNA biosynthesis
+MAB2335	mod031	Aminoacyl-tRNA biosynthesis
+MAB2336	mod085	Arginine biosynthesis
+MAB2337	mod085	Arginine biosynthesis
+MAB2338	mod085	Arginine biosynthesis
+MAB2339	mod073	Lysine biosynthesis
+MAB2340	mod135	Arginine biosynthesis, ornithine => arginine
+MAB2341	mod009	Transcription & regulation
+MAB2342	mod135	Arginine biosynthesis, ornithine => arginine
+MAB2343	mod135	Arginine biosynthesis, ornithine => arginine
+MAB2344	mod005	Poorly characterized
+MAB2345	mod005	Poorly characterized
+MAB2346	mod005	Poorly characterized
+MAB2347c	mod005	Poorly characterized
+MAB2348	mod005	Poorly characterized
+MAB2349	mod005	Poorly characterized
+MAB2350c	mod005	Poorly characterized
+MAB2351c	mod009	Transcription & regulation
+MAB2352	mod053	Base excision repair
+MAB2353	mod026	Other metabolism
+MAB2354	mod031	Aminoacyl-tRNA biosynthesis
+MAB2355c	mod032	Intrinsic & acquired resistance
+MAB2356	mod005	Poorly characterized
+MAB2357	mod051	Glycerolipid metabolism
+MAB2358	mod005	Poorly characterized
+MAB2359	mod019	Translation
+MAB2360	mod110	Nicotinate and nicotinamide metabolism
+MAB2361	mod001	DNA replication, recombination & repair
+MAB2362	mod005	Poorly characterized
+MAB2363	mod008	Transport
+MAB2364	mod089	Pyrimidine metabolism
+MAB2365	mod017	Nucleotide metabolism
+MAB2366	mod001	DNA replication, recombination & repair
+MAB2367	mod010	Cell division
+MAB2368	mod010	Cell division
+MAB2369	mod010	Cell division
+MAB2370	mod019	Translation
+MAB2371	mod089	Pyrimidine metabolism
+MAB2372	mod019	Translation
+MAB2373	mod005	Poorly characterized
+MAB2374c	mod005	Poorly characterized
+MAB2375	mod005	Poorly characterized
+MAB2376c	mod005	Poorly characterized
+MAB2377	mod005	Poorly characterized
+MAB2378c	mod005	Poorly characterized
+MAB2379	mod016	Secretion & virulence
+MAB2380c	mod009	Transcription & regulation
+MAB2381	mod005	Poorly characterized
+MAB2382	mod005	Poorly characterized
+MAB2383	mod001	DNA replication, recombination & repair
+MAB2384	mod005	Poorly characterized
+MAB2385	mod032	Intrinsic & acquired resistance
+MAB2386	mod009	Transcription & regulation
+MAB2387	mod005	Poorly characterized
+MAB2388	mod005	Poorly characterized
+MAB2389	mod005	Poorly characterized
+MAB2390	mod005	Poorly characterized
+MAB2391	mod005	Poorly characterized
+MAB2392	mod009	Transcription & regulation
+MAB2393c	mod005	Poorly characterized
+MAB2394	mod005	Poorly characterized
+MAB2395	mod020	Lipid & fatty acid metabolism
+MAB2396	mod005	Poorly characterized
+MAB2397	mod103	Bacterial secretion system
+MAB2398	mod027	Glycerophospholipid metabolism
+MAB2399	mod005	Poorly characterized
+MAB2400	mod005	Poorly characterized
+MAB2401	mod005	Poorly characterized
+MAB2402	mod122	Glycine, serine and threonine metabolism
+MAB2403	mod013	Signal transduction
+MAB2404	mod009	Transcription & regulation
+MAB2405	mod001	DNA replication, recombination & repair
+MAB2406	mod009	Transcription & regulation
+MAB2407	mod126	Glycine cleavage system
+MAB2408c	mod005	Poorly characterized
+MAB2409c	mod105	Glyoxylate and dicarboxylate metabolism
+MAB2410c	mod008	Transport
+MAB2411c	mod008	Transport
+MAB2412c	mod055	Purine metabolism
+MAB2413c	mod003	Pentose phosphate pathway
+MAB2414c	mod011	Protein homeostasis
+MAB2415c	mod009	Transcription & regulation
+MAB2416c	mod005	Poorly characterized
+MAB2417	mod005	Poorly characterized
+MAB2418	mod026	Other metabolism
+MAB2419c	mod005	Poorly characterized
+MAB2420c	mod005	Poorly characterized
+MAB2421c	mod005	Poorly characterized
+MAB2422c	mod005	Poorly characterized
+MAB2423	mod023	Inorganic ion & sulfur metabolism
+MAB2424	mod023	Inorganic ion & sulfur metabolism
+MAB2425	mod023	Inorganic ion & sulfur metabolism
+MAB2426	mod023	Inorganic ion & sulfur metabolism
+MAB2427	mod023	Inorganic ion & sulfur metabolism
+MAB2428	mod023	Inorganic ion & sulfur metabolism
+MAB2429c	mod080	Oxidative phosphorylation
+MAB2430c	mod006	Secondary metabolism & detoxification
+MAB2431c	mod005	Poorly characterized
+MAB2432c	mod005	Poorly characterized
+MAB2433	mod038	ABC transporters
+MAB2434	mod038	ABC transporters
+MAB2435	mod038	ABC transporters
+MAB2436	mod016	Secretion & virulence
+MAB2437c	mod005	Poorly characterized
+MAB2438	mod082	Sulfur metabolism
+MAB2439	mod008	Transport
+MAB2440	mod008	Transport
+MAB2441	mod015	Stress & persistence
+MAB2442c	mod005	Poorly characterized
+MAB2443	mod068	Cofactor & vitamin metabolism
+MAB2444c	mod005	Poorly characterized
+MAB2445	mod009	Transcription & regulation
+MAB2446c	mod006	Secondary metabolism & detoxification
+MAB2447c	mod009	Transcription & regulation
+MAB2448	mod005	Poorly characterized
+MAB2449	mod005	Poorly characterized
+MAB2450	mod128	Teichoic acid biosynthesis
+MAB2451c	mod005	Poorly characterized
+MAB2452	mod005	Poorly characterized
+MAB2453c	mod005	Poorly characterized
+MAB2454c	mod005	Poorly characterized
+MAB2455c	mod005	Poorly characterized
+MAB2456	mod005	Poorly characterized
+MAB2457c	mod005	Poorly characterized
+MAB2458c	mod009	Transcription & regulation
+MAB2459	mod005	Poorly characterized
+MAB2460	mod005	Poorly characterized
+MAB2461	mod008	Transport
+MAB2462	mod008	Transport
+MAB2463	mod008	Transport
+MAB2464	mod005	Poorly characterized
+MAB2465c	mod020	Lipid & fatty acid metabolism
+MAB2466c	mod009	Transcription & regulation
+MAB2467	mod080	Oxidative phosphorylation
+MAB2468	mod015	Stress & persistence
+MAB2469	mod005	Poorly characterized
+MAB2470c	mod015	Stress & persistence
+MAB2471c	mod009	Transcription & regulation
+MAB2472c	mod009	Transcription & regulation
+MAB2473c	mod005	Poorly characterized
+MAB2474	mod028	Cell envelope: peptidoglycan & glycans
+MAB2475c	mod005	Poorly characterized
+MAB2476	mod005	Poorly characterized
+MAB2477c	mod006	Secondary metabolism & detoxification
+MAB2478c	mod005	Poorly characterized
+MAB2479c	mod006	Secondary metabolism & detoxification
+MAB2480	mod005	Poorly characterized
+MAB2481	mod008	Transport
+MAB2482	mod006	Secondary metabolism & detoxification
+MAB2483c	mod005	Poorly characterized
+MAB2484c	mod023	Inorganic ion & sulfur metabolism
+MAB2485c	mod082	Sulfur metabolism
+MAB2486c	mod024	Alanine, aspartate and glutamate metabolism
+MAB2487	mod005	Poorly characterized
+MAB2488c	mod005	Poorly characterized
+MAB2489	mod015	Stress & persistence
+MAB2490	mod005	Poorly characterized
+MAB2491c	mod005	Poorly characterized
+MAB2492	mod082	Sulfur metabolism
+MAB2493c	mod032	Intrinsic & acquired resistance
+MAB2494c	mod005	Poorly characterized
+MAB2495	mod020	Lipid & fatty acid metabolism
+MAB2496	mod020	Lipid & fatty acid metabolism
+MAB2497c	mod005	Poorly characterized
+MAB2498c	mod005	Poorly characterized
+MAB2499c	mod005	Poorly characterized
+MAB2500	mod005	Poorly characterized
+MAB2501	mod005	Poorly characterized
+MAB2502	mod001	DNA replication, recombination & repair
+MAB2503c	mod005	Poorly characterized
+MAB2504c	mod005	Poorly characterized
+MAB2505c	mod003	Pentose phosphate pathway
+MAB2506c	mod009	Transcription & regulation
+MAB2507	mod005	Poorly characterized
+MAB2508	mod005	Poorly characterized
+MAB2509c	mod005	Poorly characterized
+MAB2510c	mod019	Translation
+MAB2511	mod009	Transcription & regulation
+MAB2512	mod013	Signal transduction
+MAB2513c	mod013	Signal transduction
+MAB2514c	mod005	Poorly characterized
+MAB2515c	mod005	Poorly characterized
+MAB2516c	mod008	Transport
+MAB2517c	mod008	Transport
+MAB2518	mod005	Poorly characterized
+MAB2519c	mod005	Poorly characterized
+MAB2520c	mod005	Poorly characterized
+MAB2521c	mod005	Poorly characterized
+MAB2522c	mod005	Poorly characterized
+MAB2523c	mod009	Transcription & regulation
+MAB2524	mod062	Arginine and proline metabolism
+MAB2525c	mod008	Transport
+MAB2526c	mod005	Poorly characterized
+MAB2527	mod005	Poorly characterized
+MAB2528c	mod005	Poorly characterized
+MAB2529c	mod005	Poorly characterized
+MAB2530c	mod015	Stress & persistence
+MAB2531c	mod005	Poorly characterized
+MAB2532	mod005	Poorly characterized
+MAB2533	mod005	Poorly characterized
+MAB2534c	mod009	Transcription & regulation
+MAB2535	mod008	Transport
+MAB2536	mod005	Poorly characterized
+MAB2537c	mod030	Pyruvate metabolism
+MAB2538c	mod005	Poorly characterized
+MAB2539c	mod020	Lipid & fatty acid metabolism
+MAB2540c	mod005	Poorly characterized
+MAB2541c	mod009	Transcription & regulation
+MAB2542	mod005	Poorly characterized
+MAB2543c	mod009	Transcription & regulation
+MAB2544c	mod062	Arginine and proline metabolism
+MAB2545c	mod062	Arginine and proline metabolism
+MAB2546	mod026	Other metabolism
+MAB2547c	mod005	Poorly characterized
+MAB2548c	mod005	Poorly characterized
+MAB2549	mod005	Poorly characterized
+MAB2550c	mod069	Biosynthesis of unsaturated fatty acids
+MAB2551	mod005	Poorly characterized
+MAB2552c	mod005	Poorly characterized
+MAB2553	mod005	Poorly characterized
+MAB2554	mod005	Poorly characterized
+MAB2555	mod005	Poorly characterized
+MAB2556c	mod016	Secretion & virulence
+MAB2557c	mod006	Secondary metabolism & detoxification
+MAB2558	mod061	Glutathione metabolism
+MAB2559c	mod011	Protein homeostasis
+MAB2560	mod005	Poorly characterized
+MAB2561c	mod136	Citrate cycle (TCA cycle)
+MAB2562c	mod009	Transcription & regulation
+MAB2563	mod005	Poorly characterized
+MAB2564	mod018	Nitrogen metabolism
+MAB2565c	mod009	Transcription & regulation
+MAB2566	mod006	Secondary metabolism & detoxification
+MAB2567	mod008	Transport
+MAB2568	mod023	Inorganic ion & sulfur metabolism
+MAB2569c	mod008	Transport
+MAB2570c	mod008	Transport
+MAB2571c	mod008	Transport
+MAB2572c	mod008	Transport
+MAB2573c	mod006	Secondary metabolism & detoxification
+MAB2574c	mod006	Secondary metabolism & detoxification
+MAB2575c	mod005	Poorly characterized
+MAB2576c	mod005	Poorly characterized
+MAB2577	mod009	Transcription & regulation
+MAB2578c	mod005	Poorly characterized
+MAB2579	mod005	Poorly characterized
+MAB2580c	mod005	Poorly characterized
+MAB2581	mod013	Signal transduction
+MAB2582	mod013	Signal transduction
+MAB2583c	mod005	Poorly characterized
+MAB2584	mod020	Lipid & fatty acid metabolism
+MAB2585	mod015	Stress & persistence
+MAB2586	mod009	Transcription & regulation
+MAB2587	mod100	Energy metabolism (respiration)
+MAB2588	mod005	Poorly characterized
+MAB2589c	mod005	Poorly characterized
+MAB2590	mod028	Cell envelope: peptidoglycan & glycans
+MAB2591c	mod005	Poorly characterized
+MAB2592c	mod005	Poorly characterized
+MAB2593	mod009	Transcription & regulation
+MAB2594	mod005	Poorly characterized
+MAB2595	mod005	Poorly characterized
+MAB2596c	mod005	Poorly characterized
+MAB2597	mod005	Poorly characterized
+MAB2598	mod008	Transport
+MAB2599	mod005	Poorly characterized
+MAB2600	mod005	Poorly characterized
+MAB2601	mod005	Poorly characterized
+MAB2602c	mod009	Transcription & regulation
+MAB2603c	mod008	Transport
+MAB2604c	mod009	Transcription & regulation
+MAB2605c	mod026	Other metabolism
+MAB2606c	mod009	Transcription & regulation
+MAB2607	mod005	Poorly characterized
+MAB2608	mod005	Poorly characterized
+MAB2609	mod020	Lipid & fatty acid metabolism
+MAB2610	mod043	Biosynthesis of various antibiotics
+MAB2611	mod043	Biosynthesis of various antibiotics
+MAB2612	mod043	Biosynthesis of various antibiotics
+MAB2613	mod008	Transport
+MAB2614	mod005	Poorly characterized
+MAB2615c	mod074	Nucleotide excision repair
+MAB2616c	mod005	Poorly characterized
+MAB2617c	mod080	Oxidative phosphorylation
+MAB2618	mod020	Lipid & fatty acid metabolism
+MAB2619	mod020	Lipid & fatty acid metabolism
+MAB2620	mod005	Poorly characterized
+MAB2622c	mod038	ABC transporters
+MAB2623c	mod038	ABC transporters
+MAB2624c	mod038	ABC transporters
+MAB2625c	mod038	ABC transporters
+MAB2626c	mod038	ABC transporters
+MAB2627c	mod013	Signal transduction
+MAB2628c	mod005	Poorly characterized
+MAB2629	mod005	Poorly characterized
+MAB2630	mod080	Oxidative phosphorylation
+MAB2631	mod080	Oxidative phosphorylation
+MAB2632	mod038	ABC transporters
+MAB2633	mod038	ABC transporters
+MAB2634	mod005	Poorly characterized
+MAB2635c	mod008	Transport
+MAB2636c	mod020	Lipid & fatty acid metabolism
+MAB2637c	mod005	Poorly characterized
+MAB2638c	mod069	Biosynthesis of unsaturated fatty acids
+MAB2639c	mod046	Glycolysis, core module involving three-carbon compounds
+MAB2640c	mod008	Transport
+MAB2641c	mod005	Poorly characterized
+MAB2642c	mod007	Cell envelope: mycolic acid & lipids
+MAB2643c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2644c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2645c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2646c	mod005	Poorly characterized
+MAB2647c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2648c	mod009	Transcription & regulation
+MAB2649	mod008	Transport
+MAB2650	mod008	Transport
+MAB2651c	mod005	Poorly characterized
+MAB2652c	mod005	Poorly characterized
+MAB2653c	mod009	Transcription & regulation
+MAB2654	mod005	Poorly characterized
+MAB2655	mod020	Lipid & fatty acid metabolism
+MAB2656	mod018	Nitrogen metabolism
+MAB2657c	mod013	Signal transduction
+MAB2658	mod005	Poorly characterized
+MAB2659	mod075	Tyrosine metabolism
+MAB2660	mod017	Nucleotide metabolism
+MAB2661c	mod006	Secondary metabolism & detoxification
+MAB2662	mod015	Stress & persistence
+MAB2663c	mod129	Histidine metabolism
+MAB2664c	mod129	Histidine metabolism
+MAB2665c	mod137	Inositol phosphate metabolism
+MAB2666c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2667c	mod129	Histidine metabolism
+MAB2668c	mod129	Histidine metabolism
+MAB2669c	mod075	Tyrosine metabolism
+MAB2670c	mod129	Histidine metabolism
+MAB2671	mod005	Poorly characterized
+MAB2672c	mod110	Nicotinate and nicotinamide metabolism
+MAB2673c	mod110	Nicotinate and nicotinamide metabolism
+MAB2674c	mod110	Nicotinate and nicotinamide metabolism
+MAB2675	mod009	Transcription & regulation
+MAB2676	mod020	Lipid & fatty acid metabolism
+MAB2677c	mod009	Transcription & regulation
+MAB2678	mod005	Poorly characterized
+MAB2679	mod005	Poorly characterized
+MAB2680c	mod009	Transcription & regulation
+MAB2681	mod136	Citrate cycle (TCA cycle)
+MAB2682c	mod005	Poorly characterized
+MAB2683c	mod068	Cofactor & vitamin metabolism
+MAB2684c	mod138	Biotin metabolism
+MAB2685	mod009	Transcription & regulation
+MAB2686c	mod138	Biotin metabolism
+MAB2687c	mod138	Biotin metabolism
+MAB2688c	mod138	Biotin metabolism
+MAB2689	mod005	Poorly characterized
+MAB2690	mod102	Starch and sucrose metabolism
+MAB2691c	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB2692c	mod006	Secondary metabolism & detoxification
+MAB2693	mod005	Poorly characterized
+MAB2694	mod005	Poorly characterized
+MAB2695	mod005	Poorly characterized
+MAB2696c	mod002	Mismatch repair
+MAB2697c	mod016	Secretion & virulence
+MAB2698c	mod008	Transport
+MAB2699c	mod019	Translation
+MAB2700c	mod139	Protein export
+MAB2701	mod097	Cyanoamino acid metabolism
+MAB2702c	mod001	DNA replication, recombination & repair
+MAB2704	mod005	Poorly characterized
+MAB2705c	mod031	Aminoacyl-tRNA biosynthesis
+MAB2706c	mod008	Transport
+MAB2707	mod009	Transcription & regulation
+MAB2708	mod005	Poorly characterized
+MAB2709c	mod005	Poorly characterized
+MAB2710c	mod037	Central carbon metabolism
+MAB2711c	mod037	Central carbon metabolism
+MAB2712c	mod037	Central carbon metabolism
+MAB2713	mod005	Poorly characterized
+MAB2714c	mod005	Poorly characterized
+MAB2715c	mod005	Poorly characterized
+MAB2716c	mod008	Transport
+MAB2717c	mod005	Poorly characterized
+MAB2718c	mod011	Protein homeostasis
+MAB2719c	mod011	Protein homeostasis
+MAB2720	mod005	Poorly characterized
+MAB2721c	mod079	Porphyrin metabolism
+MAB2722c	mod036	Mycolic acid biosynthesis
+MAB2723c	mod036	Mycolic acid biosynthesis
+MAB2724c	mod005	Poorly characterized
+MAB2725c	mod005	Poorly characterized
+MAB2726c	mod011	Protein homeostasis
+MAB2727c	mod028	Cell envelope: peptidoglycan & glycans
+MAB2728c	mod028	Cell envelope: peptidoglycan & glycans
+MAB2729c	mod005	Poorly characterized
+MAB2730	mod136	Citrate cycle (TCA cycle)
+MAB2731	mod009	Transcription & regulation
+MAB2732	mod005	Poorly characterized
+MAB2733c	mod005	Poorly characterized
+MAB2734c	mod005	Poorly characterized
+MAB2735c	mod005	Poorly characterized
+MAB2736c	mod019	Translation
+MAB2737c	mod072	Fatty acid degradation
+MAB2738c	mod005	Poorly characterized
+MAB2739c	mod015	Stress & persistence
+MAB2740c	mod006	Secondary metabolism & detoxification
+MAB2741	mod005	Poorly characterized
+MAB2742	mod005	Poorly characterized
+MAB2743	mod005	Poorly characterized
+MAB2744c	mod023	Inorganic ion & sulfur metabolism
+MAB2745c	mod023	Inorganic ion & sulfur metabolism
+MAB2746c	mod023	Inorganic ion & sulfur metabolism
+MAB2747c	mod023	Inorganic ion & sulfur metabolism
+MAB2748c	mod023	Inorganic ion & sulfur metabolism
+MAB2749c	mod023	Inorganic ion & sulfur metabolism
+MAB2750c	mod009	Transcription & regulation
+MAB2751	mod028	Cell envelope: peptidoglycan & glycans
+MAB2752	mod008	Transport
+MAB2753	mod008	Transport
+MAB2754	mod079	Porphyrin metabolism
+MAB2755c	mod005	Poorly characterized
+MAB2756c	mod005	Poorly characterized
+MAB2757	mod006	Secondary metabolism & detoxification
+MAB2758c	mod079	Porphyrin metabolism
+MAB2759	mod140	Carbon fixation by Calvin cycle
+MAB2760	mod140	Carbon fixation by Calvin cycle
+MAB2761	mod003	Pentose phosphate pathway
+MAB2762	mod037	Central carbon metabolism
+MAB2763	mod003	Pentose phosphate pathway
+MAB2764c	mod009	Transcription & regulation
+MAB2765	mod005	Poorly characterized
+MAB2766	mod141	Riboflavin metabolism
+MAB2767	mod006	Secondary metabolism & detoxification
+MAB2768	mod005	Poorly characterized
+MAB2769	mod100	Energy metabolism (respiration)
+MAB2770	mod100	Energy metabolism (respiration)
+MAB2771c	mod016	Secretion & virulence
+MAB2772c	mod016	Secretion & virulence
+MAB2773c	mod005	Poorly characterized
+MAB2774c	mod103	Bacterial secretion system
+MAB2775c	mod011	Protein homeostasis
+MAB2776	mod005	Poorly characterized
+MAB2777c	mod098	Gluconeogenesis, oxaloacetate => fructose-6P
+MAB2778c	mod046	Glycolysis, core module involving three-carbon compounds
+MAB2779c	mod046	Glycolysis, core module involving three-carbon compounds
+MAB2780c	mod008	Transport
+MAB2781c	mod009	Transcription & regulation
+MAB2782c	mod068	Cofactor & vitamin metabolism
+MAB2783c	mod005	Poorly characterized
+MAB2784c	mod074	Nucleotide excision repair
+MAB2785	mod005	Poorly characterized
+MAB2786	mod005	Poorly characterized
+MAB2787c	mod038	ABC transporters
+MAB2788	mod097	Cyanoamino acid metabolism
+MAB2789c	mod026	Other metabolism
+MAB2790c	mod026	Other metabolism
+MAB2791c	mod008	Transport
+MAB2792c	mod026	Other metabolism
+MAB2793c	mod005	Poorly characterized
+MAB2794c	mod005	Poorly characterized
+MAB2795c	mod141	Riboflavin metabolism
+MAB2796c	mod141	Riboflavin metabolism
+MAB2797c	mod141	Riboflavin metabolism
+MAB2798c	mod005	Poorly characterized
+MAB2799	mod008	Transport
+MAB2800	mod008	Transport
+MAB2801	mod005	Poorly characterized
+MAB2802c	mod038	ABC transporters
+MAB2803c	mod038	ABC transporters
+MAB2804c	mod038	ABC transporters
+MAB2805c	mod005	Poorly characterized
+MAB2806	mod007	Cell envelope: mycolic acid & lipids
+MAB2807	mod008	Transport
+MAB2808c	mod141	Riboflavin metabolism
+MAB2809c	mod142	Pentose and glucuronate interconversions
+MAB2810c	mod019	Translation
+MAB2811c	mod031	Aminoacyl-tRNA biosynthesis
+MAB2812	mod009	Transcription & regulation
+MAB2813c	mod004	Homologous recombination
+MAB2814	mod005	Poorly characterized
+MAB2815c	mod008	Transport
+MAB2816c	mod005	Poorly characterized
+MAB2817c	mod089	Pyrimidine metabolism
+MAB2818c	mod143	beta-Alanine metabolism
+MAB2819	mod005	Poorly characterized
+MAB2820c	mod012	Amino acid metabolism
+MAB2821c	mod096	Pantothenate and CoA biosynthesis
+MAB2822c	mod144	RNA polymerase
+MAB2823c	mod055	Purine metabolism
+MAB2824c	mod001	DNA replication, recombination & repair
+MAB2825	mod005	Poorly characterized
+MAB2826c	mod089	Pyrimidine metabolism
+MAB2827c	mod017	Nucleotide metabolism
+MAB2828c	mod017	Nucleotide metabolism
+MAB2829c	mod005	Poorly characterized
+MAB2830c	mod089	Pyrimidine metabolism
+MAB2831c	mod089	Pyrimidine metabolism
+MAB2832c	mod009	Transcription & regulation
+MAB2833	mod032	Intrinsic & acquired resistance
+MAB2834c	mod006	Secondary metabolism & detoxification
+MAB2835	mod006	Secondary metabolism & detoxification
+MAB2836c	mod009	Transcription & regulation
+MAB2837c	mod019	Translation
+MAB2838c	mod011	Protein homeostasis
+MAB2839	mod005	Poorly characterized
+MAB2840c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2841c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2842c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2843c	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB2844c	mod016	Secretion & virulence
+MAB2845	mod006	Secondary metabolism & detoxification
+MAB2846	mod009	Transcription & regulation
+MAB2847c	mod006	Secondary metabolism & detoxification
+MAB2848c	mod012	Amino acid metabolism
+MAB2849c	mod028	Cell envelope: peptidoglycan & glycans
+MAB2850c	mod019	Translation
+MAB2851c	mod031	Aminoacyl-tRNA biosynthesis
+MAB2852c	mod005	Poorly characterized
+MAB2853c	mod001	DNA replication, recombination & repair
+MAB2854c	mod005	Poorly characterized
+MAB2855c	mod005	Poorly characterized
+MAB2856c	mod011	Protein homeostasis
+MAB2857c	mod005	Poorly characterized
+MAB2858c	mod005	Poorly characterized
+MAB2859c	mod005	Poorly characterized
+MAB2860c	mod006	Secondary metabolism & detoxification
+MAB2861	mod005	Poorly characterized
+MAB2862	mod005	Poorly characterized
+MAB2863	mod145	Chloroalkane and chloroalkene degradation
+MAB2864c	mod005	Poorly characterized
+MAB2865c	mod031	Aminoacyl-tRNA biosynthesis
+MAB2866c	mod005	Poorly characterized
+MAB2867	mod011	Protein homeostasis
+MAB2868c	mod005	Poorly characterized
+MAB2869	mod005	Poorly characterized
+MAB2870	mod005	Poorly characterized
+MAB2871c	mod005	Poorly characterized
+MAB2872c	mod031	Aminoacyl-tRNA biosynthesis
+MAB2873c	mod006	Secondary metabolism & detoxification
+MAB2874	mod011	Protein homeostasis
+MAB2875	mod032	Intrinsic & acquired resistance
+MAB2876c	mod013	Signal transduction
+MAB2877c	mod055	Purine metabolism
+MAB2878c	mod008	Transport
+MAB2879c	mod103	Bacterial secretion system
+MAB2880c	mod103	Bacterial secretion system
+MAB2881c	mod103	Bacterial secretion system
+MAB2882c	mod004	Homologous recombination
+MAB2883c	mod004	Homologous recombination
+MAB2884c	mod004	Homologous recombination
+MAB2885	mod009	Transcription & regulation
+MAB2886c	mod005	Poorly characterized
+MAB2887	mod005	Poorly characterized
+MAB2888c	mod009	Transcription & regulation
+MAB2889	mod005	Poorly characterized
+MAB2890c	mod146	Pyridoxal phosphate biosynthesis
+MAB2891c	mod069	Biosynthesis of unsaturated fatty acids
+MAB2892c	mod146	Pyridoxal phosphate biosynthesis
+MAB2893c	mod005	Poorly characterized
+MAB2894c	mod028	Cell envelope: peptidoglycan & glycans
+MAB2895c	mod007	Cell envelope: mycolic acid & lipids
+MAB2896c	mod020	Lipid & fatty acid metabolism
+MAB2897c	mod055	Purine metabolism
+MAB2898c	mod031	Aminoacyl-tRNA biosynthesis
+MAB2899c	mod009	Transcription & regulation
+MAB2900	mod005	Poorly characterized
+MAB2901c	mod005	Poorly characterized
+MAB2902	mod005	Poorly characterized
+MAB2903	mod005	Poorly characterized
+MAB2904	mod005	Poorly characterized
+MAB2905c	mod026	Other metabolism
+MAB2906c	mod005	Poorly characterized
+MAB2907	mod005	Poorly characterized
+MAB2908c	mod096	Pantothenate and CoA biosynthesis
+MAB2910c	mod012	Amino acid metabolism
+MAB2911c	mod011	Protein homeostasis
+MAB2912c	mod005	Poorly characterized
+MAB2913	mod009	Transcription & regulation
+MAB2914	mod008	Transport
+MAB2915c	mod009	Transcription & regulation
+MAB2916	mod005	Poorly characterized
+MAB2917	mod005	Poorly characterized
+MAB2918c	mod005	Poorly characterized
+MAB2919c	mod011	Protein homeostasis
+MAB2920c	mod011	Protein homeostasis
+MAB2921	mod005	Poorly characterized
+MAB2922c	mod005	Poorly characterized
+MAB2923c	mod005	Poorly characterized
+MAB2924c	mod017	Nucleotide metabolism
+MAB2925c	mod017	Nucleotide metabolism
+MAB2926c	mod017	Nucleotide metabolism
+MAB2927c	mod017	Nucleotide metabolism
+MAB2928	mod055	Purine metabolism
+MAB2929c	mod055	Purine metabolism
+MAB2930c	mod055	Purine metabolism
+MAB2931c	mod055	Purine metabolism
+MAB2932c	mod008	Transport
+MAB2933c	mod009	Transcription & regulation
+MAB2934	mod055	Purine metabolism
+MAB2935c	mod028	Cell envelope: peptidoglycan & glycans
+MAB2936	mod008	Transport
+MAB2937c	mod005	Poorly characterized
+MAB2938	mod008	Transport
+MAB2939	mod005	Poorly characterized
+MAB2940	mod055	Purine metabolism
+MAB2941	mod026	Other metabolism
+MAB2942	mod005	Poorly characterized
+MAB2943c	mod005	Poorly characterized
+MAB2944c	mod005	Poorly characterized
+MAB2945c	mod008	Transport
+MAB2946c	mod005	Poorly characterized
+MAB2947c	mod020	Lipid & fatty acid metabolism
+MAB2948c	mod020	Lipid & fatty acid metabolism
+MAB2949c	mod020	Lipid & fatty acid metabolism
+MAB2950c	mod005	Poorly characterized
+MAB2951c	mod147	alpha-Linolenic acid metabolism
+MAB2952c	mod009	Transcription & regulation
+MAB2953	mod005	Poorly characterized
+MAB2954	mod005	Poorly characterized
+MAB2955	mod011	Protein homeostasis
+MAB2956	mod005	Poorly characterized
+MAB2957c	mod009	Transcription & regulation
+MAB2958	mod032	Intrinsic & acquired resistance
+MAB2959	mod005	Poorly characterized
+MAB2960	mod005	Poorly characterized
+MAB2961	mod068	Cofactor & vitamin metabolism
+MAB2962	mod020	Lipid & fatty acid metabolism
+MAB2963	mod020	Lipid & fatty acid metabolism
+MAB2964	mod005	Poorly characterized
+MAB2965c	mod012	Amino acid metabolism
+MAB2966c	mod005	Poorly characterized
+MAB2967c	mod005	Poorly characterized
+MAB2968	mod009	Transcription & regulation
+MAB2969	mod005	Poorly characterized
+MAB2970c	mod005	Poorly characterized
+MAB2971c	mod005	Poorly characterized
+MAB2972	mod005	Poorly characterized
+MAB2973c	mod005	Poorly characterized
+MAB2974c	mod005	Poorly characterized
+MAB2975c	mod010	Cell division
+MAB2976	mod068	Cofactor & vitamin metabolism
+MAB2977	mod005	Poorly characterized
+MAB2978	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB2979	mod015	Stress & persistence
+MAB2980	mod005	Poorly characterized
+MAB2981c	mod005	Poorly characterized
+MAB2982c	mod005	Poorly characterized
+MAB2983c	mod032	Intrinsic & acquired resistance
+MAB2984c	mod079	Porphyrin metabolism
+MAB2985c	mod079	Porphyrin metabolism
+MAB2986c	mod079	Porphyrin metabolism
+MAB2987	mod005	Poorly characterized
+MAB2988	mod019	Translation
+MAB2989	mod032	Intrinsic & acquired resistance
+MAB2990c	mod148	Thiamine metabolism
+MAB2991c	mod008	Transport
+MAB2992c	mod019	Translation
+MAB2993c	mod008	Transport
+MAB2994	mod008	Transport
+MAB2995	mod008	Transport
+MAB2996c	mod005	Poorly characterized
+MAB2997c	mod001	DNA replication, recombination & repair
+MAB2998	mod005	Poorly characterized
+MAB2999c	mod009	Transcription & regulation
+MAB3000	mod005	Poorly characterized
+MAB3001	mod005	Poorly characterized
+MAB3002c	mod005	Poorly characterized
+MAB3003c	mod089	Pyrimidine metabolism
+MAB3004	mod005	Poorly characterized
+MAB3005c	mod005	Poorly characterized
+MAB3006	mod028	Cell envelope: peptidoglycan & glycans
+MAB3007c	mod137	Inositol phosphate metabolism
+MAB3008	mod081	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+MAB3009	mod009	Transcription & regulation
+MAB3010	mod005	Poorly characterized
+MAB3011	mod005	Poorly characterized
+MAB3012	mod001	DNA replication, recombination & repair
+MAB3013	mod005	Poorly characterized
+MAB3014	mod005	Poorly characterized
+MAB3015	mod005	Poorly characterized
+MAB3016c	mod005	Poorly characterized
+MAB3017	mod005	Poorly characterized
+MAB3018	mod009	Transcription & regulation
+MAB3019	mod020	Lipid & fatty acid metabolism
+MAB3020c	mod005	Poorly characterized
+MAB3021c	mod005	Poorly characterized
+MAB3022c	mod006	Secondary metabolism & detoxification
+MAB3023c	mod005	Poorly characterized
+MAB3024	mod005	Poorly characterized
+MAB3025	mod005	Poorly characterized
+MAB3026c	mod005	Poorly characterized
+MAB3027	mod005	Poorly characterized
+MAB3028	mod009	Transcription & regulation
+MAB3029	mod009	Transcription & regulation
+MAB3030c	mod005	Poorly characterized
+MAB3031c	mod005	Poorly characterized
+MAB3032	mod026	Other metabolism
+MAB3033	mod005	Poorly characterized
+MAB3034	mod005	Poorly characterized
+MAB3035	mod005	Poorly characterized
+MAB3036c	mod009	Transcription & regulation
+MAB3037c	mod028	Cell envelope: peptidoglycan & glycans
+MAB3038	mod009	Transcription & regulation
+MAB3039c	mod005	Poorly characterized
+MAB3040c	mod072	Fatty acid degradation
+MAB3041	mod138	Biotin metabolism
+MAB3042c	mod019	Translation
+MAB3043c	mod149	D-Amino acid metabolism
+MAB3044c	mod019	Translation
+MAB3045c	mod005	Poorly characterized
+MAB3046	mod005	Poorly characterized
+MAB3047c	mod005	Poorly characterized
+MAB3048c	mod019	Translation
+MAB3049c	mod005	Poorly characterized
+MAB3050	mod038	ABC transporters
+MAB3051	mod038	ABC transporters
+MAB3052	mod038	ABC transporters
+MAB3053	mod038	ABC transporters
+MAB3054c	mod005	Poorly characterized
+MAB3055c	mod005	Poorly characterized
+MAB3056c	mod006	Secondary metabolism & detoxification
+MAB3057	mod005	Poorly characterized
+MAB3058	mod005	Poorly characterized
+MAB3059c	mod001	DNA replication, recombination & repair
+MAB3060c	mod004	Homologous recombination
+MAB3061c	mod005	Poorly characterized
+MAB3062c	mod005	Poorly characterized
+MAB3063	mod056	Limonene degradation
+MAB3064	mod056	Limonene degradation
+MAB3065c	mod005	Poorly characterized
+MAB3066c	mod015	Stress & persistence
+MAB3067c	mod015	Stress & persistence
+MAB3068c	mod009	Transcription & regulation
+MAB3069c	mod009	Transcription & regulation
+MAB3070	mod005	Poorly characterized
+MAB3071c	mod027	Glycerophospholipid metabolism
+MAB3072	mod085	Arginine biosynthesis
+MAB3073	mod005	Poorly characterized
+MAB3074c	mod010	Cell division
+MAB3075c	mod005	Poorly characterized
+MAB3076	mod005	Poorly characterized
+MAB3077c	mod005	Poorly characterized
+MAB3078	mod009	Transcription & regulation
+MAB3079c	mod005	Poorly characterized
+MAB3080	mod005	Poorly characterized
+MAB3081	mod005	Poorly characterized
+MAB3082	mod005	Poorly characterized
+MAB3083c	mod019	Translation
+MAB3084c	mod073	Lysine biosynthesis
+MAB3085c	mod089	Pyrimidine metabolism
+MAB3086	mod005	Poorly characterized
+MAB3087c	mod001	DNA replication, recombination & repair
+MAB3089c	mod005	Poorly characterized
+MAB3090c	mod083	Folate transport and metabolism
+MAB3091c	mod089	Pyrimidine metabolism
+MAB3092c	mod007	Cell envelope: mycolic acid & lipids
+MAB3093c	mod005	Poorly characterized
+MAB3094c	mod005	Poorly characterized
+MAB3095c	mod005	Poorly characterized
+MAB3096c	mod073	Lysine biosynthesis
+MAB3097	mod005	Poorly characterized
+MAB3098	mod008	Transport
+MAB3099c	mod009	Transcription & regulation
+MAB3100	mod114	Taurine and hypotaurine metabolism
+MAB3101c	mod005	Poorly characterized
+MAB3102c	mod005	Poorly characterized
+MAB3103c	mod005	Poorly characterized
+MAB3104c	mod005	Poorly characterized
+MAB3105c	mod011	Protein homeostasis
+MAB3106c	mod019	Translation
+MAB3107c	mod005	Poorly characterized
+MAB3108c	mod047	Ribosome
+MAB3109c	mod141	Riboflavin metabolism
+MAB3110	mod009	Transcription & regulation
+MAB3111	mod005	Poorly characterized
+MAB3112	mod016	Secretion & virulence
+MAB3113	mod016	Secretion & virulence
+MAB3114	mod005	Poorly characterized
+MAB3115	mod005	Poorly characterized
+MAB3116c	mod019	Translation
+MAB3117c	mod044	Biosynthesis of siderophore group NRPs
+MAB3118c	mod020	Lipid & fatty acid metabolism
+MAB3119c	mod005	Poorly characterized
+MAB3120	mod005	Poorly characterized
+MAB3121c	mod005	Poorly characterized
+MAB3122	mod020	Lipid & fatty acid metabolism
+MAB3123	mod020	Lipid & fatty acid metabolism
+MAB3124	mod020	Lipid & fatty acid metabolism
+MAB3125c	mod006	Secondary metabolism & detoxification
+MAB3126c	mod005	Poorly characterized
+MAB3127	mod005	Poorly characterized
+MAB3128c	mod032	Intrinsic & acquired resistance
+MAB3129c	mod019	Translation
+MAB3130c	mod019	Translation
+MAB3131c	mod019	Translation
+MAB3132c	mod005	Poorly characterized
+MAB3133c	mod015	Stress & persistence
+MAB3134c	mod009	Transcription & regulation
+MAB3135c	mod009	Transcription & regulation
+MAB3136c	mod019	Translation
+MAB3137	mod005	Poorly characterized
+MAB3138	mod005	Poorly characterized
+MAB3139c	mod005	Poorly characterized
+MAB3140c	mod031	Aminoacyl-tRNA biosynthesis
+MAB3141	mod005	Poorly characterized
+MAB3142c	mod008	Transport
+MAB3143c	mod079	Porphyrin metabolism
+MAB3144	mod008	Transport
+MAB3145	mod038	ABC transporters
+MAB3146c	mod007	Cell envelope: mycolic acid & lipids
+MAB3147c	mod007	Cell envelope: mycolic acid & lipids
+MAB3148c	mod007	Cell envelope: mycolic acid & lipids
+MAB3149	mod008	Transport
+MAB3150	mod008	Transport
+MAB3151	mod009	Transcription & regulation
+MAB3152c	mod005	Poorly characterized
+MAB3153c	mod005	Poorly characterized
+MAB3154c	mod008	Transport
+MAB3155c	mod079	Porphyrin metabolism
+MAB3156c	mod079	Porphyrin metabolism
+MAB3157c	mod079	Porphyrin metabolism
+MAB3158c	mod005	Poorly characterized
+MAB3159c	mod136	Citrate cycle (TCA cycle)
+MAB3160	mod005	Poorly characterized
+MAB3161c	mod005	Poorly characterized
+MAB3162c	mod005	Poorly characterized
+MAB3163c	mod079	Porphyrin metabolism
+MAB3164c	mod011	Protein homeostasis
+MAB3165c	mod028	Cell envelope: peptidoglycan & glycans
+MAB3166	mod005	Poorly characterized
+MAB3167c	mod028	Cell envelope: peptidoglycan & glycans
+MAB3168c	mod005	Poorly characterized
+MAB3169c	mod093	Terpenoid backbone biosynthesis
+MAB3170c	mod013	Signal transduction
+MAB3171c	mod093	Terpenoid backbone biosynthesis
+MAB3172c	mod005	Poorly characterized
+MAB3173c	mod005	Poorly characterized
+MAB3174	mod005	Poorly characterized
+MAB3175c	mod019	Translation
+MAB3176c	mod009	Transcription & regulation
+MAB3177	mod005	Poorly characterized
+MAB3178	mod005	Poorly characterized
+MAB3179c	mod009	Transcription & regulation
+MAB3180	mod008	Transport
+MAB3181	mod005	Poorly characterized
+MAB3182c	mod005	Poorly characterized
+MAB3183c	mod006	Secondary metabolism & detoxification
+MAB3184	mod005	Poorly characterized
+MAB3185	mod005	Poorly characterized
+MAB3186c	mod027	Glycerophospholipid metabolism
+MAB3187c	mod019	Translation
+MAB3188c	mod089	Pyrimidine metabolism
+MAB3189c	mod001	DNA replication, recombination & repair
+MAB3190c	mod008	Transport
+MAB3191	mod005	Poorly characterized
+MAB3192c	mod102	Starch and sucrose metabolism
+MAB3193c	mod009	Transcription & regulation
+MAB3194c	mod005	Poorly characterized
+MAB3195c	mod019	Translation
+MAB3196c	mod047	Ribosome
+MAB3197	mod028	Cell envelope: peptidoglycan & glycans
+MAB3198c	mod005	Poorly characterized
+MAB3199c	mod009	Transcription & regulation
+MAB3200	mod007	Cell envelope: mycolic acid & lipids
+MAB3201	mod007	Cell envelope: mycolic acid & lipids
+MAB3203	mod005	Poorly characterized
+MAB3204c	mod001	DNA replication, recombination & repair
+MAB3205c	mod023	Inorganic ion & sulfur metabolism
+MAB3206c	mod009	Transcription & regulation
+MAB3207	mod005	Poorly characterized
+MAB3208c	mod009	Transcription & regulation
+MAB3209c	mod005	Poorly characterized
+MAB3210c	mod005	Poorly characterized
+MAB3211c	mod018	Nitrogen metabolism
+MAB3212c	mod001	DNA replication, recombination & repair
+MAB3213c	mod001	DNA replication, recombination & repair
+MAB3214c	mod001	DNA replication, recombination & repair
+MAB3215c	mod005	Poorly characterized
+MAB3216c	mod009	Transcription & regulation
+MAB3217	mod005	Poorly characterized
+MAB3218	mod005	Poorly characterized
+MAB3219	mod005	Poorly characterized
+MAB3220	mod005	Poorly characterized
+MAB3221c	mod005	Poorly characterized
+MAB3222c	mod123	DNA replication
+MAB3223c	mod139	Protein export
+MAB3224c	mod047	Ribosome
+MAB3225	mod032	Intrinsic & acquired resistance
+MAB3226c	mod019	Translation
+MAB3227c	mod019	Translation
+MAB3228c	mod019	Translation
+MAB3229c	mod047	Ribosome
+MAB3230c	mod005	Poorly characterized
+MAB3231	mod005	Poorly characterized
+MAB3232c	mod005	Poorly characterized
+MAB3233	mod005	Poorly characterized
+MAB3234	mod014	Peptidoglycan biosynthesis
+MAB3235c	mod005	Poorly characterized
+MAB3236c	mod005	Poorly characterized
+MAB3237c	mod103	Bacterial secretion system
+MAB3238c	mod013	Signal transduction
+MAB3239c	mod013	Signal transduction
+MAB3240c	mod008	Transport
+MAB3241c	mod103	Bacterial secretion system
+MAB3242	mod093	Terpenoid backbone biosynthesis
+MAB3243	mod015	Stress & persistence
+MAB3244	mod005	Poorly characterized
+MAB3245	mod005	Poorly characterized
+MAB3246c	mod010	Cell division
+MAB3247	mod005	Poorly characterized
+MAB3248c	mod015	Stress & persistence
+MAB3249	mod005	Poorly characterized
+MAB3250c	mod013	Signal transduction
+MAB3251c	mod013	Signal transduction
+MAB3252c	mod008	Transport
+MAB3253c	mod008	Transport
+MAB3254c	mod008	Transport
+MAB3255c	mod053	Base excision repair
+MAB3256c	mod150	Ribosome biogenesis
+MAB3257c	mod019	Translation
+MAB3258c	mod005	Poorly characterized
+MAB3259c	mod096	Pantothenate and CoA biosynthesis
+MAB3260c	mod005	Poorly characterized
+MAB3261c	mod016	Secretion & virulence
+MAB3262c	mod005	Poorly characterized
+MAB3263c	mod005	Poorly characterized
+MAB3264c	mod005	Poorly characterized
+MAB3265c	mod005	Poorly characterized
+MAB3266c	mod019	Translation
+MAB3267c	mod136	Citrate cycle (TCA cycle)
+MAB3268c	mod005	Poorly characterized
+MAB3269c	mod005	Poorly characterized
+MAB3270c	mod020	Lipid & fatty acid metabolism
+MAB3271	mod005	Poorly characterized
+MAB3272c	mod020	Lipid & fatty acid metabolism
+MAB3273c	mod009	Transcription & regulation
+MAB3274	mod005	Poorly characterized
+MAB3275	mod005	Poorly characterized
+MAB3276	mod005	Poorly characterized
+MAB3277c	mod001	DNA replication, recombination & repair
+MAB3278c	mod004	Homologous recombination
+MAB3279c	mod005	Poorly characterized
+MAB3280	mod047	Ribosome
+MAB3281	mod020	Lipid & fatty acid metabolism
+MAB3282c	mod020	Lipid & fatty acid metabolism
+MAB3283c	mod053	Base excision repair
+MAB3284c	mod148	Thiamine metabolism
+MAB3285	mod005	Poorly characterized
+MAB3286c	mod028	Cell envelope: peptidoglycan & glycans
+MAB3287c	mod092	Selenocompound metabolism
+MAB3288c	mod027	Glycerophospholipid metabolism
+MAB3289	mod068	Cofactor & vitamin metabolism
+MAB3290	mod023	Inorganic ion & sulfur metabolism
+MAB3291	mod017	Nucleotide metabolism
+MAB3292c	mod001	DNA replication, recombination & repair
+MAB3293c	mod048	Valine, leucine and isoleucine biosynthesis
+MAB3294c	mod048	Valine, leucine and isoleucine biosynthesis
+MAB3295	mod009	Transcription & regulation
+MAB3296	mod005	Poorly characterized
+MAB3297	mod005	Poorly characterized
+MAB3298c	mod031	Aminoacyl-tRNA biosynthesis
+MAB3299c	mod006	Secondary metabolism & detoxification
+MAB3300c	mod009	Transcription & regulation
+MAB3301	mod005	Poorly characterized
+MAB3302	mod008	Transport
+MAB3303c	mod048	Valine, leucine and isoleucine biosynthesis
+MAB3304c	mod052	Cysteine and methionine metabolism
+MAB3305c	mod005	Poorly characterized
+MAB3306c	mod005	Poorly characterized
+MAB3307c	mod005	Poorly characterized
+MAB3308	mod009	Transcription & regulation
+MAB3309c	mod005	Poorly characterized
+MAB3310c	mod006	Secondary metabolism & detoxification
+MAB3311c	mod005	Poorly characterized
+MAB3312	mod009	Transcription & regulation
+MAB3313c	mod009	Transcription & regulation
+MAB3314	mod005	Poorly characterized
+MAB3315	mod005	Poorly characterized
+MAB3316	mod006	Secondary metabolism & detoxification
+MAB3317c	mod006	Secondary metabolism & detoxification
+MAB3318	mod009	Transcription & regulation
+MAB3319	mod005	Poorly characterized
+MAB3320c	mod005	Poorly characterized
+MAB3321c	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB3322c	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB3323c	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB3324	mod005	Poorly characterized
+MAB3325c	mod012	Amino acid metabolism
+MAB3326c	mod012	Amino acid metabolism
+MAB3327c	mod009	Transcription & regulation
+MAB3328	mod012	Amino acid metabolism
+MAB3329c	mod009	Transcription & regulation
+MAB3330	mod006	Secondary metabolism & detoxification
+MAB3331c	mod008	Transport
+MAB3332c	mod005	Poorly characterized
+MAB3333	mod005	Poorly characterized
+MAB3334c	mod031	Aminoacyl-tRNA biosynthesis
+MAB3335c	mod115	Galactose metabolism
+MAB3336c	mod020	Lipid & fatty acid metabolism
+MAB3337c	mod005	Poorly characterized
+MAB3338c	mod005	Poorly characterized
+MAB3339	mod013	Signal transduction
+MAB3340	mod013	Signal transduction
+MAB3341c	mod031	Aminoacyl-tRNA biosynthesis
+MAB3342c	mod031	Aminoacyl-tRNA biosynthesis
+MAB3343	mod005	Poorly characterized
+MAB3344	mod028	Cell envelope: peptidoglycan & glycans
+MAB3345c	mod074	Nucleotide excision repair
+MAB3346	mod005	Poorly characterized
+MAB3347	mod005	Poorly characterized
+MAB3348	mod005	Poorly characterized
+MAB3349	mod005	Poorly characterized
+MAB3350	mod020	Lipid & fatty acid metabolism
+MAB3351c	mod141	Riboflavin metabolism
+MAB3352c	mod012	Amino acid metabolism
+MAB3353c	mod008	Transport
+MAB3354	mod069	Biosynthesis of unsaturated fatty acids
+MAB3355	mod020	Lipid & fatty acid metabolism
+MAB3356c	mod019	Translation
+MAB3357c	mod023	Inorganic ion & sulfur metabolism
+MAB3358c	mod020	Lipid & fatty acid metabolism
+MAB3359c	mod005	Poorly characterized
+MAB3360c	mod005	Poorly characterized
+MAB3361	mod009	Transcription & regulation
+MAB3362c	mod100	Energy metabolism (respiration)
+MAB3363c	mod100	Energy metabolism (respiration)
+MAB3364	mod068	Cofactor & vitamin metabolism
+MAB3365	mod102	Starch and sucrose metabolism
+MAB3366	mod102	Starch and sucrose metabolism
+MAB3367	mod020	Lipid & fatty acid metabolism
+MAB3368c	mod009	Transcription & regulation
+MAB3369	mod008	Transport
+MAB3370	mod008	Transport
+MAB3371c	mod005	Poorly characterized
+MAB3372	mod009	Transcription & regulation
+MAB3373c	mod005	Poorly characterized
+MAB3374c	mod005	Poorly characterized
+MAB3375	mod009	Transcription & regulation
+MAB3376	mod005	Poorly characterized
+MAB3377	mod006	Secondary metabolism & detoxification
+MAB3378c	mod026	Other metabolism
+MAB3379	mod005	Poorly characterized
+MAB3380c	mod019	Translation
+MAB3381c	mod005	Poorly characterized
+MAB3382c	mod072	Fatty acid degradation
+MAB3383c	mod005	Poorly characterized
+MAB3384c	mod008	Transport
+MAB3385	mod005	Poorly characterized
+MAB3386c	mod005	Poorly characterized
+MAB3387	mod009	Transcription & regulation
+MAB3388c	mod122	Glycine, serine and threonine metabolism
+MAB3389c	mod080	Oxidative phosphorylation
+MAB3390	mod008	Transport
+MAB3391	mod005	Poorly characterized
+MAB3392	mod006	Secondary metabolism & detoxification
+MAB3393	mod005	Poorly characterized
+MAB3394c	mod005	Poorly characterized
+MAB3395	mod009	Transcription & regulation
+MAB3396	mod008	Transport
+MAB3397	mod009	Transcription & regulation
+MAB3398	mod006	Secondary metabolism & detoxification
+MAB3399	mod038	ABC transporters
+MAB3400	mod006	Secondary metabolism & detoxification
+MAB3401	mod006	Secondary metabolism & detoxification
+MAB3402	mod005	Poorly characterized
+MAB3403c	mod005	Poorly characterized
+MAB3404c	mod089	Pyrimidine metabolism
+MAB3405	mod005	Poorly characterized
+MAB3406	mod068	Cofactor & vitamin metabolism
+MAB3407	mod005	Poorly characterized
+MAB3408c	mod006	Secondary metabolism & detoxification
+MAB3409c	mod009	Transcription & regulation
+MAB3410	mod005	Poorly characterized
+MAB3411	mod005	Poorly characterized
+MAB3412	mod005	Poorly characterized
+MAB3413c	mod089	Pyrimidine metabolism
+MAB3414c	mod017	Nucleotide metabolism
+MAB3415c	mod017	Nucleotide metabolism
+MAB3416	mod008	Transport
+MAB3417c	mod026	Other metabolism
+MAB3418	mod009	Transcription & regulation
+MAB3419	mod110	Nicotinate and nicotinamide metabolism
+MAB3420c	mod020	Lipid & fatty acid metabolism
+MAB3421	mod005	Poorly characterized
+MAB3422c	mod009	Transcription & regulation
+MAB3423	mod006	Secondary metabolism & detoxification
+MAB3424c	mod005	Poorly characterized
+MAB3425c	mod068	Cofactor & vitamin metabolism
+MAB3426c	mod005	Poorly characterized
+MAB3427	mod005	Poorly characterized
+MAB3428c	mod009	Transcription & regulation
+MAB3429	mod005	Poorly characterized
+MAB3430c	mod009	Transcription & regulation
+MAB3431c	mod017	Nucleotide metabolism
+MAB3432c	mod008	Transport
+MAB3433c	mod005	Poorly characterized
+MAB3434c	mod005	Poorly characterized
+MAB3435	mod020	Lipid & fatty acid metabolism
+MAB3436	mod005	Poorly characterized
+MAB3437c	mod009	Transcription & regulation
+MAB3438	mod005	Poorly characterized
+MAB3439	mod001	DNA replication, recombination & repair
+MAB3440c	mod005	Poorly characterized
+MAB3441c	mod011	Protein homeostasis
+MAB3442	mod005	Poorly characterized
+MAB3443	mod005	Poorly characterized
+MAB3444c	mod005	Poorly characterized
+MAB3445c	mod005	Poorly characterized
+MAB3446	mod009	Transcription & regulation
+MAB3447c	mod005	Poorly characterized
+MAB3448	mod005	Poorly characterized
+MAB3449c	mod008	Transport
+MAB3450c	mod037	Central carbon metabolism
+MAB3451c	mod005	Poorly characterized
+MAB3452c	mod020	Lipid & fatty acid metabolism
+MAB3453c	mod020	Lipid & fatty acid metabolism
+MAB3454	mod005	Poorly characterized
+MAB3455c	mod147	alpha-Linolenic acid metabolism
+MAB3456	mod009	Transcription & regulation
+MAB3457	mod005	Poorly characterized
+MAB3458c	mod009	Transcription & regulation
+MAB3459	mod005	Poorly characterized
+MAB3460c	mod028	Cell envelope: peptidoglycan & glycans
+MAB3461c	mod006	Secondary metabolism & detoxification
+MAB3462c	mod009	Transcription & regulation
+MAB3463	mod005	Poorly characterized
+MAB3464	mod005	Poorly characterized
+MAB3465	mod013	Signal transduction
+MAB3466c	mod005	Poorly characterized
+MAB3467c	mod011	Protein homeostasis
+MAB3468	mod009	Transcription & regulation
+MAB3469	mod005	Poorly characterized
+MAB3470c	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB3471	mod151	GABA (gamma-Aminobutyrate) shunt
+MAB3472	mod005	Poorly characterized
+MAB3473c	mod019	Translation
+MAB3474c	mod010	Cell division
+MAB3475c	mod010	Cell division
+MAB3476c	mod005	Poorly characterized
+MAB3477c	mod008	Transport
+MAB3478c	mod019	Translation
+MAB3479c	mod009	Transcription & regulation
+MAB3480	mod026	Other metabolism
+MAB3481	mod041	beta-Oxidation
+MAB3482	mod026	Other metabolism
+MAB3483	mod005	Poorly characterized
+MAB3484c	mod005	Poorly characterized
+MAB3485	mod039	Histidine biosynthesis
+MAB3486	mod020	Lipid & fatty acid metabolism
+MAB3487	mod041	beta-Oxidation
+MAB3488	mod005	Poorly characterized
+MAB3489c	mod006	Secondary metabolism & detoxification
+MAB3490c	mod005	Poorly characterized
+MAB3491	mod011	Protein homeostasis
+MAB3492c	mod005	Poorly characterized
+MAB3493	mod005	Poorly characterized
+MAB3494c	mod005	Poorly characterized
+MAB3495	mod023	Inorganic ion & sulfur metabolism
+MAB3496	mod005	Poorly characterized
+MAB3497	mod005	Poorly characterized
+MAB3498c	mod005	Poorly characterized
+MAB3499c	mod011	Protein homeostasis
+MAB3500	mod005	Poorly characterized
+MAB3501	mod005	Poorly characterized
+MAB3502	mod005	Poorly characterized
+MAB3503	mod068	Cofactor & vitamin metabolism
+MAB3504	mod068	Cofactor & vitamin metabolism
+MAB3505c	mod005	Poorly characterized
+MAB3506c	mod026	Other metabolism
+MAB3507	mod005	Poorly characterized
+MAB3508c	mod032	Intrinsic & acquired resistance
+MAB3509c	mod005	Poorly characterized
+MAB3510c	mod005	Poorly characterized
+MAB3511c	mod074	Nucleotide excision repair
+MAB3512	mod015	Stress & persistence
+MAB3513c	mod110	Nicotinate and nicotinamide metabolism
+MAB3514c	mod008	Transport
+MAB3515c	mod074	Nucleotide excision repair
+MAB3516c	mod001	DNA replication, recombination & repair
+MAB3517	mod020	Lipid & fatty acid metabolism
+MAB3518	mod001	DNA replication, recombination & repair
+MAB3519c	mod068	Cofactor & vitamin metabolism
+MAB3520c	mod152	Siroheme biosynthesis
+MAB3521c	mod018	Nitrogen metabolism
+MAB3522c	mod018	Nitrogen metabolism
+MAB3523c	mod008	Transport
+MAB3524c	mod005	Poorly characterized
+MAB3525c	mod068	Cofactor & vitamin metabolism
+MAB3526c	mod005	Poorly characterized
+MAB3527	mod009	Transcription & regulation
+MAB3528c	mod005	Poorly characterized
+MAB3529	mod008	Transport
+MAB3530c	mod005	Poorly characterized
+MAB3531	mod019	Translation
+MAB3532	mod005	Poorly characterized
+MAB3533c	mod010	Cell division
+MAB3534	mod050	Fructose and mannose metabolism
+MAB3535	mod153	Ubiquinone and other terpenoid-quinone biosynthesis
+MAB3536	mod005	Poorly characterized
+MAB3537c	mod005	Poorly characterized
+MAB3538	mod020	Lipid & fatty acid metabolism
+MAB3539	mod009	Transcription & regulation
+MAB3540c	mod013	Signal transduction
+MAB3541c	mod112	Fatty acid biosynthesis, initiation
+MAB3542c	mod009	Transcription & regulation
+MAB3543c	mod009	Transcription & regulation
+MAB3544	mod019	Translation
+MAB3545c	mod001	DNA replication, recombination & repair
+MAB3546	mod029	Phenylalanine, tyrosine and tryptophan biosynthesis
+MAB3547	mod019	Translation
+MAB3548c	mod069	Biosynthesis of unsaturated fatty acids
+MAB3549c	mod069	Biosynthesis of unsaturated fatty acids
+MAB3550c	mod005	Poorly characterized
+MAB3551c	mod051	Glycerolipid metabolism
+MAB3552	mod005	Poorly characterized
+MAB3553	mod154	Leucine biosynthesis
+MAB3554	mod058	Pantothenate biosynthesis
+MAB3555	mod008	Transport
+MAB3556	mod005	Poorly characterized
+MAB3557	mod005	Poorly characterized
+MAB3558	mod005	Poorly characterized
+MAB3559c	mod005	Poorly characterized
+MAB3561c	mod005	Poorly characterized
+MAB3562c	mod008	Transport
+MAB3563c	mod008	Transport
+MAB3564c	mod005	Poorly characterized
+MAB3565	mod009	Transcription & regulation
+MAB3566c	mod005	Poorly characterized
+MAB3567c	mod005	Poorly characterized
+MAB3568c	mod005	Poorly characterized
+MAB3569c	mod005	Poorly characterized
+MAB3570c	mod020	Lipid & fatty acid metabolism
+MAB3571c	mod005	Poorly characterized
+MAB3572c	mod005	Poorly characterized
+MAB3573c	mod005	Poorly characterized
+MAB3574c	mod112	Fatty acid biosynthesis, initiation
+MAB3575c	mod006	Secondary metabolism & detoxification
+MAB3576c	mod006	Secondary metabolism & detoxification
+MAB3577c	mod020	Lipid & fatty acid metabolism
+MAB3578c	mod020	Lipid & fatty acid metabolism
+MAB3579c	mod020	Lipid & fatty acid metabolism
+MAB3580c	mod103	Bacterial secretion system
+MAB3581c	mod005	Poorly characterized
+MAB3582	mod009	Transcription & regulation
+MAB3583c	mod015	Stress & persistence
+MAB3584	mod005	Poorly characterized
+MAB3585c	mod005	Poorly characterized
+MAB3586c	mod009	Transcription & regulation
+MAB3587c	mod005	Poorly characterized
+MAB3588	mod041	beta-Oxidation
+MAB3589c	mod013	Signal transduction
+MAB3590c	mod013	Signal transduction
+MAB3591c	mod013	Signal transduction
+MAB3592c	mod020	Lipid & fatty acid metabolism
+MAB3593	mod008	Transport
+MAB3594c	mod155	Pyrimidine deoxyribonucleotide biosynthesis
+MAB3595c	mod012	Amino acid metabolism
+MAB3596c	mod009	Transcription & regulation
+MAB3597c	mod020	Lipid & fatty acid metabolism
+MAB3598c	mod072	Fatty acid degradation
+MAB3599c	mod008	Transport
+MAB3600c	mod008	Transport
+MAB3601c	mod156	GDP-Man biosynthesis
+MAB3602c	mod005	Poorly characterized
+MAB3603c	mod156	GDP-Man biosynthesis
+MAB3604c	mod005	Poorly characterized
+MAB3605	mod005	Poorly characterized
+MAB3606c	mod009	Transcription & regulation
+MAB3607	mod068	Cofactor & vitamin metabolism
+MAB3608	mod068	Cofactor & vitamin metabolism
+MAB3609	mod005	Poorly characterized
+MAB3610c	mod005	Poorly characterized
+MAB3611c	mod156	GDP-Man biosynthesis
+MAB3612c	mod034	Galactofuranan biosynthesis
+MAB3613c	mod157	dTDP-L-Rha biosynthesis
+MAB3614	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB3615	mod005	Poorly characterized
+MAB3617	mod005	Poorly characterized
+MAB3618c	mod020	Lipid & fatty acid metabolism
+MAB3619c	mod066	De novo purine biosynthesis
+MAB3620c	mod066	De novo purine biosynthesis
+MAB3621c	mod005	Poorly characterized
+MAB3622c	mod026	Other metabolism
+MAB3623	mod009	Transcription & regulation
+MAB3624c	mod005	Poorly characterized
+MAB3625c	mod005	Poorly characterized
+MAB3626c	mod138	Biotin metabolism
+MAB3627c	mod022	Steroid degradation
+MAB3628c	mod020	Lipid & fatty acid metabolism
+MAB3629c	mod005	Poorly characterized
+MAB3630c	mod009	Transcription & regulation
+MAB3631	mod158	Propanoyl-CoA metabolism
+MAB3632	mod158	Propanoyl-CoA metabolism
+MAB3633	mod089	Pyrimidine metabolism
+MAB3634c	mod008	Transport
+MAB3635c	mod003	Pentose phosphate pathway
+MAB3636c	mod041	beta-Oxidation
+MAB3637c	mod005	Poorly characterized
+MAB3638c	mod005	Poorly characterized
+MAB3639	mod006	Secondary metabolism & detoxification
+MAB3640c	mod005	Poorly characterized
+MAB3641	mod021	Sulfur relay system
+MAB3642	mod023	Inorganic ion & sulfur metabolism
+MAB3643	mod063	Fatty acid biosynthesis
+MAB3644	mod005	Poorly characterized
+MAB3645	mod005	Poorly characterized
+MAB3646c	mod104	Lysine degradation, aminoadipate route
+MAB3647c	mod009	Transcription & regulation
+MAB3648	mod104	Lysine degradation, aminoadipate route
+MAB3649	mod104	Lysine degradation, aminoadipate route
+MAB3650	mod009	Transcription & regulation
+MAB3651	mod001	DNA replication, recombination & repair
+MAB3652	mod006	Secondary metabolism & detoxification
+MAB3653	mod005	Poorly characterized
+MAB3654c	mod019	Translation
+MAB3655c	mod100	Energy metabolism (respiration)
+MAB3656c	mod037	Central carbon metabolism
+MAB3657	mod005	Poorly characterized
+MAB3658c	mod011	Protein homeostasis
+MAB3659c	mod011	Protein homeostasis
+MAB3660	mod055	Purine metabolism
+MAB3661	mod156	GDP-Man biosynthesis
+MAB3662c	mod089	Pyrimidine metabolism
+MAB3663	mod005	Poorly characterized
+MAB3664	mod028	Cell envelope: peptidoglycan & glycans
+MAB3665	mod005	Poorly characterized
+MAB3666	mod005	Poorly characterized
+MAB3667	mod005	Poorly characterized
+MAB3668	mod005	Poorly characterized
+MAB3669	mod005	Poorly characterized
+MAB3670c	mod055	Purine metabolism
+MAB3671c	mod089	Pyrimidine metabolism
+MAB3672c	mod089	Pyrimidine metabolism
+MAB3673	mod159	Succinate dehydrogenase, prokaryotes
+MAB3674	mod159	Succinate dehydrogenase, prokaryotes
+MAB3675	mod159	Succinate dehydrogenase, prokaryotes
+MAB3676	mod159	Succinate dehydrogenase, prokaryotes
+MAB3677	mod005	Poorly characterized
+MAB3678c	mod009	Transcription & regulation
+MAB3679c	mod005	Poorly characterized
+MAB3680	mod005	Poorly characterized
+MAB3681	mod014	Peptidoglycan biosynthesis
+MAB3682c	mod005	Poorly characterized
+MAB3683c	mod031	Aminoacyl-tRNA biosynthesis
+MAB3684c	mod053	Base excision repair
+MAB3685	mod005	Poorly characterized
+MAB3686c	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB3687	mod052	Cysteine and methionine metabolism
+MAB3688	mod052	Cysteine and methionine metabolism
+MAB3689	mod005	Poorly characterized
+MAB3690	mod005	Poorly characterized
+MAB3691c	mod005	Poorly characterized
+MAB3692c	mod099	One carbon pool by folate
+MAB3693c	mod005	Poorly characterized
+MAB3694	mod026	Other metabolism
+MAB3695	mod005	Poorly characterized
+MAB3696c	mod009	Transcription & regulation
+MAB3697	mod005	Poorly characterized
+MAB3698	mod008	Transport
+MAB3699c	mod032	Intrinsic & acquired resistance
+MAB3700c	mod005	Poorly characterized
+MAB3701c	mod009	Transcription & regulation
+MAB3702	mod019	Translation
+MAB3703c	mod001	DNA replication, recombination & repair
+MAB3704	mod005	Poorly characterized
+MAB3705	mod009	Transcription & regulation
+MAB3706	mod005	Poorly characterized
+MAB3707c	mod005	Poorly characterized
+MAB3708c	mod005	Poorly characterized
+MAB3709c	mod005	Poorly characterized
+MAB3710	mod005	Poorly characterized
+MAB3711	mod055	Purine metabolism
+MAB3712c	mod001	DNA replication, recombination & repair
+MAB3713c	mod005	Poorly characterized
+MAB3714c	mod013	Signal transduction
+MAB3715c	mod013	Signal transduction
+MAB3716	mod005	Poorly characterized
+MAB3717	mod005	Poorly characterized
+MAB3718c	mod055	Purine metabolism
+MAB3719c	mod022	Steroid degradation
+MAB3720c	mod055	Purine metabolism
+MAB3721c	mod055	Purine metabolism
+MAB3722	mod005	Poorly characterized
+MAB3723c	mod009	Transcription & regulation
+MAB3724c	mod009	Transcription & regulation
+MAB3725c	mod005	Poorly characterized
+MAB3726	mod009	Transcription & regulation
+MAB3727c	mod005	Poorly characterized
+MAB3728c	mod005	Poorly characterized
+MAB3729c	mod005	Poorly characterized
+MAB3730c	mod005	Poorly characterized
+MAB3731c	mod011	Protein homeostasis
+MAB3732c	mod011	Protein homeostasis
+MAB3733c	mod005	Poorly characterized
+MAB3734c	mod019	Translation
+MAB3735c	mod019	Translation
+MAB3736c	mod019	Translation
+MAB3737c	mod019	Translation
+MAB3738c	mod005	Poorly characterized
+MAB3739c	mod149	D-Amino acid metabolism
+MAB3740c	mod151	GABA (gamma-Aminobutyrate) shunt
+MAB3741c	mod068	Cofactor & vitamin metabolism
+MAB3742c	mod005	Poorly characterized
+MAB3743c	mod088	UDP-GlcNAc biosynthesis
+MAB3744	mod005	Poorly characterized
+MAB3745c	mod005	Poorly characterized
+MAB3746c	mod005	Poorly characterized
+MAB3747c	mod016	Secretion & virulence
+MAB3748	mod006	Secondary metabolism & detoxification
+MAB3749	mod023	Inorganic ion & sulfur metabolism
+MAB3750c	mod088	UDP-GlcNAc biosynthesis
+MAB3751c	mod047	Ribosome
+MAB3752c	mod047	Ribosome
+MAB3753c	mod016	Secretion & virulence
+MAB3754c	mod016	Secretion & virulence
+MAB3755c	mod016	Secretion & virulence
+MAB3756c	mod016	Secretion & virulence
+MAB3757	mod016	Secretion & virulence
+MAB3758	mod016	Secretion & virulence
+MAB3759c	mod016	Secretion & virulence
+MAB3760	mod016	Secretion & virulence
+MAB3761c	mod005	Poorly characterized
+MAB3762	mod008	Transport
+MAB3763	mod020	Lipid & fatty acid metabolism
+MAB3764	mod005	Poorly characterized
+MAB3765	mod020	Lipid & fatty acid metabolism
+MAB3766	mod020	Lipid & fatty acid metabolism
+MAB3767c	mod005	Poorly characterized
+MAB3768c	mod019	Translation
+MAB3769c	mod047	Ribosome
+MAB3770c	mod144	RNA polymerase
+MAB3771c	mod047	Ribosome
+MAB3772c	mod047	Ribosome
+MAB3773c	mod047	Ribosome
+MAB3774c	mod019	Translation
+MAB3775c	mod006	Secondary metabolism & detoxification
+MAB3776	mod005	Poorly characterized
+MAB3777	mod005	Poorly characterized
+MAB3778	mod005	Poorly characterized
+MAB3779	mod157	dTDP-L-Rha biosynthesis
+MAB3780	mod157	dTDP-L-Rha biosynthesis
+MAB3781	mod005	Poorly characterized
+MAB3782c	mod011	Protein homeostasis
+MAB3783c	mod118	Adenine ribonucleotide biosynthesis
+MAB3784c	mod103	Bacterial secretion system
+MAB3785c	mod005	Poorly characterized
+MAB3786c	mod005	Poorly characterized
+MAB3787	mod026	Other metabolism
+MAB3788c	mod008	Transport
+MAB3789c	mod011	Protein homeostasis
+MAB3790	mod005	Poorly characterized
+MAB3791	mod005	Poorly characterized
+MAB3792	mod006	Secondary metabolism & detoxification
+MAB3793c	mod047	Ribosome
+MAB3794c	mod047	Ribosome
+MAB3795c	mod047	Ribosome
+MAB3796c	mod047	Ribosome
+MAB3797c	mod047	Ribosome
+MAB3798c	mod047	Ribosome
+MAB3799c	mod005	Poorly characterized
+MAB3800c	mod085	Arginine biosynthesis
+MAB3801c	mod005	Poorly characterized
+MAB3802c	mod005	Poorly characterized
+MAB3803c	mod020	Lipid & fatty acid metabolism
+MAB3804c	mod047	Ribosome
+MAB3805c	mod047	Ribosome
+MAB3806c	mod047	Ribosome
+MAB3807c	mod047	Ribosome
+MAB3808c	mod008	Transport
+MAB3809c	mod020	Lipid & fatty acid metabolism
+MAB3810	mod005	Poorly characterized
+MAB3811c	mod047	Ribosome
+MAB3812c	mod047	Ribosome
+MAB3813c	mod047	Ribosome
+MAB3814c	mod047	Ribosome
+MAB3815c	mod047	Ribosome
+MAB3816c	mod047	Ribosome
+MAB3817c	mod047	Ribosome
+MAB3818c	mod047	Ribosome
+MAB3819c	mod047	Ribosome
+MAB3820c	mod047	Ribosome
+MAB3821c	mod047	Ribosome
+MAB3822	mod005	Poorly characterized
+MAB3823	mod077	Vitamin B6 metabolism
+MAB3824	mod005	Poorly characterized
+MAB3825	mod006	Secondary metabolism & detoxification
+MAB3826c	mod072	Fatty acid degradation
+MAB3827c	mod026	Other metabolism
+MAB3828c	mod026	Other metabolism
+MAB3829c	mod008	Transport
+MAB3830c	mod026	Other metabolism
+MAB3831c	mod068	Cofactor & vitamin metabolism
+MAB3832c	mod068	Cofactor & vitamin metabolism
+MAB3834c	mod068	Cofactor & vitamin metabolism
+MAB3835c	mod068	Cofactor & vitamin metabolism
+MAB3836c	mod068	Cofactor & vitamin metabolism
+MAB3837	mod009	Transcription & regulation
+MAB3838c	mod026	Other metabolism
+MAB3839c	mod009	Transcription & regulation
+MAB3840	mod124	Ornithine-ammonia cycle
+MAB3841	mod160	Proline metabolism
+MAB3842	mod008	Transport
+MAB3843	mod015	Stress & persistence
+MAB3844c	mod020	Lipid & fatty acid metabolism
+MAB3845c	mod005	Poorly characterized
+MAB3846	mod005	Poorly characterized
+MAB3847	mod005	Poorly characterized
+MAB3848c	mod019	Translation
+MAB3849c	mod019	Translation
+MAB3850c	mod047	Ribosome
+MAB3851c	mod047	Ribosome
+MAB3852c	mod009	Transcription & regulation
+MAB3853	mod005	Poorly characterized
+MAB3854	mod005	Poorly characterized
+MAB3855c	mod005	Poorly characterized
+MAB3856c	mod005	Poorly characterized
+MAB3857c	mod020	Lipid & fatty acid metabolism
+MAB3858c	mod009	Transcription & regulation
+MAB3859c	mod020	Lipid & fatty acid metabolism
+MAB3860c	mod020	Lipid & fatty acid metabolism
+MAB3861	mod005	Poorly characterized
+MAB3862	mod009	Transcription & regulation
+MAB3863	mod005	Poorly characterized
+MAB3864c	mod005	Poorly characterized
+MAB3865	mod005	Poorly characterized
+MAB3866c	mod008	Transport
+MAB3867	mod005	Poorly characterized
+MAB3868c	mod144	RNA polymerase
+MAB3869c	mod144	RNA polymerase
+MAB3870c	mod100	Energy metabolism (respiration)
+MAB3871c	mod038	ABC transporters
+MAB3872c	mod008	Transport
+MAB3873c	mod005	Poorly characterized
+MAB3874c	mod006	Secondary metabolism & detoxification
+MAB3875	mod009	Transcription & regulation
+MAB3876c	mod047	Ribosome
+MAB3877c	mod047	Ribosome
+MAB3878	mod005	Poorly characterized
+MAB3879	mod005	Poorly characterized
+MAB3880	mod020	Lipid & fatty acid metabolism
+MAB3881	mod007	Cell envelope: mycolic acid & lipids
+MAB3882c	mod027	Glycerophospholipid metabolism
+MAB3883c	mod009	Transcription & regulation
+MAB3884	mod026	Other metabolism
+MAB3885	mod027	Glycerophospholipid metabolism
+MAB3886c	mod026	Other metabolism
+MAB3887	mod005	Poorly characterized
+MAB3888	mod009	Transcription & regulation
+MAB3889	mod005	Poorly characterized
+MAB3890c	mod013	Signal transduction
+MAB3891c	mod013	Signal transduction
+MAB3892c	mod047	Ribosome
+MAB3893c	mod047	Ribosome
+MAB3894c	mod009	Transcription & regulation
+MAB3895c	mod103	Bacterial secretion system
+MAB3896c	mod036	Mycolic acid biosynthesis
+MAB3897c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB3898c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB3899c	mod047	Ribosome
+MAB3900c	mod015	Stress & persistence
+MAB3901	mod011	Protein homeostasis
+MAB3902c	mod005	Poorly characterized
+MAB3903	mod015	Stress & persistence
+MAB3904	mod015	Stress & persistence
+MAB3905	mod005	Poorly characterized
+MAB3906c	mod005	Poorly characterized
+MAB3907c	mod009	Transcription & regulation
+MAB3908c	mod005	Poorly characterized
+MAB3909	mod015	Stress & persistence
+MAB3910	mod011	Protein homeostasis
+MAB3911	mod005	Poorly characterized
+MAB3912	mod005	Poorly characterized
+MAB3913	mod008	Transport
+MAB3914c	mod006	Secondary metabolism & detoxification
+MAB3915	mod027	Glycerophospholipid metabolism
+MAB3916c	mod005	Poorly characterized
+MAB3917c	mod005	Poorly characterized
+MAB3918c	mod022	Steroid degradation
+MAB3919c	mod005	Poorly characterized
+MAB3920c	mod005	Poorly characterized
+MAB3921c	mod005	Poorly characterized
+MAB3922c	mod005	Poorly characterized
+MAB3923	mod005	Poorly characterized
+MAB3924c	mod009	Transcription & regulation
+MAB3925	mod005	Poorly characterized
+MAB3926	mod026	Other metabolism
+MAB3927c	mod011	Protein homeostasis
+MAB3928c	mod068	Cofactor & vitamin metabolism
+MAB3929	mod068	Cofactor & vitamin metabolism
+MAB3930c	mod153	Ubiquinone and other terpenoid-quinone biosynthesis
+MAB3931c	mod028	Cell envelope: peptidoglycan & glycans
+MAB3932c	mod005	Poorly characterized
+MAB3933c	mod153	Ubiquinone and other terpenoid-quinone biosynthesis
+MAB3934c	mod006	Secondary metabolism & detoxification
+MAB3935c	mod153	Ubiquinone and other terpenoid-quinone biosynthesis
+MAB3936c	mod005	Poorly characterized
+MAB3937	mod005	Poorly characterized
+MAB3938	mod011	Protein homeostasis
+MAB3939	mod006	Secondary metabolism & detoxification
+MAB3940c	mod013	Signal transduction
+MAB3941c	mod006	Secondary metabolism & detoxification
+MAB3942	mod005	Poorly characterized
+MAB3943	mod015	Stress & persistence
+MAB3944	mod005	Poorly characterized
+MAB3945	mod153	Ubiquinone and other terpenoid-quinone biosynthesis
+MAB3946c	mod026	Other metabolism
+MAB3947	mod020	Lipid & fatty acid metabolism
+MAB3948	mod005	Poorly characterized
+MAB3949c	mod005	Poorly characterized
+MAB3950c	mod008	Transport
+MAB3951	mod005	Poorly characterized
+MAB3952	mod153	Ubiquinone and other terpenoid-quinone biosynthesis
+MAB3953	mod005	Poorly characterized
+MAB3954c	mod005	Poorly characterized
+MAB3955	mod068	Cofactor & vitamin metabolism
+MAB3956c	mod052	Cysteine and methionine metabolism
+MAB3957	mod015	Stress & persistence
+MAB3958	mod153	Ubiquinone and other terpenoid-quinone biosynthesis
+MAB3959c	mod011	Protein homeostasis
+MAB3960c	mod009	Transcription & regulation
+MAB3961c	mod006	Secondary metabolism & detoxification
+MAB3962	mod006	Secondary metabolism & detoxification
+MAB3963c	mod006	Secondary metabolism & detoxification
+MAB3964	mod051	Glycerolipid metabolism
+MAB3965	mod005	Poorly characterized
+MAB3966c	mod005	Poorly characterized
+MAB3967	mod025	Aminobenzoate degradation
+MAB3968	mod006	Secondary metabolism & detoxification
+MAB3969	mod005	Poorly characterized
+MAB3970c	mod005	Poorly characterized
+MAB3971	mod005	Poorly characterized
+MAB3972c	mod005	Poorly characterized
+MAB3973c	mod011	Protein homeostasis
+MAB3974c	mod011	Protein homeostasis
+MAB3975c	mod011	Protein homeostasis
+MAB3976c	mod011	Protein homeostasis
+MAB3977c	mod005	Poorly characterized
+MAB3978c	mod079	Porphyrin metabolism
+MAB3979c	mod006	Secondary metabolism & detoxification
+MAB3980	mod006	Secondary metabolism & detoxification
+MAB3981c	mod011	Protein homeostasis
+MAB3982	mod008	Transport
+MAB3983c	mod005	Poorly characterized
+MAB3984c	mod008	Transport
+MAB3985c	mod005	Poorly characterized
+MAB3986c	mod005	Poorly characterized
+MAB3987c	mod005	Poorly characterized
+MAB3988c	mod005	Poorly characterized
+MAB3989c	mod005	Poorly characterized
+MAB3990c	mod152	Siroheme biosynthesis
+MAB3991c	mod152	Siroheme biosynthesis
+MAB3992c	mod152	Siroheme biosynthesis
+MAB3993c	mod152	Siroheme biosynthesis
+MAB3994c	mod005	Poorly characterized
+MAB3995	mod012	Amino acid metabolism
+MAB3996	mod020	Lipid & fatty acid metabolism
+MAB3997c	mod009	Transcription & regulation
+MAB3998	mod005	Poorly characterized
+MAB3999	mod023	Inorganic ion & sulfur metabolism
+MAB4000	mod005	Poorly characterized
+MAB4001c	mod006	Secondary metabolism & detoxification
+MAB4002c	mod005	Poorly characterized
+MAB4003c	mod161	UDP-Galf biosynthesis
+MAB4004c	mod040	Mobilome
+MAB4005c	mod160	Proline metabolism
+MAB4006	mod020	Lipid & fatty acid metabolism
+MAB4007c	mod162	Deoxyribonucleotide biosynthesis
+MAB4008c	mod006	Secondary metabolism & detoxification
+MAB4009c	mod026	Other metabolism
+MAB4010c	mod020	Lipid & fatty acid metabolism
+MAB4011c	mod005	Poorly characterized
+MAB4012c	mod005	Poorly characterized
+MAB4013c	mod023	Inorganic ion & sulfur metabolism
+MAB4014	mod005	Poorly characterized
+MAB4015c	mod006	Secondary metabolism & detoxification
+MAB4016c	mod005	Poorly characterized
+MAB4017c	mod005	Poorly characterized
+MAB4018	mod005	Poorly characterized
+MAB4019c	mod020	Lipid & fatty acid metabolism
+MAB4020c	mod005	Poorly characterized
+MAB4021c	mod005	Poorly characterized
+MAB4022c	mod020	Lipid & fatty acid metabolism
+MAB4023c	mod005	Poorly characterized
+MAB4024c	mod005	Poorly characterized
+MAB4025c	mod005	Poorly characterized
+MAB4026c	mod009	Transcription & regulation
+MAB4027	mod009	Transcription & regulation
+MAB4028	mod038	ABC transporters
+MAB4029	mod038	ABC transporters
+MAB4030	mod038	ABC transporters
+MAB4031	mod038	ABC transporters
+MAB4032	mod038	ABC transporters
+MAB4033	mod038	ABC transporters
+MAB4034	mod038	ABC transporters
+MAB4035	mod038	ABC transporters
+MAB4036	mod008	Transport
+MAB4037	mod005	Poorly characterized
+MAB4038c	mod005	Poorly characterized
+MAB4039c	mod006	Secondary metabolism & detoxification
+MAB4040c	mod005	Poorly characterized
+MAB4041c	mod005	Poorly characterized
+MAB4042c	mod005	Poorly characterized
+MAB4043c	mod005	Poorly characterized
+MAB4044c	mod020	Lipid & fatty acid metabolism
+MAB4045c	mod005	Poorly characterized
+MAB4046c	mod009	Transcription & regulation
+MAB4047c	mod013	Signal transduction
+MAB4048c	mod013	Signal transduction
+MAB4049c	mod081	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+MAB4050c	mod005	Poorly characterized
+MAB4051c	mod005	Poorly characterized
+MAB4052c	mod005	Poorly characterized
+MAB4053c	mod005	Poorly characterized
+MAB4054c	mod005	Poorly characterized
+MAB4055c	mod020	Lipid & fatty acid metabolism
+MAB4056c	mod005	Poorly characterized
+MAB4057c	mod068	Cofactor & vitamin metabolism
+MAB4058c	mod005	Poorly characterized
+MAB4059c	mod009	Transcription & regulation
+MAB4060	mod005	Poorly characterized
+MAB4061c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4062c	mod005	Poorly characterized
+MAB4063c	mod009	Transcription & regulation
+MAB4064	mod008	Transport
+MAB4066c	mod109	UDP-MurNAc biosynthesis
+MAB4067	mod005	Poorly characterized
+MAB4068	mod005	Poorly characterized
+MAB4069c	mod005	Poorly characterized
+MAB4070c	mod005	Poorly characterized
+MAB4071	mod005	Poorly characterized
+MAB4072c	mod005	Poorly characterized
+MAB4073c	mod005	Poorly characterized
+MAB4074c	mod016	Secretion & virulence
+MAB4075	mod005	Poorly characterized
+MAB4076	mod005	Poorly characterized
+MAB4077	mod005	Poorly characterized
+MAB4078c	mod017	Nucleotide metabolism
+MAB4079	mod005	Poorly characterized
+MAB4080c	mod015	Stress & persistence
+MAB4081c	mod005	Poorly characterized
+MAB4082c	mod005	Poorly characterized
+MAB4083c	mod016	Secretion & virulence
+MAB4084c	mod009	Transcription & regulation
+MAB4085c	mod005	Poorly characterized
+MAB4086	mod009	Transcription & regulation
+MAB4087	mod023	Inorganic ion & sulfur metabolism
+MAB4088c	mod036	Mycolic acid biosynthesis
+MAB4089c	mod009	Transcription & regulation
+MAB4090	mod008	Transport
+MAB4091	mod005	Poorly characterized
+MAB4092	mod005	Poorly characterized
+MAB4093	mod023	Inorganic ion & sulfur metabolism
+MAB4094c	mod020	Lipid & fatty acid metabolism
+MAB4095c	mod163	Methylcitrate cycle
+MAB4096c	mod020	Lipid & fatty acid metabolism
+MAB4097c	mod008	Transport
+MAB4098c	mod006	Secondary metabolism & detoxification
+MAB4099c	mod006	Secondary metabolism & detoxification
+MAB4100c	mod006	Secondary metabolism & detoxification
+MAB4101	mod005	Poorly characterized
+MAB4102c	mod005	Poorly characterized
+MAB4103c	mod007	Cell envelope: mycolic acid & lipids
+MAB4104	mod007	Cell envelope: mycolic acid & lipids
+MAB4105c	mod006	Secondary metabolism & detoxification
+MAB4106c	mod005	Poorly characterized
+MAB4107c	mod007	Cell envelope: mycolic acid & lipids
+MAB4108c	mod007	Cell envelope: mycolic acid & lipids
+MAB4109c	mod005	Poorly characterized
+MAB4110c	mod005	Poorly characterized
+MAB4111c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4112c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4113	mod157	dTDP-L-Rha biosynthesis
+MAB4114	mod005	Poorly characterized
+MAB4115c	mod008	Transport
+MAB4116c	mod008	Transport
+MAB4117c	mod008	Transport
+MAB4118	mod009	Transcription & regulation
+MAB4119	mod005	Poorly characterized
+MAB4120c	mod005	Poorly characterized
+MAB4121c	mod009	Transcription & regulation
+MAB4122	mod008	Transport
+MAB4123	mod020	Lipid & fatty acid metabolism
+MAB4124	mod032	Intrinsic & acquired resistance
+MAB4125	mod006	Secondary metabolism & detoxification
+MAB4126c	mod018	Nitrogen metabolism
+MAB4127c	mod076	Citrate cycle (TCA cycle, Krebs cycle)
+MAB4128c	mod005	Poorly characterized
+MAB4129c	mod040	Mobilome
+MAB4130	mod011	Protein homeostasis
+MAB4131	mod005	Poorly characterized
+MAB4132	mod005	Poorly characterized
+MAB4133c	mod005	Poorly characterized
+MAB4134	mod020	Lipid & fatty acid metabolism
+MAB4135c	mod023	Inorganic ion & sulfur metabolism
+MAB4136c	mod026	Other metabolism
+MAB4137c	mod005	Poorly characterized
+MAB4138c	mod008	Transport
+MAB4139	mod009	Transcription & regulation
+MAB4140	mod005	Poorly characterized
+MAB4141	mod016	Secretion & virulence
+MAB4142c	mod005	Poorly characterized
+MAB4143c	mod005	Poorly characterized
+MAB4144	mod005	Poorly characterized
+MAB4145	mod102	Starch and sucrose metabolism
+MAB4146c	mod008	Transport
+MAB4147c	mod008	Transport
+MAB4148c	mod038	ABC transporters
+MAB4149c	mod038	ABC transporters
+MAB4150c	mod038	ABC transporters
+MAB4151c	mod038	ABC transporters
+MAB4152c	mod038	ABC transporters
+MAB4153c	mod038	ABC transporters
+MAB4154c	mod038	ABC transporters
+MAB4155c	mod038	ABC transporters
+MAB4156c	mod022	Steroid degradation
+MAB4157c	mod005	Poorly characterized
+MAB4158	mod022	Steroid degradation
+MAB4159	mod022	Steroid degradation
+MAB4160	mod020	Lipid & fatty acid metabolism
+MAB4161	mod005	Poorly characterized
+MAB4162c	mod006	Secondary metabolism & detoxification
+MAB4163c	mod022	Steroid degradation
+MAB4164	mod020	Lipid & fatty acid metabolism
+MAB4165	mod005	Poorly characterized
+MAB4166c	mod006	Secondary metabolism & detoxification
+MAB4167	mod005	Poorly characterized
+MAB4168	mod005	Poorly characterized
+MAB4169	mod072	Fatty acid degradation
+MAB4170	mod022	Steroid degradation
+MAB4171c	mod005	Poorly characterized
+MAB4172c	mod026	Other metabolism
+MAB4173	mod022	Steroid degradation
+MAB4174	mod005	Poorly characterized
+MAB4175c	mod019	Translation
+MAB4176c	mod005	Poorly characterized
+MAB4177c	mod006	Secondary metabolism & detoxification
+MAB4178c	mod005	Poorly characterized
+MAB4179c	mod005	Poorly characterized
+MAB4180	mod009	Transcription & regulation
+MAB4181	mod113	Assimilatory sulfate reduction
+MAB4182	mod113	Assimilatory sulfate reduction
+MAB4183c	mod061	Glutathione metabolism
+MAB4184c	mod015	Stress & persistence
+MAB4185c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4186c	mod005	Poorly characterized
+MAB4187	mod019	Translation
+MAB4188	mod026	Other metabolism
+MAB4189	mod053	Base excision repair
+MAB4190	mod005	Poorly characterized
+MAB4191	mod005	Poorly characterized
+MAB4192	mod005	Poorly characterized
+MAB4193	mod005	Poorly characterized
+MAB4194c	mod005	Poorly characterized
+MAB4195c	mod008	Transport
+MAB4196	mod148	Thiamine metabolism
+MAB4197	mod148	Thiamine metabolism
+MAB4198	mod005	Poorly characterized
+MAB4199	mod080	Oxidative phosphorylation
+MAB4200	mod009	Transcription & regulation
+MAB4201c	mod009	Transcription & regulation
+MAB4202c	mod009	Transcription & regulation
+MAB4203	mod012	Amino acid metabolism
+MAB4204	mod075	Tyrosine metabolism
+MAB4205	mod015	Stress & persistence
+MAB4206	mod008	Transport
+MAB4207	mod104	Lysine degradation, aminoadipate route
+MAB4208	mod151	GABA (gamma-Aminobutyrate) shunt
+MAB4209c	mod005	Poorly characterized
+MAB4210	mod005	Poorly characterized
+MAB4211c	mod005	Poorly characterized
+MAB4212c	mod011	Protein homeostasis
+MAB4213c	mod011	Protein homeostasis
+MAB4214c	mod008	Transport
+MAB4215c	mod008	Transport
+MAB4216c	mod148	Thiamine metabolism
+MAB4217c	mod068	Cofactor & vitamin metabolism
+MAB4218c	mod148	Thiamine metabolism
+MAB4219	mod148	Thiamine metabolism
+MAB4220c	mod005	Poorly characterized
+MAB4221c	mod001	DNA replication, recombination & repair
+MAB4222	mod005	Poorly characterized
+MAB4223	mod008	Transport
+MAB4224	mod013	Signal transduction
+MAB4225c	mod164	Phosphate acetyltransferase-acetate kinase pathway
+MAB4226c	mod164	Phosphate acetyltransferase-acetate kinase pathway
+MAB4227c	mod026	Other metabolism
+MAB4228c	mod005	Poorly characterized
+MAB4229c	mod005	Poorly characterized
+MAB4230c	mod037	Central carbon metabolism
+MAB4231	mod005	Poorly characterized
+MAB4232c	mod006	Secondary metabolism & detoxification
+MAB4233c	mod005	Poorly characterized
+MAB4234c	mod005	Poorly characterized
+MAB4235c	mod005	Poorly characterized
+MAB4236c	mod008	Transport
+MAB4237c	mod008	Transport
+MAB4238c	mod008	Transport
+MAB4239	mod005	Poorly characterized
+MAB4240c	mod008	Transport
+MAB4241c	mod005	Poorly characterized
+MAB4242c	mod052	Cysteine and methionine metabolism
+MAB4243c	mod023	Inorganic ion & sulfur metabolism
+MAB4244c	mod005	Poorly characterized
+MAB4245c	mod066	De novo purine biosynthesis
+MAB4246	mod008	Transport
+MAB4247	mod005	Poorly characterized
+MAB4248c	mod005	Poorly characterized
+MAB4249c	mod118	Adenine ribonucleotide biosynthesis
+MAB4250	mod005	Poorly characterized
+MAB4251	mod013	Signal transduction
+MAB4252c	mod005	Poorly characterized
+MAB4253	mod005	Poorly characterized
+MAB4254c	mod081	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+MAB4255	mod005	Poorly characterized
+MAB4256c	mod005	Poorly characterized
+MAB4257c	mod005	Poorly characterized
+MAB4258c	mod019	Translation
+MAB4259c	mod005	Poorly characterized
+MAB4260c	mod089	Pyrimidine metabolism
+MAB4261c	mod005	Poorly characterized
+MAB4262	mod008	Transport
+MAB4263	mod008	Transport
+MAB4264c	mod007	Cell envelope: mycolic acid & lipids
+MAB4265c	mod011	Protein homeostasis
+MAB4266c	mod005	Poorly characterized
+MAB4267c	mod005	Poorly characterized
+MAB4268c	mod005	Poorly characterized
+MAB4269	mod015	Stress & persistence
+MAB4270c	mod009	Transcription & regulation
+MAB4271c	mod011	Protein homeostasis
+MAB4272c	mod011	Protein homeostasis
+MAB4273c	mod011	Protein homeostasis
+MAB4274c	mod005	Poorly characterized
+MAB4275c	mod011	Protein homeostasis
+MAB4276c	mod011	Protein homeostasis
+MAB4277	mod006	Secondary metabolism & detoxification
+MAB4278	mod005	Poorly characterized
+MAB4279	mod005	Poorly characterized
+MAB4280c	mod005	Poorly characterized
+MAB4281c	mod005	Poorly characterized
+MAB4282c	mod032	Intrinsic & acquired resistance
+MAB4283c	mod032	Intrinsic & acquired resistance
+MAB4284c	mod005	Poorly characterized
+MAB4285	mod011	Protein homeostasis
+MAB4286	mod011	Protein homeostasis
+MAB4287	mod009	Transcription & regulation
+MAB4288	mod011	Protein homeostasis
+MAB4289	mod005	Poorly characterized
+MAB4290c	mod005	Poorly characterized
+MAB4291	mod005	Poorly characterized
+MAB4292	mod009	Transcription & regulation
+MAB4293	mod005	Poorly characterized
+MAB4294	mod048	Valine, leucine and isoleucine biosynthesis
+MAB4295c	mod165	Biosynthesis of various nucleotide sugars
+MAB4296c	mod005	Poorly characterized
+MAB4297c	mod089	Pyrimidine metabolism
+MAB4298c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4299c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4300	mod005	Poorly characterized
+MAB4301c	mod005	Poorly characterized
+MAB4302	mod005	Poorly characterized
+MAB4303	mod026	Other metabolism
+MAB4305	mod023	Inorganic ion & sulfur metabolism
+MAB4306	mod005	Poorly characterized
+MAB4307	mod023	Inorganic ion & sulfur metabolism
+MAB4308c	mod005	Poorly characterized
+MAB4309c	mod011	Protein homeostasis
+MAB4310c	mod008	Transport
+MAB4311c	mod008	Transport
+MAB4312	mod009	Transcription & regulation
+MAB4313	mod005	Poorly characterized
+MAB4314	mod005	Poorly characterized
+MAB4315c	mod005	Poorly characterized
+MAB4316	mod005	Poorly characterized
+MAB4317	mod005	Poorly characterized
+MAB4318	mod005	Poorly characterized
+MAB4319	mod005	Poorly characterized
+MAB4320c	mod009	Transcription & regulation
+MAB4321	mod062	Arginine and proline metabolism
+MAB4322	mod151	GABA (gamma-Aminobutyrate) shunt
+MAB4323	mod008	Transport
+MAB4324c	mod005	Poorly characterized
+MAB4325c	mod005	Poorly characterized
+MAB4326c	mod005	Poorly characterized
+MAB4327	mod011	Protein homeostasis
+MAB4328c	mod005	Poorly characterized
+MAB4329c	mod005	Poorly characterized
+MAB4330	mod005	Poorly characterized
+MAB4331c	mod005	Poorly characterized
+MAB4332	mod009	Transcription & regulation
+MAB4333	mod005	Poorly characterized
+MAB4334	mod005	Poorly characterized
+MAB4335	mod005	Poorly characterized
+MAB4336	mod020	Lipid & fatty acid metabolism
+MAB4337	mod005	Poorly characterized
+MAB4338c	mod005	Poorly characterized
+MAB4339c	mod020	Lipid & fatty acid metabolism
+MAB4340c	mod020	Lipid & fatty acid metabolism
+MAB4341	mod001	DNA replication, recombination & repair
+MAB4342c	mod005	Poorly characterized
+MAB4343c	mod009	Transcription & regulation
+MAB4344c	mod012	Amino acid metabolism
+MAB4345c	mod114	Taurine and hypotaurine metabolism
+MAB4346c	mod012	Amino acid metabolism
+MAB4347	mod009	Transcription & regulation
+MAB4348c	mod026	Other metabolism
+MAB4349c	mod005	Poorly characterized
+MAB4350c	mod008	Transport
+MAB4351	mod020	Lipid & fatty acid metabolism
+MAB4352c	mod009	Transcription & regulation
+MAB4353	mod006	Secondary metabolism & detoxification
+MAB4354	mod006	Secondary metabolism & detoxification
+MAB4355	mod006	Secondary metabolism & detoxification
+MAB4356c	mod005	Poorly characterized
+MAB4357c	mod006	Secondary metabolism & detoxification
+MAB4358c	mod006	Secondary metabolism & detoxification
+MAB4360c	mod009	Transcription & regulation
+MAB4361	mod006	Secondary metabolism & detoxification
+MAB4362	mod020	Lipid & fatty acid metabolism
+MAB4363c	mod009	Transcription & regulation
+MAB4364c	mod005	Poorly characterized
+MAB4365c	mod166	Trans-cinnamate degradation
+MAB4366c	mod166	Trans-cinnamate degradation
+MAB4367c	mod006	Secondary metabolism & detoxification
+MAB4368c	mod166	Trans-cinnamate degradation
+MAB4369c	mod166	Trans-cinnamate degradation
+MAB4370c	mod166	Trans-cinnamate degradation
+MAB4371	mod005	Poorly characterized
+MAB4372	mod166	Trans-cinnamate degradation
+MAB4373	mod006	Secondary metabolism & detoxification
+MAB4374	mod166	Trans-cinnamate degradation
+MAB4375	mod166	Trans-cinnamate degradation
+MAB4376c	mod167	Butanoate metabolism
+MAB4377c	mod020	Lipid & fatty acid metabolism
+MAB4378c	mod037	Central carbon metabolism
+MAB4379c	mod020	Lipid & fatty acid metabolism
+MAB4380	mod009	Transcription & regulation
+MAB4381c	mod009	Transcription & regulation
+MAB4382c	mod032	Intrinsic & acquired resistance
+MAB4383c	mod032	Intrinsic & acquired resistance
+MAB4384	mod009	Transcription & regulation
+MAB4385	mod005	Poorly characterized
+MAB4386	mod008	Transport
+MAB4387	mod005	Poorly characterized
+MAB4388	mod168	Xylene degradation
+MAB4389	mod009	Transcription & regulation
+MAB4390	mod008	Transport
+MAB4391	mod005	Poorly characterized
+MAB4392	mod008	Transport
+MAB4393	mod005	Poorly characterized
+MAB4394	mod005	Poorly characterized
+MAB4395	mod032	Intrinsic & acquired resistance
+MAB4396c	mod005	Poorly characterized
+MAB4398c	mod005	Poorly characterized
+MAB4399c	mod005	Poorly characterized
+MAB4400c	mod009	Transcription & regulation
+MAB4401	mod005	Poorly characterized
+MAB4402	mod015	Stress & persistence
+MAB4403c	mod069	Biosynthesis of unsaturated fatty acids
+MAB4404	mod005	Poorly characterized
+MAB4405	mod020	Lipid & fatty acid metabolism
+MAB4406	mod006	Secondary metabolism & detoxification
+MAB4407c	mod015	Stress & persistence
+MAB4408c	mod015	Stress & persistence
+MAB4409	mod009	Transcription & regulation
+MAB4410c	mod026	Other metabolism
+MAB4411c	mod009	Transcription & regulation
+MAB4412c	mod006	Secondary metabolism & detoxification
+MAB4413c	mod006	Secondary metabolism & detoxification
+MAB4414	mod104	Lysine degradation, aminoadipate route
+MAB4415	mod006	Secondary metabolism & detoxification
+MAB4416c	mod005	Poorly characterized
+MAB4417c	mod151	GABA (gamma-Aminobutyrate) shunt
+MAB4418	mod151	GABA (gamma-Aminobutyrate) shunt
+MAB4419	mod105	Glyoxylate and dicarboxylate metabolism
+MAB4420	mod005	Poorly characterized
+MAB4421	mod005	Poorly characterized
+MAB4422	mod159	Succinate dehydrogenase, prokaryotes
+MAB4423	mod159	Succinate dehydrogenase, prokaryotes
+MAB4424	mod005	Poorly characterized
+MAB4425	mod005	Poorly characterized
+MAB4426	mod009	Transcription & regulation
+MAB4427c	mod009	Transcription & regulation
+MAB4428	mod005	Poorly characterized
+MAB4429	mod005	Poorly characterized
+MAB4430c	mod026	Other metabolism
+MAB4431	mod020	Lipid & fatty acid metabolism
+MAB4432	mod005	Poorly characterized
+MAB4433c	mod005	Poorly characterized
+MAB4434c	mod026	Other metabolism
+MAB4435	mod013	Signal transduction
+MAB4436c	mod005	Poorly characterized
+MAB4437	mod020	Lipid & fatty acid metabolism
+MAB4438	mod005	Poorly characterized
+MAB4439	mod005	Poorly characterized
+MAB4440c	mod005	Poorly characterized
+MAB4441	mod005	Poorly characterized
+MAB4442c	mod072	Fatty acid degradation
+MAB4443	mod070	Fatty acid biosynthesis, elongation
+MAB4444	mod020	Lipid & fatty acid metabolism
+MAB4446	mod005	Poorly characterized
+MAB4447	mod008	Transport
+MAB4448	mod008	Transport
+MAB4449c	mod009	Transcription & regulation
+MAB4450	mod008	Transport
+MAB4451c	mod005	Poorly characterized
+MAB4452	mod009	Transcription & regulation
+MAB4453c	mod005	Poorly characterized
+MAB4454c	mod005	Poorly characterized
+MAB4455c	mod007	Cell envelope: mycolic acid & lipids
+MAB4456	mod006	Secondary metabolism & detoxification
+MAB4457	mod006	Secondary metabolism & detoxification
+MAB4458c	mod033	Amino sugar and nucleotide sugar metabolism
+MAB4459c	mod009	Transcription & regulation
+MAB4460	mod005	Poorly characterized
+MAB4461	mod005	Poorly characterized
+MAB4462c	mod005	Poorly characterized
+MAB4463	mod016	Secretion & virulence
+MAB4464	mod016	Secretion & virulence
+MAB4465	mod005	Poorly characterized
+MAB4466	mod005	Poorly characterized
+MAB4467	mod005	Poorly characterized
+MAB4468	mod009	Transcription & regulation
+MAB4469c	mod023	Inorganic ion & sulfur metabolism
+MAB4470c	mod005	Poorly characterized
+MAB4471	mod005	Poorly characterized
+MAB4472	mod035	Arabinogalactan biosynthesis - Mycobacterium
+MAB4473c	mod005	Poorly characterized
+MAB4474	mod005	Poorly characterized
+MAB4475	mod005	Poorly characterized
+MAB4476c	mod005	Poorly characterized
+MAB4477c	mod005	Poorly characterized
+MAB4478c	mod005	Poorly characterized
+MAB4479	mod009	Transcription & regulation
+MAB4480c	mod005	Poorly characterized
+MAB4481	mod026	Other metabolism
+MAB4482	mod032	Intrinsic & acquired resistance
+MAB4483	mod005	Poorly characterized
+MAB4484	mod095	Ascorbate and aldarate metabolism
+MAB4485	mod032	Intrinsic & acquired resistance
+MAB4486	mod090	Valine, leucine and isoleucine degradation
+MAB4487c	mod006	Secondary metabolism & detoxification
+MAB4488c	mod005	Poorly characterized
+MAB4489c	mod020	Lipid & fatty acid metabolism
+MAB4490c	mod005	Poorly characterized
+MAB4491c	mod005	Poorly characterized
+MAB4492c	mod005	Poorly characterized
+MAB4493	mod009	Transcription & regulation
+MAB4494c	mod100	Energy metabolism (respiration)
+MAB4495	mod005	Poorly characterized
+MAB4496c	mod006	Secondary metabolism & detoxification
+MAB4497	mod005	Poorly characterized
+MAB4498c	mod013	Signal transduction
+MAB4499	mod013	Signal transduction
+MAB4500	mod008	Transport
+MAB4501c	mod005	Poorly characterized
+MAB4502c	mod098	Gluconeogenesis, oxaloacetate => fructose-6P
+MAB4503c	mod005	Poorly characterized
+MAB4504c	mod005	Poorly characterized
+MAB4505c	mod005	Poorly characterized
+MAB4506	mod019	Translation
+MAB4507	mod005	Poorly characterized
+MAB4508	mod007	Cell envelope: mycolic acid & lipids
+MAB4509c	mod005	Poorly characterized
+MAB4510c	mod009	Transcription & regulation
+MAB4511c	mod038	ABC transporters
+MAB4512c	mod038	ABC transporters
+MAB4513c	mod038	ABC transporters
+MAB4514c	mod038	ABC transporters
+MAB4515c	mod038	ABC transporters
+MAB4516c	mod038	ABC transporters
+MAB4517c	mod038	ABC transporters
+MAB4518c	mod038	ABC transporters
+MAB4519c	mod013	Signal transduction
+MAB4520c	mod013	Signal transduction
+MAB4521c	mod008	Transport
+MAB4522c	mod006	Secondary metabolism & detoxification
+MAB4523	mod013	Signal transduction
+MAB4524	mod005	Poorly characterized
+MAB4525	mod005	Poorly characterized
+MAB4526	mod005	Poorly characterized
+MAB4527	mod005	Poorly characterized
+MAB4528c	mod023	Inorganic ion & sulfur metabolism
+MAB4529	mod007	Cell envelope: mycolic acid & lipids
+MAB4530	mod005	Poorly characterized
+MAB4531	mod005	Poorly characterized
+MAB4532c	mod006	Secondary metabolism & detoxification
+MAB4533	mod005	Poorly characterized
+MAB4534c	mod005	Poorly characterized
+MAB4535c	mod005	Poorly characterized
+MAB4536	mod011	Protein homeostasis
+MAB4537c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4538c	mod090	Valine, leucine and isoleucine degradation
+MAB4539c	mod090	Valine, leucine and isoleucine degradation
+MAB4540c	mod090	Valine, leucine and isoleucine degradation
+MAB4541	mod009	Transcription & regulation
+MAB4542c	mod009	Transcription & regulation
+MAB4543c	mod005	Poorly characterized
+MAB4544c	mod051	Glycerolipid metabolism
+MAB4545	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB4546c	mod009	Transcription & regulation
+MAB4547	mod005	Poorly characterized
+MAB4548	mod006	Secondary metabolism & detoxification
+MAB4549c	mod005	Poorly characterized
+MAB4550c	mod005	Poorly characterized
+MAB4551c	mod051	Glycerolipid metabolism
+MAB4552	mod005	Poorly characterized
+MAB4553	mod009	Transcription & regulation
+MAB4554c	mod011	Protein homeostasis
+MAB4555c	mod005	Poorly characterized
+MAB4556c	mod005	Poorly characterized
+MAB4557c	mod005	Poorly characterized
+MAB4558c	mod005	Poorly characterized
+MAB4559	mod020	Lipid & fatty acid metabolism
+MAB4560	mod026	Other metabolism
+MAB4561	mod006	Secondary metabolism & detoxification
+MAB4562	mod005	Poorly characterized
+MAB4563c	mod038	ABC transporters
+MAB4564c	mod038	ABC transporters
+MAB4565c	mod038	ABC transporters
+MAB4566c	mod008	Transport
+MAB4567c	mod038	ABC transporters
+MAB4568c	mod038	ABC transporters
+MAB4569c	mod020	Lipid & fatty acid metabolism
+MAB4570c	mod020	Lipid & fatty acid metabolism
+MAB4571	mod009	Transcription & regulation
+MAB4572c	mod005	Poorly characterized
+MAB4573c	mod006	Secondary metabolism & detoxification
+MAB4574c	mod009	Transcription & regulation
+MAB4575	mod005	Poorly characterized
+MAB4576c	mod005	Poorly characterized
+MAB4577c	mod100	Energy metabolism (respiration)
+MAB4578c	mod100	Energy metabolism (respiration)
+MAB4579c	mod100	Energy metabolism (respiration)
+MAB4580c	mod006	Secondary metabolism & detoxification
+MAB4581c	mod005	Poorly characterized
+MAB4582c	mod005	Poorly characterized
+MAB4583c	mod016	Secretion & virulence
+MAB4584c	mod005	Poorly characterized
+MAB4585c	mod005	Poorly characterized
+MAB4586c	mod005	Poorly characterized
+MAB4587c	mod005	Poorly characterized
+MAB4588c	mod020	Lipid & fatty acid metabolism
+MAB4589c	mod005	Poorly characterized
+MAB4590	mod008	Transport
+MAB4591	mod016	Secretion & virulence
+MAB4592c	mod005	Poorly characterized
+MAB4593c	mod005	Poorly characterized
+MAB4594c	mod038	ABC transporters
+MAB4595c	mod038	ABC transporters
+MAB4596c	mod038	ABC transporters
+MAB4597c	mod008	Transport
+MAB4598c	mod038	ABC transporters
+MAB4599c	mod038	ABC transporters
+MAB4600c	mod038	ABC transporters
+MAB4601c	mod038	ABC transporters
+MAB4602c	mod020	Lipid & fatty acid metabolism
+MAB4603c	mod026	Other metabolism
+MAB4604c	mod005	Poorly characterized
+MAB4605c	mod095	Ascorbate and aldarate metabolism
+MAB4606c	mod005	Poorly characterized
+MAB4607c	mod005	Poorly characterized
+MAB4608	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB4609c	mod072	Fatty acid degradation
+MAB4610c	mod005	Poorly characterized
+MAB4611c	mod009	Transcription & regulation
+MAB4612	mod005	Poorly characterized
+MAB4613	mod068	Cofactor & vitamin metabolism
+MAB4614	mod005	Poorly characterized
+MAB4615	mod008	Transport
+MAB4616c	mod009	Transcription & regulation
+MAB4617	mod163	Methylcitrate cycle
+MAB4618	mod163	Methylcitrate cycle
+MAB4619	mod169	Citrate cycle, first carbon oxidation
+MAB4620c	mod005	Poorly characterized
+MAB4621c	mod005	Poorly characterized
+MAB4622c	mod012	Amino acid metabolism
+MAB4623c	mod092	Selenocompound metabolism
+MAB4624	mod026	Other metabolism
+MAB4625	mod009	Transcription & regulation
+MAB4626c	mod020	Lipid & fatty acid metabolism
+MAB4627	mod005	Poorly characterized
+MAB4628c	mod006	Secondary metabolism & detoxification
+MAB4629	mod005	Poorly characterized
+MAB4630	mod005	Poorly characterized
+MAB4631c	mod009	Transcription & regulation
+MAB4632	mod134	Secondary bile acid biosynthesis
+MAB4633	mod012	Amino acid metabolism
+MAB4634c	mod009	Transcription & regulation
+MAB4635	mod005	Poorly characterized
+MAB4636	mod026	Other metabolism
+MAB4637	mod037	Central carbon metabolism
+MAB4638	mod037	Central carbon metabolism
+MAB4639	mod008	Transport
+MAB4640c	mod131	Isoleucine biosynthesis, threonine => isoleucine
+MAB4641	mod009	Transcription & regulation
+MAB4642c	mod005	Poorly characterized
+MAB4643c	mod031	Aminoacyl-tRNA biosynthesis
+MAB4644c	mod009	Transcription & regulation
+MAB4645	mod005	Poorly characterized
+MAB4646	mod005	Poorly characterized
+MAB4647	mod009	Transcription & regulation
+MAB4648	mod009	Transcription & regulation
+MAB4649c	mod005	Poorly characterized
+MAB4650c	mod090	Valine, leucine and isoleucine degradation
+MAB4651c	mod005	Poorly characterized
+MAB4652	mod009	Transcription & regulation
+MAB4653	mod005	Poorly characterized
+MAB4654	mod005	Poorly characterized
+MAB4655	mod005	Poorly characterized
+MAB4656	mod005	Poorly characterized
+MAB4657c	mod005	Poorly characterized
+MAB4658	mod009	Transcription & regulation
+MAB4659	mod005	Poorly characterized
+MAB4660	mod005	Poorly characterized
+MAB4661	mod005	Poorly characterized
+MAB4662c	mod005	Poorly characterized
+MAB4663	mod005	Poorly characterized
+MAB4664	mod005	Poorly characterized
+MAB4665c	mod005	Poorly characterized
+MAB4666c	mod005	Poorly characterized
+MAB4667	mod005	Poorly characterized
+MAB4668c	mod020	Lipid & fatty acid metabolism
+MAB4670c	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB4671c	mod008	Transport
+MAB4672c	mod008	Transport
+MAB4673c	mod023	Inorganic ion & sulfur metabolism
+MAB4674c	mod023	Inorganic ion & sulfur metabolism
+MAB4675c	mod020	Lipid & fatty acid metabolism
+MAB4676	mod020	Lipid & fatty acid metabolism
+MAB4677c	mod005	Poorly characterized
+MAB4678	mod005	Poorly characterized
+MAB4679	mod005	Poorly characterized
+MAB4680c	mod020	Lipid & fatty acid metabolism
+MAB4681c	mod005	Poorly characterized
+MAB4682c	mod005	Poorly characterized
+MAB4683c	mod005	Poorly characterized
+MAB4684	mod009	Transcription & regulation
+MAB4685	mod005	Poorly characterized
+MAB4686	mod005	Poorly characterized
+MAB4687	mod009	Transcription & regulation
+MAB4688	mod005	Poorly characterized
+MAB4689c	mod005	Poorly characterized
+MAB4690c	mod006	Secondary metabolism & detoxification
+MAB4691c	mod006	Secondary metabolism & detoxification
+MAB4692c	mod006	Secondary metabolism & detoxification
+MAB4693	mod006	Secondary metabolism & detoxification
+MAB4694c	mod006	Secondary metabolism & detoxification
+MAB4695c	mod006	Secondary metabolism & detoxification
+MAB4696c	mod005	Poorly characterized
+MAB4697	mod007	Cell envelope: mycolic acid & lipids
+MAB4698	mod007	Cell envelope: mycolic acid & lipids
+MAB4699c	mod005	Poorly characterized
+MAB4700c	mod005	Poorly characterized
+MAB4701	mod005	Poorly characterized
+MAB4702c	mod005	Poorly characterized
+MAB4703c	mod008	Transport
+MAB4704c	mod008	Transport
+MAB4705c	mod008	Transport
+MAB4706c	mod005	Poorly characterized
+MAB4707c	mod020	Lipid & fatty acid metabolism
+MAB4708c	mod005	Poorly characterized
+MAB4709c	mod009	Transcription & regulation
+MAB4710c	mod009	Transcription & regulation
+MAB4711	mod005	Poorly characterized
+MAB4712	mod009	Transcription & regulation
+MAB4713	mod005	Poorly characterized
+MAB4714c	mod006	Secondary metabolism & detoxification
+MAB4715c	mod005	Poorly characterized
+MAB4716c	mod008	Transport
+MAB4717c	mod008	Transport
+MAB4718	mod008	Transport
+MAB4719c	mod005	Poorly characterized
+MAB4720c	mod005	Poorly characterized
+MAB4721	mod005	Poorly characterized
+MAB4722	mod005	Poorly characterized
+MAB4723c	mod009	Transcription & regulation
+MAB4724	mod008	Transport
+MAB4725	mod011	Protein homeostasis
+MAB4726	mod005	Poorly characterized
+MAB4727c	mod001	DNA replication, recombination & repair
+MAB4728c	mod053	Base excision repair
+MAB4729c	mod008	Transport
+MAB4730	mod009	Transcription & regulation
+MAB4731c	mod005	Poorly characterized
+MAB4732c	mod005	Poorly characterized
+MAB4733	mod009	Transcription & regulation
+MAB4734	mod005	Poorly characterized
+MAB4735	mod015	Stress & persistence
+MAB4736	mod005	Poorly characterized
+MAB4737	mod037	Central carbon metabolism
+MAB4738c	mod012	Amino acid metabolism
+MAB4739	mod026	Other metabolism
+MAB4740	mod026	Other metabolism
+MAB4741c	mod082	Sulfur metabolism
+MAB4742c	mod005	Poorly characterized
+MAB4743c	mod082	Sulfur metabolism
+MAB4744c	mod015	Stress & persistence
+MAB4745	mod008	Transport
+MAB4746	mod008	Transport
+MAB4747	mod009	Transcription & regulation
+MAB4748c	mod005	Poorly characterized
+MAB4749c	mod009	Transcription & regulation
+MAB4750	mod005	Poorly characterized
+MAB4751	mod020	Lipid & fatty acid metabolism
+MAB4752	mod005	Poorly characterized
+MAB4753c	mod005	Poorly characterized
+MAB4754	mod009	Transcription & regulation
+MAB4755c	mod005	Poorly characterized
+MAB4756c	mod026	Other metabolism
+MAB4757	mod009	Transcription & regulation
+MAB4758	mod020	Lipid & fatty acid metabolism
+MAB4759	mod005	Poorly characterized
+MAB4760	mod006	Secondary metabolism & detoxification
+MAB4761	mod005	Poorly characterized
+MAB4762	mod008	Transport
+MAB4763c	mod005	Poorly characterized
+MAB4764c	mod005	Poorly characterized
+MAB4765	mod009	Transcription & regulation
+MAB4766	mod005	Poorly characterized
+MAB4767	mod005	Poorly characterized
+MAB4768c	mod008	Transport
+MAB4769c	mod008	Transport
+MAB4770c	mod005	Poorly characterized
+MAB4771	mod013	Signal transduction
+MAB4772	mod009	Transcription & regulation
+MAB4773	mod023	Inorganic ion & sulfur metabolism
+MAB4774c	mod005	Poorly characterized
+MAB4775c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4776c	mod009	Transcription & regulation
+MAB4777c	mod102	Starch and sucrose metabolism
+MAB4778c	mod005	Poorly characterized
+MAB4779	mod005	Poorly characterized
+MAB4780	mod086	Meromycolic acid biosynthesis (FAS II)
+MAB4781c	mod005	Poorly characterized
+MAB4782	mod028	Cell envelope: peptidoglycan & glycans
+MAB4783	mod016	Secretion & virulence
+MAB4784	mod005	Poorly characterized
+MAB4785	mod005	Poorly characterized
+MAB4786c	mod005	Poorly characterized
+MAB4787c	mod009	Transcription & regulation
+MAB4788c	mod005	Poorly characterized
+MAB4789c	mod005	Poorly characterized
+MAB4790	mod020	Lipid & fatty acid metabolism
+MAB4791c	mod005	Poorly characterized
+MAB4792	mod005	Poorly characterized
+MAB4793c	mod008	Transport
+MAB4794	mod009	Transcription & regulation
+MAB4795c	mod009	Transcription & regulation
+MAB4796	mod005	Poorly characterized
+MAB4797	mod006	Secondary metabolism & detoxification
+MAB4798	mod005	Poorly characterized
+MAB4799c	mod005	Poorly characterized
+MAB4800	mod028	Cell envelope: peptidoglycan & glycans
+MAB4801	mod028	Cell envelope: peptidoglycan & glycans
+MAB4802	mod005	Poorly characterized
+MAB4803	mod005	Poorly characterized
+MAB4804	mod005	Poorly characterized
+MAB4805	mod005	Poorly characterized
+MAB4806c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4807	mod028	Cell envelope: peptidoglycan & glycans
+MAB4808	mod005	Poorly characterized
+MAB4809c	mod005	Poorly characterized
+MAB4810c	mod005	Poorly characterized
+MAB4811c	mod040	Mobilome
+MAB4812c	mod005	Poorly characterized
+MAB4813c	mod005	Poorly characterized
+MAB4814	mod005	Poorly characterized
+MAB4815	mod005	Poorly characterized
+MAB4816c	mod005	Poorly characterized
+MAB4817	mod005	Poorly characterized
+MAB4818	mod005	Poorly characterized
+MAB4819c	mod005	Poorly characterized
+MAB4820	mod005	Poorly characterized
+MAB4821c	mod005	Poorly characterized
+MAB4822	mod005	Poorly characterized
+MAB4823c	mod005	Poorly characterized
+MAB4824c	mod005	Poorly characterized
+MAB4825c	mod015	Stress & persistence
+MAB4826	mod005	Poorly characterized
+MAB4827c	mod005	Poorly characterized
+MAB4828c	mod005	Poorly characterized
+MAB4829c	mod005	Poorly characterized
+MAB4830c	mod016	Secretion & virulence
+MAB4831c	mod016	Secretion & virulence
+MAB4832c	mod005	Poorly characterized
+MAB4833c	mod016	Secretion & virulence
+MAB4834	mod005	Poorly characterized
+MAB4835	mod005	Poorly characterized
+MAB4836c	mod005	Poorly characterized
+MAB4837c	mod032	Intrinsic & acquired resistance
+MAB4838c	mod005	Poorly characterized
+MAB4839c	mod008	Transport
+MAB4840c	mod006	Secondary metabolism & detoxification
+MAB4841	mod009	Transcription & regulation
+MAB4842	mod005	Poorly characterized
+MAB4843	mod005	Poorly characterized
+MAB4844c	mod005	Poorly characterized
+MAB4845	mod008	Transport
+MAB4846	mod005	Poorly characterized
+MAB4847c	mod005	Poorly characterized
+MAB4848c	mod013	Signal transduction
+MAB4849c	mod038	ABC transporters
+MAB4850c	mod038	ABC transporters
+MAB4851c	mod038	ABC transporters
+MAB4852c	mod038	ABC transporters
+MAB4853c	mod008	Transport
+MAB4854c	mod009	Transcription & regulation
+MAB4855c	mod005	Poorly characterized
+MAB4856c	mod005	Poorly characterized
+MAB4857	mod016	Secretion & virulence
+MAB4858	mod009	Transcription & regulation
+MAB4859	mod011	Protein homeostasis
+MAB4860c	mod005	Poorly characterized
+MAB4861c	mod009	Transcription & regulation
+MAB4862	mod009	Transcription & regulation
+MAB4863	mod008	Transport
+MAB4864	mod006	Secondary metabolism & detoxification
+MAB4865	mod005	Poorly characterized
+MAB4866c	mod005	Poorly characterized
+MAB4867c	mod017	Nucleotide metabolism
+MAB4868c	mod005	Poorly characterized
+MAB4869	mod005	Poorly characterized
+MAB4870c	mod005	Poorly characterized
+MAB4871	mod009	Transcription & regulation
+MAB4872	mod005	Poorly characterized
+MAB4873c	mod040	Mobilome
+MAB4874c	mod040	Mobilome
+MAB4875c	mod040	Mobilome
+MAB4876c	mod005	Poorly characterized
+MAB4877c	mod005	Poorly characterized
+MAB4878c	mod005	Poorly characterized
+MAB4879c	mod105	Glyoxylate and dicarboxylate metabolism
+MAB4880c	mod017	Nucleotide metabolism
+MAB4881c	mod008	Transport
+MAB4882c	mod005	Poorly characterized
+MAB4883c	mod005	Poorly characterized
+MAB4884c	mod005	Poorly characterized
+MAB4885	mod009	Transcription & regulation
+MAB4886	mod005	Poorly characterized
+MAB4887	mod005	Poorly characterized
+MAB4888	mod005	Poorly characterized
+MAB4889	mod005	Poorly characterized
+MAB4890	mod005	Poorly characterized
+MAB4891c	mod040	Mobilome
+MAB4892c	mod040	Mobilome
+MAB4893c	mod040	Mobilome
+MAB4894c	mod040	Mobilome
+MAB4895c	mod123	DNA replication
+MAB4896c	mod047	Ribosome
+MAB4897c	mod047	Ribosome
+MAB4898c	mod002	Mismatch repair
+MAB4899c	mod047	Ribosome
+MAB4900c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4901c	mod028	Cell envelope: peptidoglycan & glycans
+MAB4902c	mod005	Poorly characterized
+MAB4903	mod005	Poorly characterized
+MAB4904	mod005	Poorly characterized
+MAB4905	mod005	Poorly characterized
+MAB4906	mod009	Transcription & regulation
+MAB4907	mod137	Inositol phosphate metabolism
+MAB4908c	mod005	Poorly characterized
+MAB4909	mod008	Transport
+MAB4910c	mod005	Poorly characterized
+MAB4911c	mod041	beta-Oxidation
+MAB4912c	mod009	Transcription & regulation
+MAB4913c	mod005	Poorly characterized
+MAB4914c	mod005	Poorly characterized
+MAB4915c	mod005	Poorly characterized
+MAB4916c	mod012	Amino acid metabolism
+MAB4917c	mod012	Amino acid metabolism
+MAB4918c	mod012	Amino acid metabolism
+MAB4919	mod009	Transcription & regulation
+MAB4920c	mod026	Other metabolism
+MAB4921c	mod005	Poorly characterized
+MAB4922	mod005	Poorly characterized
+MAB4923c	mod031	Aminoacyl-tRNA biosynthesis
+MAB4924	mod005	Poorly characterized
+MAB4925	mod005	Poorly characterized
+MAB4926	mod005	Poorly characterized
+MAB4927	mod005	Poorly characterized
+MAB4928c	mod005	Poorly characterized
+MAB4929	mod008	Transport
+MAB4930	mod005	Poorly characterized
+MAB4931	mod007	Cell envelope: mycolic acid & lipids
+MAB4932c	mod005	Poorly characterized
+MAB4933	mod008	Transport
+MAB4934c	mod019	Translation
+MAB4935	mod001	DNA replication, recombination & repair
+MAB4936	mod005	Poorly characterized
+MAB4937	mod028	Cell envelope: peptidoglycan & glycans
+MAB4938	mod009	Transcription & regulation
+MAB4939	mod009	Transcription & regulation
+MAB4940	mod015	Stress & persistence
+MAB4941	mod015	Stress & persistence
+MAB4942	mod028	Cell envelope: peptidoglycan & glycans
+MAB4943c	mod005	Poorly characterized
+MAB4944c	mod006	Secondary metabolism & detoxification
+MAB4945c	mod005	Poorly characterized
+MAB4946	mod009	Transcription & regulation
+MAB4947	mod005	Poorly characterized
+MAB4948c	mod005	Poorly characterized
+MAB4949c	mod010	Cell division
+MAB4950c	mod010	Cell division
+MAB4951c	mod019	Translation
+MAB4952c	mod019	Translation
+MAB4953c	mod103	Bacterial secretion system
+MAB4954c	mod019	Translation
+MAB4955c	mod047	Ribosome
+MAB5000c	mod047	Ribosome
+MABt5004	mod019	Translation
+MABt5011	mod019	Translation
+MABt5018c	mod019	Translation
+MABt5021	mod019	Translation
+MABt5029	mod019	Translation
+MABt5035c	mod019	Translation
+MABt5038	mod019	Translation
+MABt5040c	mod019	Translation

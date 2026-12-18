@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper (see preferred-citation below)."
+title: "Analysis code for: Genome-scale vulnerability mapping reveals a self-poisoning metabolic pathway and its cryptic bypass in Mycobacterium abscessus"
+type: software
+authors:
+  - given-names: "S. Nicolai"
+    family-names: Tornow
+    affiliation: "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA; Tri-Institutional PhD Program in Chemical Biology"
+  - given-names: Xiangwu
+    family-names: Ju
+    affiliation: "Laboratory of Nanoscale Biophysics and Biochemistry, The Rockefeller University, New York, NY, USA; Laboratory of Bacterial Gene Regulation and Drug Resistance, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China"
+  - given-names: Ece
+    family-names: Kilic
+    affiliation: "Proteomics Resource Center, The Rockefeller University, New York, NY, USA"
+  - given-names: "Andrew I."
+    family-names: Wong
+    affiliation: "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"
+  - given-names: Sebastian
+    family-names: Gonzalez
+    affiliation: "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"
+  - given-names: Allen
+    family-names: Na
+    affiliation: "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"
+  - given-names: Shixin
+    family-names: Liu
+    affiliation: "Laboratory of Nanoscale Biophysics and Biochemistry, The Rockefeller University, New York, NY, USA"
+  - given-names: Veronique
+    family-names: Dartois
+    affiliation: "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, USA; Hackensack Meridian School of Medicine, Nutley, New Jersey, USA"
+  - given-names: "Amy A."
+    family-names: Caudy
+    affiliation: "Caudy Bioanalytical Advisory, Brownsburg, IN, USA"
+  - given-names: "Michael A."
+    family-names: DeJesus
+    affiliation: "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"
+  - given-names: "Jeremy M."
+    family-names: Rock
+    affiliation: "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"
+repository-code: "https://github.com/rock-lab/mabs_scfm2_paper_2026"
+license: GPL-3.0-or-later
+version: 1.0.0
+# date-released: YYYY-MM-DD   # set to the GitHub release date when cutting the release
+preferred-citation:
+  type: article
+  title: "Genome-scale vulnerability mapping reveals a self-poisoning metabolic pathway and its cryptic bypass in Mycobacterium abscessus"
+  notes: "Submitted to Cell. Update journal/year/volume/pages/DOI on publication."
+  authors:
+    - given-names: "S. Nicolai"
+      family-names: Tornow
+    - given-names: Xiangwu
+      family-names: Ju
+    - given-names: Ece
+      family-names: Kilic
+    - given-names: "Andrew I."
+      family-names: Wong
+    - given-names: Sebastian
+      family-names: Gonzalez
+    - given-names: Allen
+      family-names: Na
+    - given-names: Shixin
+      family-names: Liu
+    - given-names: Veronique
+      family-names: Dartois
+    - given-names: "Amy A."
+      family-names: Caudy
+    - given-names: "Michael A."
+      family-names: DeJesus
+    - given-names: "Jeremy M."
+      family-names: Rock

@@ -1,0 +1,28 @@
+{
+  "title": "Analysis code for: Genome-scale vulnerability mapping reveals a self-poisoning metabolic pathway and its cryptic bypass in Mycobacterium abscessus",
+  "upload_type": "software",
+  "description": "Code and a runnable example dataset for the CRISPRi vulnerability analysis in Tornow et al., \"Genome-scale vulnerability mapping reveals a self-poisoning metabolic pathway and its cryptic bypass in Mycobacterium abscessus\" (submitted). Includes sgRNA count normalization and QC, the Bayesian two-line passaging model and the genome-wide three-class dose-response vulnerability model (Stan), differential vulnerability between conditions, and functional-category enrichment, with a 20-gene example that runs end to end from raw counts.",
+  "license": "GPL-3.0-or-later",
+  "access_right": "open",
+  "keywords": [
+    "Mycobacterium abscessus",
+    "CRISPRi",
+    "gene vulnerability",
+    "cystic fibrosis",
+    "Bayesian modeling",
+    "Stan"
+  ],
+  "creators": [
+    {"name": "Tornow, S. Nicolai", "affiliation": "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA; Tri-Institutional PhD Program in Chemical Biology"},
+    {"name": "Ju, Xiangwu", "affiliation": "Laboratory of Nanoscale Biophysics and Biochemistry, The Rockefeller University, New York, NY, USA; Laboratory of Bacterial Gene Regulation and Drug Resistance, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China"},
+    {"name": "Kilic, Ece", "affiliation": "Proteomics Resource Center, The Rockefeller University, New York, NY, USA"},
+    {"name": "Wong, Andrew I.", "affiliation": "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"},
+    {"name": "Gonzalez, Sebastian", "affiliation": "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"},
+    {"name": "Na, Allen", "affiliation": "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"},
+    {"name": "Liu, Shixin", "affiliation": "Laboratory of Nanoscale Biophysics and Biochemistry, The Rockefeller University, New York, NY, USA"},
+    {"name": "Dartois, Veronique", "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, USA; Hackensack Meridian School of Medicine, Nutley, New Jersey, USA"},
+    {"name": "Caudy, Amy A.", "affiliation": "Caudy Bioanalytical Advisory, Brownsburg, IN, USA"},
+    {"name": "DeJesus, Michael A.", "affiliation": "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"},
+    {"name": "Rock, Jeremy M.", "affiliation": "Laboratory of Host-Pathogen Biology, The Rockefeller University, New York, NY, USA"}
+  ]
+}

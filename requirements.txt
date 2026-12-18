@@ -1,0 +1,15 @@
+# Python dependencies for the vulnerability analysis.
+#
+#   pip install -r requirements.txt
+#
+# The CmdStan C++ toolchain (managed by cmdstanpy) is required for both Stan
+# stages. Build it once after installing the packages below:
+#
+#   python -c "import cmdstanpy; cmdstanpy.install_cmdstan()"
+
+cmdstanpy>=1.2
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+
